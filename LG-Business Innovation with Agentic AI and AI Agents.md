@@ -1,6 +1,6 @@
 # Learner Guide — Business Innovation with Agentic AI and AI Agents
 
-**TGS-2023037472 · Version 61 · 28 November 2026 · Tertiary Infotech Academy Pte Ltd**
+**TGS-2023037472 · Version 62 · 28 November 2026 · Tertiary Infotech Academy Pte Ltd**
 
 # About This Course
 
@@ -183,6 +183,12 @@ Tools act; skills guide the work. A tool is a callable operation the agent is pe
 | Ethan Mollick (Wharton professor) | “The shift from chatbot to agent is the most important change in how people use AI since ChatGPT launched.” |
 
 *Source: Sundar Pichai: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/; Satya Nadella: https://news.microsoft.com/events/wp-content/uploads/2026/11/Nadella_TRANSCRIPT_Ignite-Keynote_Nov-2026.pdf; Jensen Huang: https://fortune.com/2025/01/07/nvidias-jensen-huang-says-ai-agents-are-a-multi-trillion-dollar-opportunity/; Bill Gates: https://www.gatesnotes.com/ai-agents; Ethan Mollick: https://www.oneusefulthing.org/p/a-guide-to-which-ai-to-use-in-the?action=share*
+
+### From OpenClaw to Hermes to Always-On Agents
+
+Always-on agents arrived in three steps, each taking more of the set-up, the memory and the safety work off your desk. OpenClaw, the open-source agent that went viral in January 2026 (first called Clawdbot, then Moltbot), runs on your own machine and replies through messaging apps such as WhatsApp or Telegram: you wire it up and you own its security. Hermes Agent from Nous Research, also open source, remembers you across sessions and writes and improves its own skills as it works, on your laptop or a server. Hosted always-on agents such as Meta Muse, OpenAI Dots, Claude Duet, Grok Bot, Manus Cue and Gemini Spark are run for you: you sign in, connect your apps and approve each action. It is a shift in who runs the agent, not a product family tree, so choose by who hosts it, who holds the data and who approves each action.
+
+*Source: Wikipedia, OpenClaw; CNBC, 2 February 2026; Nous Research, Hermes Agent, https://github.com/nousresearch/hermes-agent (checked 28 November 2026).*
 
 Meta Muse (in Singapore since 27 October 2026) is the always-on agent used in all three activities. It connects to Gmail and Google Calendar, keeps watch on your inbox, nudges you before deadlines, builds small apps called Spaces from one prompt, and asks before sending or buying anything. Use read-only connector access where offered and approve every send yourself.
 
@@ -998,6 +1004,26 @@ The AI Coaching simulator gives you six fictional employees. Each fears the agen
 *Source: AI Coaching simulator, https://github.com/alfredang/AICoaching (six coaching scenarios); safe experiments are course suggestions.*
 
 In class, in pairs: open https://alfredang.github.io/AICoaching/ (Demo mode) and pick a worried employee. Coach for 6 to 10 turns with the four moves (hear the fear, explore their reality, co-create the role, agree a safe experiment), read the score out of 30 and the three tips, then vote your score band in the live poll (room 672894: below 30%, 30-50%, 50-75%, above 75%) and swap. Debrief: which line made the employee feel heard? Use fictional work details only.
+
+### From Doer to Work Owner
+
+Watch the job-redesign series From Programmer to Manager of 10 AI Agents (Tertiary Courses, seven YouTube Shorts: https://www.youtube.com/playlist?list=PLPdI2fYP86Pg). A programmer finds that AI now writes his code, falls behind on a project, leads the AI transformation and ends up managing ten AI agents. His job did not disappear; it moved from doing the work to owning it.
+
+|  | The doer (before) | The Work Owner (after) |
+|---|---|---|
+| The tasks | Does every task himself: code, reports, replies | Splits the work across agents and reviews what they produce |
+| Measured on | Hours worked and tickets closed | The outcome: on time and at the quality bar |
+| Decides | Waits for someone else to define good | Sets the goal and the bar, signs off and fixes the process |
+
+A Work Owner is the DRI of their own work: one named person per outcome, however many agents do the tasks. Write your own line: I own ___. Agents do ___. I check ___ before it ships.
+
+| Who | What they said |
+|---|---|
+| Marc Benioff (Chair and CEO, Salesforce, Earnings call, 26 Feb 2025) | “We’re the last generation of CEOs to only manage humans. … Every CEO going forward is going to manage humans and agents together.” |
+| Jensen Huang (Founder and CEO, NVIDIA, CES keynote, 6 Jan 2025) | “In a lot of ways, the IT department of every company is going to be the HR department of AI agents in the future.” |
+| Microsoft (2025 Work Trend Index, Report, 23 Apr 2025) | “As agents increasingly join the workforce, we’ll see the rise of the agent boss: someone who builds, delegates to, and manages agents to amplify their impact.” |
+
+*Source: Marc Benioff: https://www.crn.com/news/ai/2025/salesforce-q4-2025-earnings-ceo-benioff-dismisses-saas-danger-from-agentic-ai; Jensen Huang: https://finance.yahoo.com/news/nvidia-jensen-huang-says-over-133641233.html; Microsoft: https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born*
 
 ## A · AI Training That Builds Ability
 

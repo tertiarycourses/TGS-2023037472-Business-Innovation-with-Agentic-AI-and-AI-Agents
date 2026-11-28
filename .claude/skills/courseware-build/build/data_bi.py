@@ -335,7 +335,7 @@ AI_NATIVE_BY = {c["term"]: c for c in AI_NATIVE}
 SCHEDULE = {
  1: [
   ('9:30', '9:50', 20, 'admin', "Welcome, digital attendance, trainer, learning outcomes, your role as your company's AI consultant, ground rules, course materials and the SkillsFuture free AI subscription", 1),
-  ('9:50', '10:40', 50, 'topic', 'Topic 1 (Part A) - live poll; where companies get stuck; AI history and the 2023-2026 lenses; Agent Stairway (chatbot, agentic workflow, agentic AI, AI agents); always-on agents; the seven components; tools and skills; what leaders say about AI agents; six always-on agents, one page each', 1),
+  ('9:50', '10:40', 50, 'topic', 'Topic 1 (Part A) - live poll; where companies get stuck; AI history and the 2023-2026 lenses; Agent Stairway (chatbot, agentic workflow, agentic AI, AI agents); always-on agents; the seven components; tools and skills; what leaders say about AI agents; OpenClaw to Hermes to always-on agents; six always-on agents, one page each', 1),
   ('10:40', '11:00', 20, 'lab', 'Mini Activity - Try Meta Muse: connect your email, ask for your most important emails, then ask for a 15-second social media ad with an AI human avatar', 1),
   ('11:00', '11:15', 15, 'break', 'Tea break', 1),
   ('11:15', '12:10', 55, 'topic', 'Topic 1 (Part B) - Singapore and AgentSea; five ways humans and agents team up; use cases by function; nine-block BMC and the Meridian scenario; five capability gaps; value levers and opportunity scoring; Meridian demo: how to fill each BMC block; choose the first pilot', 1),
@@ -358,7 +358,7 @@ SCHEDULE = {
   ('12:20', '13:00', 40, 'topic', 'Topic 3 (Part B) - SCALE: five moves that make the change stick; A job redesign around decisions; AI coaching with GROW and the six simulator profiles', 3),
   ('13:00', '14:00', 60, 'lunch', 'Lunch break', 0),
   ('14:00', '14:10', 10, 'lab', 'AI Coaching Mini Activity - in pairs, coach a worried employee on the AI Coaching simulator, read the feedback, swap and debrief; live poll of the coaching scores', 3),
-  ('14:10', '14:35', 25, 'topic', 'Topic 3 (Part C) - AI training that builds ability; progressive change; buy-in (story, stakeholders, ADKAR); C-suite and managers lead by example', 3),
+  ('14:10', '14:35', 25, 'topic', 'Topic 3 (Part C) - from doer to Work Owner: the Programmer to AI Agent Manager video series and what leaders say; AI training that builds ability; progressive change; buy-in (story, stakeholders, ADKAR); C-suite and managers lead by example', 3),
   ('14:35', '15:05', 30, 'topic', 'Topic 3 (Part D) - L build AI into the workflow and processes; E evaluate and govern: policy stack, access, token cost drill, agent risks, six security principles; recap live poll; Meridian demo: how to fill each SCALE box', 3),
   ('15:05', '15:20', 15, 'break', 'Tea break', 3),
   ('15:20', '16:15', 55, 'activity', "Activity 3 (Part B) - activity introduction; 15-min team padlet discussion (org change, DRI, ontology); Muse drafts the change messages and the SCALE board; the group refines it and judges the decision (PP Task 3 evidence)", 3),

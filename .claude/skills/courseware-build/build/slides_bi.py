@@ -657,6 +657,7 @@ def topic1(D, C, mark):
         text(s, x + 1.4, y + 0.3, 3.0, 0.55, t, 23, INK, bold=True, font=SERIF)
         text(s, x + 1.4, y + 0.9, 3.0, 0.95, d, 15, MUTED, minpt=11)
     src(D, s, "Meta Muse app (Singapore, Nov 2026) · Meta Newsroom: Muse in Singapore, 27 Oct 2026", V.NEWS)
+    agent_evolution(D)   # v62 (owner): OpenClaw -> Hermes -> always-on agents, then the big six
     big_five(D)
     for a_ in APPS: app_page(D, a_)   # v54 (owner): one introduction + set-up page per always-on agent, back in; Gemini Spark added
     # --- Mini activity: try Meta Muse (v58 owner: three simple steps, right after the six always-on agents are introduced)
@@ -830,19 +831,34 @@ def sg_health(D):
                    "https://www.straitstimes.com/tech/new-platform-to-create-ai-agents-available-to-all-public-healthcare-professionals")])
 
 def agent_evolution(D):
-    s = D.new(dark=True); header(D, s, "Topic 1 · Deployment evolution", "OpenClaw → Self-Hosted Agents → Hosted Personal Agents",
-                                 "From a harness you run yourself to an always-on agent someone else hosts for you.")
-    for i, (top, mid, d) in enumerate([("OpenClaw", "Configurable harness", "Local or server tools and channels you wire up yourself."),
-                                       ("Self-hosted agents", "Desktop + skills", "On your own machine, e.g. Hermes Agent: local workflow, memory and reusable skills."),
-                                       ("Hosted agents", "Managed cloud", "Meta Muse, OpenAI Dots, Claude Duet, Grok Bot and Manus Cue."),
-                                       ("Your choice", "Work + control", "Access, oversight, cost and data boundaries decide the fit.")]):
+    """v62 (owner, 28 Nov 2026): OpenClaw -> Hermes -> always-on agents, back after the v53 cut. Facts checked 28 Nov 2026:
+    OpenClaw (formerly Clawdbot, then Moltbot; Peter Steinberger; renamed OpenClaw end Jan 2026): open source, runs locally, used
+    through messaging apps; security fears (Wikipedia; CNBC 2 Feb 2026; Forbes 30 Jan 2026). Hermes Agent (Nous Research, MIT):
+    persistent memory, creates and improves its own skills, runs on your machine or a server (GitHub README; hermes-agent.nousresearch.com)."""
+    s = D.new(dark=True); header(D, s, "Topic 1 · How always-on agents arrived", "OpenClaw → Hermes → Always-On Agents",
+                                 "Each step takes more of the set-up, the memory and the safety work off your desk.")
+    for i, (top, mid, d) in enumerate([
+            ("OpenClaw", "You wire it", "Open source. Runs on your own machine and replies in WhatsApp or Telegram. You own the set-up and the security."),
+            ("Hermes Agent", "It learns", "Nous Research, open source. Remembers you across sessions and writes its own skills as it works."),
+            ("Always-on agents", "Hosted for you", "Muse, Dots, Duet, Grok Bot, Cue and Gemini Spark: sign in, connect your apps, approve each action."),
+            ("Your choice", "Control or convenience", "Who hosts it, who holds the data and who approves each action decide the fit.")]):
         x = 0.6 + i * 3.05
         text(s, x, 2.45, 2.85, 0.4, top, 17, ACC, bold=True, font=SERIF, align="c", autofit=False)
-        circle(s, x + 0.43, 2.95, 2.0, ACC)
-        text(s, x + 0.43, 3.45, 2.0, 1.0, mid, 17, WHITE, bold=True, font=SERIF, align="c", anchor="m", minpt=12)
-        text(s, x, 5.1, 2.85, 0.9, d, 13, SOFT, align="c", minpt=10)
+        circle(s, x + 0.43, 2.95, 2.0, ACC if i < 3 else TEAL)
+        text(s, x + 0.53, 3.45, 1.8, 1.0, mid, 17, WHITE, bold=True, font=SERIF, align="c", anchor="m", minpt=12)
+        text(s, x, 5.08, 2.85, 1.2, d, 13, SOFT, align="c", minpt=10)
         if i < 3: text(s, x + 2.6, 3.65, 0.5, 0.6, "→", 28, ACC, bold=True, align="c", autofit=False)
-    tip(D, s, "A progression in deployment choices, not a product lineage: pick the level of control your business needs.", y=6.35)
+    tip(D, s, "A shift in who runs the agent, not a product family tree. Pick the control your business needs.", y=6.3)
+    src(D, s, "Wikipedia: OpenClaw · CNBC, 2 Feb 2026 · Nous Research: Hermes Agent (MIT licence)", "https://en.wikipedia.org/wiki/OpenClaw")
+    s.notes_slide.notes_text_frame.text = (
+        "Owner's sequence (v62): OpenClaw -> Hermes -> always-on agents. OpenClaw went viral in January 2026 (first Clawdbot, renamed Moltbot on 27 Jan 2026, "
+        "then OpenClaw): an open-source agent you run yourself and talk to through messaging apps; its power came with security fears and scams. "
+        "Sources: https://en.wikipedia.org/wiki/OpenClaw ; https://www.cnbc.com/2026/02/02/openclaw-open-source-ai-agent-rise-controversy-clawdbot-moltbot-moltbook.html ; "
+        "https://www.forbes.com/sites/ronschmelzer/2026/01/30/moltbot-molts-again-and-becomes-openclaw-pushback-and-concerns-grow/ . "
+        "Hermes Agent by Nous Research (MIT licence): persistent memory, creates skills from experience and improves them in use; runs on your own machine or a server. "
+        "Sources: https://github.com/nousresearch/hermes-agent ; https://hermes-agent.nousresearch.com/ . "
+        "Hosted always-on agents are the six on the next pages. It is a shift in who runs the agent, not a product lineage. Checked 28 Nov 2026.")
+    return s
 
 APPS = [
  dict(key="muse", kicker="Topic 1 · Always-on agent · Meta Muse", title="Meta Muse: What It Does and How to Set It Up",
@@ -1498,6 +1514,8 @@ def topic3(D, C, mark):
     N.coach_poll(D)   # v60 (owner): live poll of the coaching scores right after the mini activity
     # --- Part C: AI training, progressive change, buy-in, leaders by example
     mark("t3work")
+    import slides_v62 as W   # v62 (owner): job-redesign video series, doer -> Work Owner, three dated quotes
+    W.video_series(D); W.work_owner(D); W.work_owner_quotes(D)
     N.t3_training_ability(D)
     cards(D, "Topic 3 · A · AI training · three groups", "Train Three Groups, Three Different Ways", [
         ("Everyone", "Safe everyday use: what data goes in, how to check an answer, when to ask a person. Two hours, on their own work.", "users"),

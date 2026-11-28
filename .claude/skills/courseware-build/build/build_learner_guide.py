@@ -127,6 +127,13 @@ h3("What Leaders Say About AI Agents")
 import slides_v53 as _N
 tbl(["Leader", "What they said"], [(f"{w} ({r})", f"“{q}”") for w, r, q, *_ in _N.LEADERS] + [("Ethan Mollick (Wharton professor)", f"“{_N.MOLLICK[0]}”")], [2.0, 4.7])
 src("; ".join(f"{w}: {src_.split(' (')[0]}" for w, _, _, src_, *_ in _N.LEADERS) + f"; Ethan Mollick: {_N.MOLLICK[1]}")
+h3("From OpenClaw to Hermes to Always-On Agents")
+p("Always-on agents arrived in three steps, each taking more of the set-up, the memory and the safety work off your desk. OpenClaw, the open-source agent that went viral in January 2026 (first called Clawdbot, then Moltbot), "
+  "runs on your own machine and replies through messaging apps such as WhatsApp or Telegram: you wire it up and you own its security. Hermes Agent from Nous Research, also open source, "
+  "remembers you across sessions and writes and improves its own skills as it works, on your laptop or a server. Hosted always-on agents such as Meta Muse, OpenAI Dots, Claude Duet, Grok Bot, "
+  "Manus Cue and Gemini Spark are run for you: you sign in, connect your apps and approve each action. It is a shift in who runs the agent, not a product family tree, so choose by who hosts it, "
+  "who holds the data and who approves each action.")
+src("Wikipedia, OpenClaw; CNBC, 2 February 2026; Nous Research, Hermes Agent, https://github.com/nousresearch/hermes-agent (checked 28 November 2026).")
 p("Meta Muse (in Singapore since 27 October 2026) is the always-on agent used in all three activities. It connects to Gmail and Google Calendar, "
   "keeps watch on your inbox, nudges you before deadlines, builds small apps called Spaces from one prompt, and asks before sending "
   "or buying anything. Use read-only connector access where offered and approve every send yourself.")
@@ -474,6 +481,18 @@ tbl(["Person", "Coaching tension", "The job they own now", "Safe experiment"],
     [(f"{x['name']}, {x['role']}", x["tension"], x["owns"], x["trial"]) for x in B.COACH_PROFILES], [1.3, 1.2, 2.1, 2.1])
 src("AI Coaching simulator, https://github.com/alfredang/AICoaching (six coaching scenarios); safe experiments are course suggestions.")
 p("In class, in pairs: open https://alfredang.github.io/AICoaching/ (Demo mode) and pick a worried employee. Coach for 6 to 10 turns with the four moves (hear the fear, explore their reality, co-create the role, agree a safe experiment), read the score out of 30 and the three tips, then vote your score band in the live poll (room 672894: below 30%, 30-50%, 50-75%, above 75%) and swap. Debrief: which line made the employee feel heard? Use fictional work details only.")
+h3("From Doer to Work Owner")
+import slides_v62 as _W
+p("Watch the job-redesign series From Programmer to Manager of 10 AI Agents (Tertiary Courses, seven YouTube Shorts: " + _W.PLAYLIST + "). "
+  "A programmer finds that AI now writes his code, falls behind on a project, leads the AI transformation and ends up managing ten AI agents. "
+  "His job did not disappear; it moved from doing the work to owning it.")
+tbl(["", "The doer (before)", "The Work Owner (after)"], [
+    ("The tasks", "Does every task himself: code, reports, replies", "Splits the work across agents and reviews what they produce"),
+    ("Measured on", "Hours worked and tickets closed", "The outcome: on time and at the quality bar"),
+    ("Decides", "Waits for someone else to define good", "Sets the goal and the bar, signs off and fixes the process")], [1.3, 2.6, 2.8])
+p("A Work Owner is the DRI of their own work: one named person per outcome, however many agents do the tasks. Write your own line: I own ___. Agents do ___. I check ___ before it ships.")
+tbl(["Who", "What they said"], [(f"{w} ({r}, {when})", f"“{q}”") for w, r, q, when, _ in _W.WORK_OWNER_QUOTES], [2.0, 4.7])
+src("; ".join(f"{w}: {u}" for w, _, _, _, u in _W.WORK_OWNER_QUOTES))
 h2("A · AI Training That Builds Ability")
 p("Prosci reports that user proficiency is the largest AI adoption challenge (38% of those reported). One-off tool classes, e-learning completion targets, static policy decks and confidence surveys transfer knowledge only. Ability comes from practice on the person's own work, day-to-day coaching from their manager, teams judging real AI output together against named standards, and feedback on the output rather than self-rating. Make coaching visible: on one-to-one AI conversations, leaders rate themselves 3.55 of 5, while employees see 2.38.")
 src("Prosci, AI adoption challenges (Sep 2026): https://www.prosci.com/blog/ai-adoption-challenges-how-to-turn-adoption-into-business-value")
