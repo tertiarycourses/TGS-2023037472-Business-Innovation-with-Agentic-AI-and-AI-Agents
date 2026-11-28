@@ -125,3 +125,98 @@ def work_owner_quotes(D):
     footer(D, s)
     s.notes_slide.notes_text_frame.text = "\n".join(notes)
     return s
+
+
+# ------------------------------------------------------------------ v63 (owner, 28-29 Nov 2026): storyboard mini activity
+# After the playlist: each team films its coached person's move to Work Owner in 3 to 5 episodes and posts them to
+# its team padlet. Consistency comes from character sheets (owner's two sheets for the programmer series).
+SHEETS = [("programmer-sheet.jpg", "THE PROGRAMMER", "The programmer",
+           "Early 30s Singaporean Chinese man. Short black hair, black rectangular glasses, navy polo, dark jeans, white sneakers."),
+          ("hr-manager-sheet.jpg", "THE HR MANAGER", "The HR manager",
+           "Mid-40s Singaporean Chinese woman. Shoulder-length black hair, navy blazer, white blouse, black trousers, black heels.")]
+SHEET_PROMPT = ("Create a character sheet of [name, role]: [age, look, hair, clothes]. Three panels on a plain grey background: "
+                "1 full body without the head, 2 the back, 3 a close-up of the face.")
+EXAMPLE_PROMPT = [
+    "Create two video episodes.",
+    "Ep 1: A Singaporean Chinese programmer codes hard in his cubicle. The HR manager walks in and tells him he no longer needs to write code. He looks shocked.",
+    "Ep 2: The HR manager brings him to a bright new office and says he will now manage 10 staff. He asks who they are. She opens his computer and 10 AI agents fly out of the screen.",
+    "Use the two attached character sheets so both episodes stay consistent."]
+EPISODE_TEMPLATE = [
+    "Create [3-5] short video episodes, 9:16, about 10 seconds each, in a Singapore office.",
+    "Use the attached character sheets for [name] and [their manager] in every episode: same faces, hair and clothes.",
+    "Ep 1: [name] at work today, doing [the routine task the agent will take].",
+    "Ep 2: the manager says an AI agent will now do [task]; [name] looks worried.",
+    "Ep 3: [name] sets the goal and checks the agents' work: [the decision they now own].",
+    "Ep 4-5 (optional): the first win; [name] shows the result to the team.",
+]
+
+
+def video_mini(D):
+    """v63 (owner, 29 Nov 2026, after QA gate 22a): in class, each team creates its two character sheets with the sheet prompt and
+    storyboards a 3-5 episode change story for staff (A6: information flow to stakeholders); the video is optional, after class."""
+    from slides_bi import qr
+    s = D.new(); header(D, s, "Topic 3 · A · Storyboard mini activity · 10 min · teams", "Mini Activity: Storyboard the Move to Work Owner",
+                        "Your team tells one coached person's change story for staff in 3 to 5 episodes: today's job, the agent arrives, they own the work.")
+    import data_bi as B
+    steps = [("Pick your person", ", ".join(p["name"] for p in B.COACH_PROFILES[:-1]) + " or " + B.COACH_PROFILES[-1]["name"] + ": the one your team coached."),
+             ("Create two sheets", "Run the sheet prompt (slide after next) for your person and their manager in Meta Muse or your AI image tool."),
+             ("Storyboard 3 to 5 episodes", "One line each: today's routine job → the agent arrives → they set the goal, check the agents, sign off."),
+             ("Name what changes", "The work the agents take, the decisions the person keeps, who sees the results."),
+             ("Post to your padlet", "Both sheets and the storyboard, with the person's name and the work they own now.")]
+    for i, (t_, d) in enumerate(steps):
+        y = 2.4 + i * 0.8
+        circle(s, 0.6, y + 0.04, 0.5, ACC)
+        text(s, 0.6, y + 0.04, 0.5, 0.5, str(i + 1), 16, WHITE, bold=True, font=SERIF, align="c", anchor="m", autofit=False)
+        text(s, 1.25, y - 0.02, 2.35, 0.6, t_, 16, INK, bold=True, font=SERIF, anchor="m", minpt=12)
+        text(s, 3.65, y - 0.02, 3.8, 0.7, d, 12, MUTED, anchor="m", minpt=9.5)
+    card(s, 7.7, 2.3, 5.0, 4.05, fill=CHAR)
+    text(s, 7.9, 2.38, 4.6, 0.32, "SCAN YOUR TEAM PADLET", 12, ACC, bold=True, autofit=False)
+    for k, (team, code) in enumerate(B.PADLET_TEAMS):
+        r, c = divmod(k, 3)
+        cx = 7.95 + c * 1.6 + (0.8 if r == 1 else 0)
+        y = 2.78 + r * 1.8
+        qr(s, B.PADLET_URL + code, cx + 0.1, y, 1.1, dark=True)
+        text(s, cx - 0.1, y + 1.12, 1.5, 0.28, team, 12, WHITE, bold=True, align="c", autofit=False)
+        t = text(s, cx - 0.1, y + 1.38, 1.5, 0.26, code, 11, "F2B49B", bold=True, font=K.MONO, align="c", autofit=False)
+        t.click_action.hyperlink.address = B.PADLET_URL + code
+    tip(D, s, "A change story lets the people who will live the change see the job they will own. Filming the episodes is optional, after class.", y=6.45, label="WHY")
+    s.notes_slide.notes_text_frame.text = (
+        "Storyboard mini activity (v63, owner request; owner's decision 29 Nov 2026 after QA gate 22a: in class = two character sheets + storyboard; video optional after class). "
+        "Teams of 3-5, same teams as the padlets. Each team picks ONE of the six AI Coaching profiles it coached, runs the character-sheet prompt for that person and their "
+        "manager, and writes a 3-5 episode change story for staff: the move from today's role to Work Owner, owning the outcome and directing the agents. "
+        "SCALE A (Augment people) and A6 (information flow among stakeholders). Fictional people only; no real colleagues' faces or names. "
+        f"Posts go on the team padlet ({B.PADLET_URL}<code>; QR codes on the slide). Debrief: which episode shows the decision the person now owns?")
+    return s
+
+
+def character_sheets(D):
+    s = D.new(); header(D, s, "Topic 3 · A · Storyboard mini activity · character sheets", "Lock the Look First: One Sheet per Character",
+                        "Three panels per character kept the programmer series consistent. Make one for your person and one for their manager.")
+    for i, (img, lab, name, d) in enumerate(SHEETS):
+        y = 2.3 + i * 2.2
+        picture(s, asset("characters", img), 0.6, y, maxw=6.3, maxh=2.0)
+        s.shapes[-1]._element.nvPicPr.cNvPr.set("descr", f"Character sheet: {name}, three panels")
+        text(s, 7.25, y + 0.2, 5.4, 0.36, lab, 13, ACC, bold=True, autofit=False)
+        text(s, 7.25, y + 0.6, 5.4, 1.3, d, 15, INK, font=SERIF, minpt=11)
+    s.notes_slide.notes_text_frame.text = (
+        "Sheet prompt (also on the next slide): " + SHEET_PROMPT + " Owner's character sheets (v63) for the 'From Programmer to Manager of 10 AI Agents' series. Why sheets: AI video tools redraw a person "
+        "in every clip; attaching the same sheet to every prompt keeps face, hair and clothes stable across episodes. Teams make one sheet for their "
+        "coached person and one for that person's manager. Fictional people only.")
+    return s
+
+
+def episode_prompt(D):
+    s = D.new(); header(D, s, "Topic 3 · A · Storyboard mini activity · the prompts", "One Prompt, Two Sheets, Episodes That Match",
+                        "Left: the prompt behind the series. Right: the sheet prompt to run now, and the episode prompt for after class.")
+    for j, (lab, lines, dk) in enumerate([("THE PROMPT BEHIND THE SERIES", EXAMPLE_PROMPT, True),
+                                          ("YOUR TEAM'S PROMPTS · FILL THE [ ]", EPISODE_TEMPLATE, False)]):
+        x, w = (0.6, 5.0) if dk else (5.8, 6.9)
+        card(s, x, 2.35, w, 4.05, fill=CHAR if dk else WHITE)
+        text(s, x + 0.28, 2.5, w - 0.55, 0.35, lab, 12, ACC if not dk else "F2B49B", bold=True, autofit=False)
+        body = lines if dk else ["1 · IN CLASS, ONE PER PERSON:", SHEET_PROMPT, "", "2 · AFTER CLASS, OPTIONAL:"] + lines
+        text(s, x + 0.28, 2.92, w - 0.55, 3.38, "\n".join(body), 12.5, WHITE if dk else INK, minpt=10, lh=1.08)
+    tip(D, s, "Run prompt 1 twice: your person and their manager. If you film later, attach both sheets to every episode.", y=6.5)
+    s.notes_slide.notes_text_frame.text = (
+        "Left: the owner's prompt for the first two clips of the programmer series (lightly edited for grammar). Right: the template for the team's "
+        "coached person. The last episode must show the Work Owner moment: the person sets the goal, checks the agents' output and signs off.")
+    return s

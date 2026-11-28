@@ -493,6 +493,18 @@ tbl(["", "The doer (before)", "The Work Owner (after)"], [
 p("A Work Owner is the DRI of their own work: one named person per outcome, however many agents do the tasks. Write your own line: I own ___. Agents do ___. I check ___ before it ships.")
 tbl(["Who", "What they said"], [(f"{w} ({r}, {when})", f"“{q}”") for w, r, q, when, _ in _W.WORK_OWNER_QUOTES], [2.0, 4.7])
 src("; ".join(f"{w}: {u}" for w, _, _, _, u in _W.WORK_OWNER_QUOTES))
+h3("Storyboard Mini Activity: The Move to Work Owner (10 Minutes, Teams)")
+p("Right after the playlist, each team (the same teams as the padlets) tells the change story of the person it coached, for the staff who will live the change. "
+  "Pick one AI Coaching profile (" + ", ".join(x["name"] for x in B.COACH_PROFILES[:-1]) + " or " + B.COACH_PROFILES[-1]["name"] + "), then:")
+bl(["Create two character sheets with the sheet prompt below, in Meta Muse or your AI image tool: your person and their manager. Three panels each on a plain background: full body without the head, the back, a close-up of the face.",
+    "Storyboard 3 to 5 episodes, one line each: today's routine job, the agent arrives and the worry, then the person sets the goal, checks the agents' work and signs off.",
+    "Name what changes: the work the agents take, the decisions the person keeps, and who sees the results.",
+    "Post both sheets and the storyboard to your team padlet with the person's name and one line on the work they own now. Filming the episodes with the episode prompt is optional, after class."])
+for _f, _lab, _name, _d in _W.SHEETS:
+    img(os.path.join(IMG, "characters", _f), f"Character sheet, {_name}: {_d}", 6.3)
+p("Character sheet prompt: " + _W.SHEET_PROMPT)
+p("The prompt behind the programmer series: " + " ".join(_W.EXAMPLE_PROMPT))
+p("Episode prompt (optional, after class): " + " ".join(_W.EPISODE_TEMPLATE) + " Use fictional people only.")
 h2("A · AI Training That Builds Ability")
 p("Prosci reports that user proficiency is the largest AI adoption challenge (38% of those reported). One-off tool classes, e-learning completion targets, static policy decks and confidence surveys transfer knowledge only. Ability comes from practice on the person's own work, day-to-day coaching from their manager, teams judging real AI output together against named standards, and feedback on the output rather than self-rating. Make coaching visible: on one-to-one AI conversations, leaders rate themselves 3.55 of 5, while employees see 2.38.")
 src("Prosci, AI adoption challenges (Sep 2026): https://www.prosci.com/blog/ai-adoption-challenges-how-to-turn-adoption-into-business-value")

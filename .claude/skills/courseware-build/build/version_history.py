@@ -86,4 +86,7 @@ V61 = ("61", "28 November 2026",
 V62 = ("62", "28 November 2026",
        "Topic 1: OpenClaw → Hermes → always-on agents slide restored. Topic 3: job-redesign video series and the shift from doer to Work Owner, with three dated quotes.",
        "Dr. Alfred Ang")
-ALL = PRIOR + [V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, V55, V56, V57, V58, V59, V60, V61, V62]
+V63 = ("63", "28 November 2026",
+       "Topic 3: 10-minute storyboard mini activity after the playlist: character sheets and a 3-5 episode change story of the person each team coached becoming a Work Owner; video optional after class. Parts C and D 5 minutes shorter.",
+       "Dr. Alfred Ang")
+ALL = PRIOR + [V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, V55, V56, V57, V58, V59, V60, V61, V62, V63]

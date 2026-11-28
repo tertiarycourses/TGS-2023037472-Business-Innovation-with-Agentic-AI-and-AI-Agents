@@ -1513,9 +1513,11 @@ def topic3(D, C, mark):
     coach_demo(D, "Topic 3 · A · AI Coaching Mini Activity · 10 min · pairs")
     N.coach_poll(D)   # v60 (owner): live poll of the coaching scores right after the mini activity
     # --- Part C: AI training, progressive change, buy-in, leaders by example
-    mark("t3work")
     import slides_v62 as W   # v62 (owner): job-redesign video series, doer -> Work Owner, three dated quotes
-    W.video_series(D); W.work_owner(D); W.work_owner_quotes(D)
+    mark("videomini")   # v63 (owner): the playlist, then a 10-min storyboard mini activity (sheets + storyboard; video optional)
+    W.video_series(D); W.video_mini(D); W.character_sheets(D); W.episode_prompt(D)
+    mark("t3work")
+    W.work_owner(D); W.work_owner_quotes(D)
     N.t3_training_ability(D)
     cards(D, "Topic 3 · A · AI training · three groups", "Train Three Groups, Three Different Ways", [
         ("Everyone", "Safe everyday use: what data goes in, how to check an answer, when to ask a person. Two hours, on their own work.", "users"),

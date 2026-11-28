@@ -26,7 +26,7 @@ ROUTES = [("Welcome", ("admin", "t1")), ("Topic 1 (Part A)", ("t1", "mini_muse")
           ("Activity 1 (Part A)", ("labs1", "act1")), ("Activity 1 (Part B)", ("act1", "t1end")), ("Topic 2 (Part A)", ("t2", "t2step3")),
           ("Topic 2 (Part B)", ("t2step3", "t2test")), ("Topic 2 (Part C)", ("t2test", "act2a")), ("Activity 2 (Part A)", ("act2a", "act2b")),
           ("Activity 2 (Part B)", ("act2b", "t2end")), ("Topic 3 (Part A)", ("t3", "act3a")), ("Activity 3 (Part A)", ("act3a", "t3scale")),
-          ("Topic 3 (Part B)", ("t3scale", "coachmini")), ("AI Coaching Mini Activity", ("coachmini", "t3work")), ("Topic 3 (Part C)", ("t3work", "t3loop")), ("Topic 3 (Part D)", ("t3loop", "act3")),
+          ("Topic 3 (Part B)", ("t3scale", "coachmini")), ("AI Coaching Mini Activity", ("coachmini", "videomini")), ("Storyboard Mini Activity", ("videomini", "t3work")), ("Topic 3 (Part C)", ("t3work", "t3loop")), ("Topic 3 (Part D)", ("t3loop", "act3")),
           ("Activity 3 (Part B)", ("act3", "t3end")), ("Course recap", ("wrap", "assess")),
           ("Written", ("assess", "end")), ("Practical", ("assess", "end"))]
 def slides_for(text):
@@ -121,9 +121,11 @@ for cv in B.CANVASES:
     lab_ = next(L for L in B.LABS if L["canvas"] == cv["key"])
     assert lab_["minutes"] == sched, f"Activity {cv['num']}: lab says {lab_['minutes']} min, schedule gives {sched} min"
 doc.add_paragraph("AI Coaching Mini Activity (10 min, Day 2): in pairs, learners coach a worried employee on the AI Coaching simulator (https://alfredang.github.io/AICoaching/), read its feedback (a score out of 30), vote the score band in a live poll (below 30%, 30-50%, 50-75%, above 75%), swap and debrief. It is practice for SCALE A (Augment people), not a PP activity.")
+doc.add_paragraph("Storyboard Mini Activity (10 min, Day 2, after the Programmer to AI Agent Manager playlist): each team picks the AI Coaching profile it coached, creates two character sheets with the sheet prompt (the person and their manager: full body without head, back, close-up face) and storyboards a 3- to 5-episode change story for staff (A6: information flow to stakeholders) of the person's move to Work Owner, then posts the sheets and storyboard to its team padlet. Filming the episodes is optional, after class. Not a PP activity.")
 doc.add_paragraph("Mini Activity (20 min): right after the six always-on agents are introduced, learners try Meta Muse in three steps (connect email, ask for the most important emails, ask for a 15-second social media ad with an AI human avatar) using the first section of Activity 1 Instructions. It is separate from the three PP group-board activities. A current offline prompts.html is included in activities/.")
+doc.add_page_break()   # v63 QA: the heading and header row were stranded at a page foot
 H("Activities (one per learning outcome)")
-at = doc.add_table(rows=0, cols=5); at.style = "Table Grid"; head(at, ["Activity", "What learners do", "Group board", "Topic · LO", "Assessment evidence"])
+at = doc.add_table(rows=0, cols=5); at.style = "Table Grid"; head(at, ["Activity", "What learners do", "Group board", "Topic · LO", "PP evidence"])
 for L in B.LABS:
     cv = B.CANVAS[L["canvas"]]; c = at.add_row().cells
     cell(c[0], f"Activity {cv['num']}", bold=True, fill=TOPIC_FILL)

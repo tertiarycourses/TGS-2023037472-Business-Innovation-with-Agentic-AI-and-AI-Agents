@@ -1,6 +1,6 @@
 # Learner Guide — Business Innovation with Agentic AI and AI Agents
 
-**TGS-2023037472 · Version 62 · 28 November 2026 · Tertiary Infotech Academy Pte Ltd**
+**TGS-2023037472 · Version 63 · 28 November 2026 · Tertiary Infotech Academy Pte Ltd**
 
 # About This Course
 
@@ -1024,6 +1024,25 @@ A Work Owner is the DRI of their own work: one named person per outcome, however
 | Microsoft (2025 Work Trend Index, Report, 23 Apr 2025) | “As agents increasingly join the workforce, we’ll see the rise of the agent boss: someone who builds, delegates to, and manages agents to amplify their impact.” |
 
 *Source: Marc Benioff: https://www.crn.com/news/ai/2025/salesforce-q4-2025-earnings-ceo-benioff-dismisses-saas-danger-from-agentic-ai; Jensen Huang: https://finance.yahoo.com/news/nvidia-jensen-huang-says-over-133641233.html; Microsoft: https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born*
+
+### Storyboard Mini Activity: The Move to Work Owner (10 Minutes, Teams)
+
+Right after the playlist, each team (the same teams as the padlets) tells the change story of the person it coached, for the staff who will live the change. Pick one AI Coaching profile (Sarah, David, Mei Ling, Arjun, Aisha or Farah), then:
+
+- Create two character sheets with the sheet prompt below, in Meta Muse or your AI image tool: your person and their manager. Three panels each on a plain background: full body without the head, the back, a close-up of the face.
+- Storyboard 3 to 5 episodes, one line each: today's routine job, the agent arrives and the worry, then the person sets the goal, checks the agents' work and signs off.
+- Name what changes: the work the agents take, the decisions the person keeps, and who sees the results.
+- Post both sheets and the storyboard to your team padlet with the person's name and one line on the work they own now. Filming the episodes with the episode prompt is optional, after class.
+
+*[Figure: Character sheet, The programmer: Early 30s Singaporean Chinese man. Short black hair, black rectangular glasses, navy polo, dark jeans, white sneakers.]*
+
+*[Figure: Character sheet, The HR manager: Mid-40s Singaporean Chinese woman. Shoulder-length black hair, navy blazer, white blouse, black trousers, black heels.]*
+
+Character sheet prompt: Create a character sheet of [name, role]: [age, look, hair, clothes]. Three panels on a plain grey background: 1 full body without the head, 2 the back, 3 a close-up of the face.
+
+The prompt behind the programmer series: Create two video episodes. Ep 1: A Singaporean Chinese programmer codes hard in his cubicle. The HR manager walks in and tells him he no longer needs to write code. He looks shocked. Ep 2: The HR manager brings him to a bright new office and says he will now manage 10 staff. He asks who they are. She opens his computer and 10 AI agents fly out of the screen. Use the two attached character sheets so both episodes stay consistent.
+
+Episode prompt (optional, after class): Create [3-5] short video episodes, 9:16, about 10 seconds each, in a Singapore office. Use the attached character sheets for [name] and [their manager] in every episode: same faces, hair and clothes. Ep 1: [name] at work today, doing [the routine task the agent will take]. Ep 2: the manager says an AI agent will now do [task]; [name] looks worried. Ep 3: [name] sets the goal and checks the agents' work: [the decision they now own]. Ep 4-5 (optional): the first win; [name] shows the result to the team. Use fictional people only.
 
 ## A · AI Training That Builds Ability
 

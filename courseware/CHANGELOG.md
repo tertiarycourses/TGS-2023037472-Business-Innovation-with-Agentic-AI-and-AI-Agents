@@ -1,3 +1,39 @@
+## v63 · 28 November 2026
+
+- Topic 3: a 10-minute team Storyboard Mini Activity right after the job-redesign playlist (slides 177-179). Each team picks the AI Coaching profile it coached, creates two character sheets with the sheet prompt (the person and their manager: full body without the head, back, close-up face), storyboards a 3- to 5-episode change story for staff of the person's move to Work Owner and posts both to its team padlet (QR codes on the slide). Filming the episodes is optional, after class (owner's decision after QA gate 22a). The owner's programmer and HR manager sheets and the prompt behind the series are the model.
+- Timetable Day 2: Storyboard Mini Activity 14:10-14:20; Topic 3 Part C 14:20-14:40 (was 25 min); Part D 14:40-15:05 (was 30 min). Day and LU3 minutes unchanged.
+- 250 slides. LP, LG, FG v25 and AP v27 aligned. Assessment papers v44 unchanged.
+
+## v62 · 28 November 2026
+
+- Topic 1: "OpenClaw → Hermes → Always-On Agents" restored before the six always-on agents (reverses the v53 cut), with sources on the slide.
+- Topic 3, after the AI Coaching poll: the playlist "From Programmer to Manager of 10 AI Agents" (screenshot plays all seven; Episodes 1 and 4 embedded), "Stop Doing the Work. Start Owning It." (doer to Work Owner, the DRI of their own work) and three dated quotes (Benioff, Feb 2025; Huang, Jan 2025; Microsoft Work Trend Index, Apr 2025).
+- 247 slides. LP, LG, FG v24 and AP v26 aligned. Assessment papers v44 unchanged.
+
+## v61 · 28 November 2026
+
+- Activity 2 board: box titles numbered 1-9 to match the board's circles; each question line names its plan step ("Step N ·"). Meridian board screenshot re-captured. Paste-Muse parser keeps titles that contain a colon.
+- 243 slides. FG v23 and AP v25 (version rows). Assessment papers v44 unchanged.
+
+## v60 · 28 November 2026
+
+- Live poll of the AI Coaching simulator scores right after the mini activity (bands below 30%, 30-50%, 50-75%, above 75%, shown with their scores out of 30).
+- Activity 3 introduced before its team padlet, as in Activities 1 and 2.
+- 243 slides. FG v22 and AP v24 aligned. Assessment papers v44 unchanged.
+
+## v59 · 28 November 2026
+
+- Activities 1 and 2 introduce the activity and its board before the team padlet.
+- One live recap poll each for Topics 2 and 3 replaces the 12 clickable knowledge-check slides.
+- Bonus topic opens with Karpathy's HackerTube and an embedded video.
+- 242 slides. FG v21 and AP v23 aligned. Assessment papers v44 unchanged.
+
+## v58 · 28 November 2026
+
+- Topic 1 follows the C34 Ghana Topic 1 flow with the BMC activity kept: room poll and live poll; the stairway chatbot → agentic workflow → agentic AI → AI agents; tools vs skills; what leaders say about AI agents; three options for Meridian (pilot, queue, park). No Topic 1 knowledge check.
+- Muse mini activity in three steps right after the six always-on agents (10:40-11:00). Trainer card shows four certification badges.
+- 251 slides. FG v20 and AP v22 aligned. Assessment papers v44 unchanged.
+
 ## v57 · 23 November 2026
 
 - One flow in every topic: the knowledge check, then the Meridian demo, then the team padlet talk, then the group fills its own board. The knowledge check moved ahead of the demo, so the demo, the 15-minute padlet discussion and the activity now run back to back in Topics 1, 2 and 3.
