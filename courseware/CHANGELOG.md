@@ -1,3 +1,9 @@
+## v65 · 29 November 2026
+
+- Bonus topic rebuilt for Meta Muse (owner request): tune Muse by editing SOUL.md (rules) and MEMORY.md (company, pilot, KPIs, projects) at Assistant icon → Identity → Soul / Memory, with copy-ready sections and an undo; plan four KPI cards and a project tracker; brief Muse to build a Space; check, refine and share the Space link in the team's WhatsApp group. Worked example: Meridian's Space (link and QR). Karpathy's HackerTube slides stay as the inspiration. The coding-agent (Codex / Claude Code) and Sites steps are removed from the bonus.
+- LG bonus section, LP note, FG bonus row and the activities README rewritten to match.
+- 253 slides. FG v27 and AP v29 aligned. Assessment papers v44 unchanged.
+
 ## v64 · 29 November 2026
 
 - Bonus topic: a new slide after HackerTube quotes Karpathy's prompt word for word ("Let's write our own YouTube clone based on whatever videos have been recommended on Hacker News."), his follow-up once the server was up (update, deploy, secure, harden and optimize), the five things Claude did and the three he did himself (Google Cloud API key, server, domain). Same text in the LG bonus section.

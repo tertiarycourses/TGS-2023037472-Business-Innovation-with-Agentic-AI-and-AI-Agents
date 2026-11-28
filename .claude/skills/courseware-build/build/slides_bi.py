@@ -1156,50 +1156,10 @@ def bonus_karpathy_prompt(D, KB):
     return s
 
 def bonus(D, C, mark):
-    """v54 (owner): continue Topic 3 by vibe coding a dashboard that shows the AI transformation's progress."""
-    KB = "Bonus · Vibe code the dashboard"
-    mark("bonus")
-    bonus_open(D)
-    bonus_karpathy(D, KB)   # v59 (owner): Karpathy's HackerTube + video, right after the opener
-    bonus_karpathy_prompt(D, KB)   # v64 (owner): his prompt, word for word, and who did what
-    icons(D, KB + " · Plan the panels", "Six Panels, Each One Answers a Question the CEO Asks", [
-        ("gauge", "Are we hitting targets?", "Results vs baseline and target, from Activity 2"),
-        ("trend", "Is it getting better?", "Weekly trend of the main metric"),
-        ("layers", "Is the change sticking?", "SCALE progress, from Activity 3"),
-        ("map", "How far have we rolled out?", "Teams or sites live vs planned"),
-        ("shield", "Is it safe?", "Guardrail blocks, escalations, incidents"),
-        ("gavel", "What do we decide?", "Decisions, owners, go / hold / stop")], cols=3,
-        sub="A dashboard is not decoration. If a panel does not change a decision, cut it.",
-        tipt="Same numbers as your Activity 2 plan; same letters as your SCALE board. Nothing new to invent.")
-    prompt(D, KB + " · Brief the agent", "Brief the Coding Agent Like a Product Manager", DASH_PROMPT,
-           sub="Vibe coding: you describe what you want in plain English; the agent writes the code. Paste your real, approved numbers under the brief.",
-           side=[("target", "Say who it is for", "The CEO, every Monday, in two minutes."),
-                 ("eyecheck", "Only your numbers", "Ask it to list every number and its source."),
-                 ("lock", "No personal data", "Totals and rates, never names or NRIC.")],
-           label="PROMPT TEMPLATE · replace the [brackets]")
-    flow(D, KB + " · Build and check", "Describe, Generate, Check, Refine, Share", [
-        ("folder", "Open a coding agent", "Codex in the ChatGPT desktop app, or Claude Code; start a new folder."),
-        ("chat", "Paste the brief", "Brief plus your approved numbers."),
-        ("eye", "Check every number", "Open the page; compare each figure with its source."),
-        ("wand", "Refine in plain English", "\u201cMake the trend bigger\u201d, \u201cadd a phone layout\u201d."),
-        ("rocket", "Share with Sites", "The owner approves who can see it, then share the link.")],
-        sub="Vibe coding is fast. Checking is your job: a wrong number on a CEO dashboard costs more than no dashboard.")
-    s = D.new()
-    header(D, s, KB + " · Worked example", "Meridian's Dashboard: Day-90 Proof on One Page",
-           "Results vs targets, the 13-week trend, SCALE progress, rollout, guardrails, readiness and this week's decisions.")
-    picture(s, asset("screenshots", "meridian-ai-dashboard.png"), 0.6, 2.3, maxw=8.9, maxh=4.5)
-    card(s, 9.8, 2.3, 2.9, 4.5, fill=CHAR)
-    qr(s, MERIDIAN_DOWNLOADS, 10.4, 2.55, 1.7, dark=True)
-    t = text(s, 9.95, 4.45, 2.6, 0.55, "Open course Activities", 13, "7FB8B6", bold=True, align="c", autofit=False)
-    t.click_action.hyperlink.address = MERIDIAN_DOWNLOADS
-    text(s, 9.95, 5.08, 2.6, 1.45, "Download meridian-ai-dashboard.html and open it in a browser. Fictitious company, synthetic figures.", 13, SOFT, align="c", minpt=9.5)
-    icons(D, KB + " · Review before sharing", "Check the Dashboard Before the CEO Sees It", [
-        ("file", "Every number has a source", "Plan, board or system, with a date"),
-        ("target", "Targets match the plan", "No target quietly moved"),
-        ("lock", "No personal data", "Totals and rates only"),
-        ("user", "Every decision has an owner", "A name, a date and go / hold / stop")], cols=4,
-        sub="Replace Meridian's example with approved figures from your own company.")
-    return s
+    """v65 (owner, 29 Nov 2026): build the AI transformation dashboard in Muse (SOUL.md / MEMORY.md, a Space with KPI cards and a
+    project tracker, shared by link on WhatsApp). Karpathy's HackerTube slides stay as the inspiration."""
+    import slides_v65 as M
+    M.bonus(D, C, mark, bonus_karpathy, bonus_karpathy_prompt)
 
 # ================================================================== TOPIC 2
 def topic2(D, C, mark):

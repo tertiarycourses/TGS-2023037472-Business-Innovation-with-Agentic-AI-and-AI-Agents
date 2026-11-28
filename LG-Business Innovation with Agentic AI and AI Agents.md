@@ -1,6 +1,6 @@
 # Learner Guide — Business Innovation with Agentic AI and AI Agents
 
-**TGS-2023037472 · Version 64 · 29 November 2026 · Tertiary Infotech Academy Pte Ltd**
+**TGS-2023037472 · Version 65 · 29 November 2026 · Tertiary Infotech Academy Pte Ltd**
 
 # About This Course
 
@@ -1344,38 +1344,73 @@ Check: Your final decision is in your own words; you can name what changed it.
 
 - Screenshot view, then Download PNG or PDF. Keep it for PP Task 3.
 
-# Bonus Topic — Vibe Code Your AI Transformation Dashboard
+# Bonus Topic — Build Your AI Transformation Dashboard in Muse
 
-Continue from Topic 3. Turn the numbers in your Activity 2 plan and the progress on your SCALE board into one live page your CEO opens every Monday. Vibe coding means you describe the dashboard in plain English and a coding agent (Codex in the ChatGPT desktop app, or Claude Code) writes the code. Checking every number is still your job. This project is self-paced, outside the contact hours and not assessed.
+Continue from Topic 3. Turn the numbers in your Activity 2 plan and the projects on your Activity 3 board into one interactive dashboard: four KPI cards and a project tracker, built by Meta Muse as a Space and shared with your team on WhatsApp. No coding: you describe it and Muse builds it. Checking every number is still your job. This project is self-paced, outside the contact hours and not assessed.
 
 Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe coding”, wrote that he was fed up with YouTube’s recommendations and asked Claude Code (Opus 5.5 on medium effort) for his own. In about two hours Claude went through the Hacker News comments from 2007 to 2026 (43 million, per his X post), kept the 40,000 that recommend a YouTube video, and built and deployed HackerTube (hackertube.org): 6,454 videos across 150 topics. His prompt, word for word: “Let’s write our own YouTube clone based on whatever videos have been recommended on Hacker News.” Once the server was up, he gave Claude its IP address and told it to update, deploy, secure, harden and optimize the code. His only manual work was a Google Cloud API key, a server and a domain name. Source: his blog post, karpathy.bearblog.dev/hacker-tube (31 Oct 2026). Watch the 6:46 explainer: https://www.youtube.com/watch?v=TL0V9b2r2Q8 (Taelo Kim, 7 Nov 2026).
 
-| Panel | The CEO's question | Where the numbers come from |
+### Step 1: Tune Muse With SOUL.md and MEMORY.md
+
+Two plain-text files shape every answer Muse gives you. SOUL.md is who your Muse is: its core truths, boundaries and personality. MEMORY.md holds the facts about you that Muse has saved; Muse adds to it as you chat. Open either in the Muse app: tap the Assistant icon, then Identity, then Soul (SOUL.md) or Memory (MEMORY.md), edit the text and save.
+
+| Add to SOUL.md (rules) | Add to MEMORY.md (facts) |
+|---|---|
+| ## When I work on our AI transformation
+- Lead with the number, then one line why.
+- Ask me before you send, post or share.
+- Mark every estimated number.
+- Push back on a KPI with no owner/target. | ## Our AI transformation
+- Company: [name], [industry], [staff].
+- Pilot: [process]; DRI: [role].
+- Target: [metric] [from] → [to] by [date].
+- KPIs every Monday: [four KPIs].
+- Projects: [name, owner, stage, due].
+- Never store NRIC, salaries, client names. |
+
+Test it: ask “What do you remember about our AI transformation?” and “How will you report a KPI to me?”. To undo, ask Muse “Go back to your default personality” or ask it to forget a topic; Settings, Data Controls, Reset wipes everything and cannot be undone. Store business facts only: no NRIC, salaries or customer names.
+
+*Source: Meta Help Center, How to manage your Muse data: https://www.meta.com/help/superintelligence/2225571704857152/ ; How to customize Muse's personality and memories: https://www.meta.com/help/superintelligence/995796179982326/ (checked 29 November 2026).*
+
+### Step 2: Plan Four KPI Cards and a Project Tracker
+
+| Part | What it shows | Meridian example (fictitious) |
 |---|---|---|
-| Results vs targets | Are we hitting targets? | Activity 2: baseline, target and current value of each metric |
-| Trend | Is it getting better? | Weekly values of the main metric, with the target line |
-| SCALE progress | Is the change sticking? | Activity 3: one percentage and one line of evidence per letter |
-| Rollout | How far have we rolled out? | Teams or sites live vs planned |
-| Guardrails | Is it safe? | Actions blocked, escalations and incidents this month |
-| Decisions | What do we decide? | Decision, owner, due date and go / hold / stop |
+| KPI card: main result | The pilot metric against baseline and target | 10.7 min per request; target 11 or less; was 18 |
+| KPI card: adoption | How many people use the agent | 77.5% of coordinators |
+| KPI card: quality | The counter-metric you must not break | Complaints 1.7%, kept at or below 2% |
+| KPI card: safety | What the guardrails stopped | 14 actions blocked by guardrails |
+| Project tracker | Project, owner, stage, due, status, next step | Triage agent at scale; client reports next; fault predictor parked |
 
-### Worked Example: Meridian’s Dashboard
+### Step 3: Ask Muse to Build the Space, Then Share It
 
-Meridian’s dashboard shows the day-90 proof on one page: 10.7 minutes per request against a target of 11, quality 95.1%, complaints 1.7%, adoption 77.5%, 10 of 30 buildings live, 14 actions blocked by guardrails and this week’s decisions with their owners. Meridian is fictitious and every figure is synthetic. Download meridian-ai-dashboard.html from the course Activities folder and open it in a browser.
+Brief Muse in a chat and replace the brackets:
 
-*[Figure: Meridian AI transformation dashboard (fictitious example)]*
+| Prompt to paste into a Muse chat |
+|---|
+| Build me a space called "AI Transformation Dashboard"
+for [company].
+Top row: four KPI cards:
+- [main result: baseline → target]
+- [adoption %]
+- [hours or S$ saved this month]
+- [escalations and blocked actions]
+Each card: value, target, trend arrow, green/amber/red.
+Below: a project tracker with Project, Owner, Stage
+(idea / pilot / scale / parked), Due date, Status and
+Next step. Let me add, edit and tick off projects.
+Use only numbers in my MEMORY.md or pasted here;
+mark estimates. No personal data. Easy to read on a phone. |
 
-- Before you share: every number has a source and a date; targets match the plan; no personal data, only totals and rates; every decision has an owner.
-- Share with Sites (or your company's approved tool) only after the accountable owner approves who can see it.
+- Check every number against its source and refine by chatting (“sort projects by due date”, “flag overdue in red”).
+- Share: copy the Space's share link and post it in your team's WhatsApp group. Anyone with the link can open the Space without a Muse account, so share it only where the numbers may be seen.
+- Before you share: every number has a source and a date; targets match the plan; no personal data, only totals and rates; every project has an owner.
 
-### Create Your Stakeholder Page With Codex
+### Worked Example: Meridian’s Space
 
-1. Bring in the change story, stakeholder map, messages, approvals and feedback routes from your SCALE board. Add evidence, owners and milestones from the Activity 2 plan.
-2. Give Codex one promise, each audience’s questions and its next action. Ask for a mobile-friendly page with the rollout timeline, human approval gates, results and feedback routes.
-3. Verify figures, claims, contact routes and accessibility on a phone and desktop. Get approval from the owner of the rollout and agree who should see the page.
-4. If you are authorised to share the page, ask Codex to publish with Sites. Confirm the audience settings and test access with the intended group.
+Meridian’s Space, built in Muse and shared as a link: https://muse.ai/s/meridian-ai-transformation-dashboard-kxl6excsxhcxbma/y7S3e_mQfde8vs5GQAR4Z2mbQbSSdOljvgFAyFKfAIQ . Meridian is fictitious and every figure is synthetic.
 
-For current Sites access and hosting terms, see https://learn.chatgpt.com/docs/sites.
+*[Figure: Meridian AI transformation dashboard as a Muse Space (fictitious example)]*
 
 # Assessment Preparation
 
@@ -1403,11 +1438,11 @@ For current Sites access and hosting terms, see https://learn.chatgpt.com/docs/s
 | Test set | Real, anonymised cases with agreed answers, used to test an agent before anyone relies on it |
 | Capability register | One row per agent: process, owner, backup owner, playbook, controls, measure |
 | Atrophy trap | Losing judgement by always deferring to AI |
-| Codex / Sites | OpenAI's coding agent / its website builder and host in ChatGPT and Codex |
+| Codex | OpenAI's coding agent, in ChatGPT and as a desktop app |
 
 # References
 
 - IMDA, Model AI Governance Framework for Agentic AI v1.5 (20 May 2026).
 - Enterprise Singapore, media release on AI initiatives (27 Oct 2026).
 - The Straits Times, 24 Aug 2026: AI agent platform for all public healthcare professionals.
-- Meta Newsroom, Muse in Singapore (27 Oct 2026); Meta Help, Connectors; Klarna press release (Feb 2024); OpenAI Sites docs (18 Nov 2026).
+- Meta Newsroom, Muse in Singapore (27 Oct 2026) and Spaces (6 Nov 2026, https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/); Meta Help, Connectors and Muse data (Soul.md, Memory.md); Klarna press release (Feb 2024).

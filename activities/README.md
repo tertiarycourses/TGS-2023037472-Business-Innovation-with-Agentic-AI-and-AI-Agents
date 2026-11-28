@@ -8,7 +8,7 @@ The first section of Activity 1 Instructions is the earlier 20-minute Meta Muse 
 
 Topic 3 interactive tools (download and open in a browser): activity-03-sustain-and-operate-with-ai-agents-scale/ai-readiness-scorecard.html (Activity 3 Part A) and token-cost-calculator.html (Topic 3 token budget drill).
 
-Bonus sample: download [meridian-ai-dashboard.html](meridian-ai-dashboard.html) and open it in your browser. It is the dashboard the bonus topic asks you to vibe code: Meridian’s results against targets, SCALE progress, rollout, guardrails and decisions (fictitious company, synthetic figures).
+Bonus: build your AI transformation dashboard as a Meta Muse Space (KPI cards and a project tracker) and share the link on WhatsApp. Worked example, Meridian’s Space: https://muse.ai/s/meridian-ai-transformation-dashboard-kxl6excsxhcxbma/y7S3e_mQfde8vs5GQAR4Z2mbQbSSdOljvgFAyFKfAIQ (fictitious company, synthetic figures). The older HTML sample meridian-ai-dashboard.html stays in this folder.
 
 | Activity | Title | Topic | Group board | Instructions |
 |---|---|---|---|---|

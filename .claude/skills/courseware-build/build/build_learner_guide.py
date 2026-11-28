@@ -647,9 +647,10 @@ p("Team padlet (15 minutes, after this introduction): " + B.PADLET_TALK[3][0] + 
 X.append(("canvas", "change", "steps"))   # v60 (owner): Activity 3 also introduces the board before the padlet
 
 # ------------------------------------------------------------------ v54 bonus topic (owner): vibe code an AI transformation dashboard
-h1("Bonus Topic — Vibe Code Your AI Transformation Dashboard")
-p("Continue from Topic 3. Turn the numbers in your Activity 2 plan and the progress on your SCALE board into one live page your CEO opens every Monday. "
-  "Vibe coding means you describe the dashboard in plain English and a coding agent (Codex in the ChatGPT desktop app, or Claude Code) writes the code. "
+h1("Bonus Topic — Build Your AI Transformation Dashboard in Muse")
+import slides_v65 as _M
+p("Continue from Topic 3. Turn the numbers in your Activity 2 plan and the projects on your Activity 3 board into one interactive dashboard: "
+  "four KPI cards and a project tracker, built by Meta Muse as a Space and shared with your team on WhatsApp. No coding: you describe it and Muse builds it. "
   "Checking every number is still your job. This project is self-paced, outside the contact hours and not assessed.")
 p("Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe coding”, wrote that he was fed up with YouTube’s recommendations and asked Claude Code (Opus 5.5 on medium effort) for his own. "
   "In about two hours Claude went through the Hacker News comments from 2007 to 2026 (43 million, per his X post), kept the 40,000 that recommend a YouTube video, "
@@ -658,26 +659,30 @@ p("Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe codin
   "Once the server was up, he gave Claude its IP address and told it to update, deploy, secure, harden and optimize the code. "
   "His only manual work was a Google Cloud API key, a server and a domain name. Source: his blog post, karpathy.bearblog.dev/hacker-tube (31 Oct 2026). "
   "Watch the 6:46 explainer: https://www.youtube.com/watch?v=TL0V9b2r2Q8 (Taelo Kim, 7 Nov 2026).")
-tbl(["Panel", "The CEO's question", "Where the numbers come from"], [
-    ("Results vs targets", "Are we hitting targets?", "Activity 2: baseline, target and current value of each metric"),
-    ("Trend", "Is it getting better?", "Weekly values of the main metric, with the target line"),
-    ("SCALE progress", "Is the change sticking?", "Activity 3: one percentage and one line of evidence per letter"),
-    ("Rollout", "How far have we rolled out?", "Teams or sites live vs planned"),
-    ("Guardrails", "Is it safe?", "Actions blocked, escalations and incidents this month"),
-    ("Decisions", "What do we decide?", "Decision, owner, due date and go / hold / stop")], [1.4, 1.7, 3.6])
-h3("Worked Example: Meridian’s Dashboard")   # v56: H3 keeps the TOC on one page
-p("Meridian’s dashboard shows the day-90 proof on one page: 10.7 minutes per request against a target of 11, quality 95.1%, complaints 1.7%, adoption 77.5%, "
-  "10 of 30 buildings live, 14 actions blocked by guardrails and this week’s decisions with their owners. Meridian is fictitious and every figure is synthetic. "
-  "Download meridian-ai-dashboard.html from the course Activities folder and open it in a browser.")
-img(os.path.join(IMG, "screenshots", "meridian-ai-dashboard.png"), "Meridian AI transformation dashboard (fictitious example)", 6.0)
-bl(["Before you share: every number has a source and a date; targets match the plan; no personal data, only totals and rates; every decision has an owner.",
-    "Share with Sites (or your company's approved tool) only after the accountable owner approves who can see it."])
-h3("Create Your Stakeholder Page With Codex")
-ol(["Bring in the change story, stakeholder map, messages, approvals and feedback routes from your SCALE board. Add evidence, owners and milestones from the Activity 2 plan.",
-    "Give Codex one promise, each audience’s questions and its next action. Ask for a mobile-friendly page with the rollout timeline, human approval gates, results and feedback routes.",
-    "Verify figures, claims, contact routes and accessibility on a phone and desktop. Get approval from the owner of the rollout and agree who should see the page.",
-    "If you are authorised to share the page, ask Codex to publish with Sites. Confirm the audience settings and test access with the intended group."])
-p("For current Sites access and hosting terms, see https://learn.chatgpt.com/docs/sites.")
+h3("Step 1: Tune Muse With SOUL.md and MEMORY.md")
+p("Two plain-text files shape every answer Muse gives you. SOUL.md is who your Muse is: its core truths, boundaries and personality. "
+  "MEMORY.md holds the facts about you that Muse has saved; Muse adds to it as you chat. Open either in the Muse app: "
+  "tap the Assistant icon, then Identity, then Soul (SOUL.md) or Memory (MEMORY.md), edit the text and save.")
+tbl(["Add to SOUL.md (rules)", "Add to MEMORY.md (facts)"], [("\n".join(_M.SOUL_ADD), "\n".join(_M.MEMORY_ADD))], [3.35, 3.35])
+p("Test it: ask “What do you remember about our AI transformation?” and “How will you report a KPI to me?”. To undo, ask Muse “Go back to your default personality” "
+  "or ask it to forget a topic; Settings, Data Controls, Reset wipes everything and cannot be undone. Store business facts only: no NRIC, salaries or customer names.")
+src("Meta Help Center, How to manage your Muse data: " + _M.HELP_DATA + " ; How to customize Muse's personality and memories: " + _M.HELP_PERSONALITY + " (checked 29 November 2026).")
+h3("Step 2: Plan Four KPI Cards and a Project Tracker")
+tbl(["Part", "What it shows", "Meridian example (fictitious)"], [
+    ("KPI card: main result", "The pilot metric against baseline and target", "10.7 min per request; target 11 or less; was 18"),
+    ("KPI card: adoption", "How many people use the agent", "77.5% of coordinators"),
+    ("KPI card: quality", "The counter-metric you must not break", "Complaints 1.7%, kept at or below 2%"),
+    ("KPI card: safety", "What the guardrails stopped", "14 actions blocked by guardrails"),
+    ("Project tracker", "Project, owner, stage, due, status, next step", "Triage agent at scale; client reports next; fault predictor parked")], [1.5, 2.6, 2.6])
+h3("Step 3: Ask Muse to Build the Space, Then Share It")
+p("Brief Muse in a chat and replace the brackets:")
+tbl(["Prompt to paste into a Muse chat"], [(_M.SPACE_PROMPT,)], [6.7])
+bl(["Check every number against its source and refine by chatting (“sort projects by due date”, “flag overdue in red”).",
+    "Share: copy the Space's share link and post it in your team's WhatsApp group. Anyone with the link can open the Space without a Muse account, so share it only where the numbers may be seen.",
+    "Before you share: every number has a source and a date; targets match the plan; no personal data, only totals and rates; every project has an owner."])
+h3("Worked Example: Meridian’s Space")
+p("Meridian’s Space, built in Muse and shared as a link: " + _M.MERIDIAN_SPACE + " . Meridian is fictitious and every figure is synthetic.")
+img(os.path.join(IMG, "screenshots", "meridian-muse-space.png"), "Meridian AI transformation dashboard as a Muse Space (fictitious example)", 6.0)
 
 # ------------------------------------------------------------------ labs
 h1("Assessment Preparation")
@@ -691,11 +696,11 @@ tbl(["Term", "Meaning"], [("Agentic AI", "A goal-directed AI system that plans, 
      ("MCP", "Model Context Protocol: a standard way to connect agents to business systems"), ("Outcome contract", "Population, baseline, target, owner, counter-metric"),
      ("TCO", "Total cost of ownership over three years"), ("Token", "The unit AI models are billed in; about 750 words per 1,000 tokens"),
      ("Test set", "Real, anonymised cases with agreed answers, used to test an agent before anyone relies on it"),
-     ("Capability register", "One row per agent: process, owner, backup owner, playbook, controls, measure"), ("Atrophy trap", "Losing judgement by always deferring to AI"), ("Codex / Sites", "OpenAI's coding agent / its website builder and host in ChatGPT and Codex")], [1.8, 4.9])
+     ("Capability register", "One row per agent: process, owner, backup owner, playbook, controls, measure"), ("Atrophy trap", "Losing judgement by always deferring to AI"), ("Codex", "OpenAI's coding agent, in ChatGPT and as a desktop app")], [1.8, 4.9])
 h1("References")
 bl(["IMDA, Model AI Governance Framework for Agentic AI v1.5 (20 May 2026).", "Enterprise Singapore, media release on AI initiatives (27 Oct 2026).",
     "The Straits Times, 24 Aug 2026: AI agent platform for all public healthcare professionals.",
-    "Meta Newsroom, Muse in Singapore (27 Oct 2026); Meta Help, Connectors; Klarna press release (Feb 2024); OpenAI Sites docs (18 Nov 2026)."])
+    "Meta Newsroom, Muse in Singapore (27 Oct 2026) and Spaces (6 Nov 2026, https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/); Meta Help, Connectors and Muse data (Soul.md, Memory.md); Klarna press release (Feb 2024)."])
 
 # ------------------------------------------------------------------ canvas renderer helper (MD + DOCX share the data)
 def canvas_rows(key):
