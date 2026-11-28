@@ -72,21 +72,24 @@ V57 = ("57", "23 November 2026",
        "Each topic: knowledge check, Meridian demo of every box, team padlet talk, then the board; six AI Coaching profiles.",
        "Dr. Alfred Ang")
 V58 = ("58", "28 November 2026",
-       "Topic 1 reordered, BMC kept: live polls; four-step stairway; Topic 1 knowledge check and invite slide removed; 3-step Muse after the agents; padlet inside Activity 1; Day 1 re-timed.",
+       "Topic 1 reordered (BMC kept): live polls, four-step stairway, leaders' quotes; 3-step Muse mini activity.",
        "Dr. Alfred Ang")
 V59 = ("59", "28 November 2026",
-       "Activities 1-2 introduced before the team padlet; live recap polls replace the Topic 2-3 knowledge checks; bonus opens with Karpathy's HackerTube (Claude Code, two hours) and a video.",
+       "Activities 1-2 introduced before the padlet; recap live polls replace knowledge checks; HackerTube bonus.",
        "Dr. Alfred Ang")
 V60 = ("60", "28 November 2026",
        "Live poll of the AI Coaching scores after the mini activity; Activity 3 introduced before the team padlet, as in Activities 1-2.",
        "Dr. Alfred Ang")
 V61 = ("61", "28 November 2026",
-       "Activity 2 board boxes numbered 1-9 to match the board; each box names its plan step (Step 1-5) under the title. Meridian board screenshot re-captured.",
+       "Activity 2 board boxes numbered 1-9; each box names its plan step.",
        "Dr. Alfred Ang")
 V62 = ("62", "28 November 2026",
-       "Topic 1: OpenClaw → Hermes → always-on agents slide restored. Topic 3: job-redesign video series and the shift from doer to Work Owner, with three dated quotes.",
+       "OpenClaw → Hermes → always-on agents (Topic 1); Work Owner video series and quotes (Topic 3).",
        "Dr. Alfred Ang")
 V63 = ("63", "28 November 2026",
-       "Topic 3: 10-minute storyboard mini activity after the playlist: character sheets and a 3-5 episode change story of the person each team coached becoming a Work Owner; video optional after class. Parts C and D 5 minutes shorter.",
+       "Storyboard mini activity after the playlist: character sheets, 3-5 episode change story; Parts C-D 5 min shorter.",
        "Dr. Alfred Ang")
-ALL = PRIOR + [V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, V55, V56, V57, V58, V59, V60, V61, V62, V63]
+V64 = ("64", "29 November 2026",
+       "Bonus: Karpathy's HackerTube prompt, word for word, and who did what.",
+       "Dr. Alfred Ang")
+ALL = PRIOR + [V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64]

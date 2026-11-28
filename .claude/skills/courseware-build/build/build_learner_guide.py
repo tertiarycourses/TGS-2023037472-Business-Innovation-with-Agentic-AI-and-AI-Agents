@@ -654,7 +654,9 @@ p("Continue from Topic 3. Turn the numbers in your Activity 2 plan and the progr
 p("Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe coding”, wrote that he was fed up with YouTube’s recommendations and asked Claude Code (Opus 5.5 on medium effort) for his own. "
   "In about two hours Claude went through the Hacker News comments from 2007 to 2026 (43 million, per his X post), kept the 40,000 that recommend a YouTube video, "
   "and built and deployed HackerTube (hackertube.org): 6,454 videos across 150 topics. "
-  "His only manual work was an API key, a server and a domain name. Source: his blog post, karpathy.bearblog.dev/hacker-tube (31 Oct 2026). "
+  "His prompt, word for word: “Let’s write our own YouTube clone based on whatever videos have been recommended on Hacker News.” "
+  "Once the server was up, he gave Claude its IP address and told it to update, deploy, secure, harden and optimize the code. "
+  "His only manual work was a Google Cloud API key, a server and a domain name. Source: his blog post, karpathy.bearblog.dev/hacker-tube (31 Oct 2026). "
   "Watch the 6:46 explainer: https://www.youtube.com/watch?v=TL0V9b2r2Q8 (Taelo Kim, 7 Nov 2026).")
 tbl(["Panel", "The CEO's question", "Where the numbers come from"], [
     ("Results vs targets", "Are we hitting targets?", "Activity 2: baseline, target and current value of each metric"),

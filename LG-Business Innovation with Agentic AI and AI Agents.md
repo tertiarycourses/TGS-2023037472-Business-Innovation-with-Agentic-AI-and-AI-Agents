@@ -1,6 +1,6 @@
 # Learner Guide — Business Innovation with Agentic AI and AI Agents
 
-**TGS-2023037472 · Version 63 · 28 November 2026 · Tertiary Infotech Academy Pte Ltd**
+**TGS-2023037472 · Version 64 · 29 November 2026 · Tertiary Infotech Academy Pte Ltd**
 
 # About This Course
 
@@ -1034,13 +1034,13 @@ Right after the playlist, each team (the same teams as the padlets) tells the ch
 - Name what changes: the work the agents take, the decisions the person keeps, and who sees the results.
 - Post both sheets and the storyboard to your team padlet with the person's name and one line on the work they own now. Filming the episodes with the episode prompt is optional, after class.
 
-*[Figure: Character sheet, The programmer: Early 30s Singaporean Chinese man. Short black hair, black rectangular glasses, navy polo, dark jeans, white sneakers.]*
+*[Figure: Character sheet, The programmer: An early-30s Singaporean Chinese man, short black hair, black rectangular glasses, navy polo and jeans.]*
 
-*[Figure: Character sheet, The HR manager: Mid-40s Singaporean Chinese woman. Shoulder-length black hair, navy blazer, white blouse, black trousers, black heels.]*
+*[Figure: Character sheet, The HR manager: A mid-40s Singaporean Chinese woman, shoulder-length black hair, navy blazer and white blouse.]*
 
 Character sheet prompt: Create a character sheet of [name, role]: [age, look, hair, clothes]. Three panels on a plain grey background: 1 full body without the head, 2 the back, 3 a close-up of the face.
 
-The prompt behind the programmer series: Create two video episodes. Ep 1: A Singaporean Chinese programmer codes hard in his cubicle. The HR manager walks in and tells him he no longer needs to write code. He looks shocked. Ep 2: The HR manager brings him to a bright new office and says he will now manage 10 staff. He asks who they are. She opens his computer and 10 AI agents fly out of the screen. Use the two attached character sheets so both episodes stay consistent.
+The prompt behind the programmer series: Create two video episodes. Ep 1: A Singaporean Chinese programmer codes hard in his cubicle. The HR manager walks in and tells him he no longer needs to write code. He looks shocked. Ep 2: The HR manager brings him to a bright new office and says he will now manage 10 staff. He asks who they are. She opens his computer and 10 AI agents fly out of the screen. Use two character sheets (show the full body without head, back body, and close-up face) to ensure the two clips are consistent.
 
 Episode prompt (optional, after class): Create [3-5] short video episodes, 9:16, about 10 seconds each, in a Singapore office. Use the attached character sheets for [name] and [their manager] in every episode: same faces, hair and clothes. Ep 1: [name] at work today, doing [the routine task the agent will take]. Ep 2: the manager says an AI agent will now do [task]; [name] looks worried. Ep 3: [name] sets the goal and checks the agents' work: [the decision they now own]. Ep 4-5 (optional): the first win; [name] shows the result to the team. Use fictional people only.
 
@@ -1348,7 +1348,7 @@ Check: Your final decision is in your own words; you can name what changed it.
 
 Continue from Topic 3. Turn the numbers in your Activity 2 plan and the progress on your SCALE board into one live page your CEO opens every Monday. Vibe coding means you describe the dashboard in plain English and a coding agent (Codex in the ChatGPT desktop app, or Claude Code) writes the code. Checking every number is still your job. This project is self-paced, outside the contact hours and not assessed.
 
-Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe coding”, wrote that he was fed up with YouTube’s recommendations and asked Claude Code (Opus 5.5 on medium effort) for his own. In about two hours Claude went through the Hacker News comments from 2007 to 2026 (43 million, per his X post), kept the 40,000 that recommend a YouTube video, and built and deployed HackerTube (hackertube.org): 6,454 videos across 150 topics. His only manual work was an API key, a server and a domain name. Source: his blog post, karpathy.bearblog.dev/hacker-tube (31 Oct 2026). Watch the 6:46 explainer: https://www.youtube.com/watch?v=TL0V9b2r2Q8 (Taelo Kim, 7 Nov 2026).
+Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe coding”, wrote that he was fed up with YouTube’s recommendations and asked Claude Code (Opus 5.5 on medium effort) for his own. In about two hours Claude went through the Hacker News comments from 2007 to 2026 (43 million, per his X post), kept the 40,000 that recommend a YouTube video, and built and deployed HackerTube (hackertube.org): 6,454 videos across 150 topics. His prompt, word for word: “Let’s write our own YouTube clone based on whatever videos have been recommended on Hacker News.” Once the server was up, he gave Claude its IP address and told it to update, deploy, secure, harden and optimize the code. His only manual work was a Google Cloud API key, a server and a domain name. Source: his blog post, karpathy.bearblog.dev/hacker-tube (31 Oct 2026). Watch the 6:46 explainer: https://www.youtube.com/watch?v=TL0V9b2r2Q8 (Taelo Kim, 7 Nov 2026).
 
 | Panel | The CEO's question | Where the numbers come from |
 |---|---|---|

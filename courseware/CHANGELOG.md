@@ -1,3 +1,9 @@
+## v64 · 29 November 2026
+
+- Bonus topic: a new slide after HackerTube quotes Karpathy's prompt word for word ("Let's write our own YouTube clone based on whatever videos have been recommended on Hacker News."), his follow-up once the server was up (update, deploy, secure, harden and optimize), the five things Claude did and the three he did himself (Google Cloud API key, server, domain). Same text in the LG bonus section.
+- Slide 178-179 use the owner's exact character descriptions and prompt line ("Use two character sheets (show the full body without head, back body, and close-up face) to ensure the two clips are consistent."). Version-record rows shortened so no record spills onto a near-blank page.
+- 251 slides. LP, LG, FG v26 and AP v28 aligned. Assessment papers v44 unchanged.
+
 ## v63 · 28 November 2026
 
 - Topic 3: a 10-minute team Storyboard Mini Activity right after the job-redesign playlist (slides 177-179). Each team picks the AI Coaching profile it coached, creates two character sheets with the sheet prompt (the person and their manager: full body without the head, back, close-up face), storyboards a 3- to 5-episode change story for staff of the person's move to Work Owner and posts both to its team padlet (QR codes on the slide). Filming the episodes is optional, after class (owner's decision after QA gate 22a). The owner's programmer and HR manager sheets and the prompt behind the series are the model.

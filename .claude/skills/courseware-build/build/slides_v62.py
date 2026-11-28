@@ -131,16 +131,16 @@ def work_owner_quotes(D):
 # After the playlist: each team films its coached person's move to Work Owner in 3 to 5 episodes and posts them to
 # its team padlet. Consistency comes from character sheets (owner's two sheets for the programmer series).
 SHEETS = [("programmer-sheet.jpg", "THE PROGRAMMER", "The programmer",
-           "Early 30s Singaporean Chinese man. Short black hair, black rectangular glasses, navy polo, dark jeans, white sneakers."),
+           "An early-30s Singaporean Chinese man, short black hair, black rectangular glasses, navy polo and jeans."),
           ("hr-manager-sheet.jpg", "THE HR MANAGER", "The HR manager",
-           "Mid-40s Singaporean Chinese woman. Shoulder-length black hair, navy blazer, white blouse, black trousers, black heels.")]
+           "A mid-40s Singaporean Chinese woman, shoulder-length black hair, navy blazer and white blouse.")]
 SHEET_PROMPT = ("Create a character sheet of [name, role]: [age, look, hair, clothes]. Three panels on a plain grey background: "
                 "1 full body without the head, 2 the back, 3 a close-up of the face.")
 EXAMPLE_PROMPT = [
     "Create two video episodes.",
     "Ep 1: A Singaporean Chinese programmer codes hard in his cubicle. The HR manager walks in and tells him he no longer needs to write code. He looks shocked.",
     "Ep 2: The HR manager brings him to a bright new office and says he will now manage 10 staff. He asks who they are. She opens his computer and 10 AI agents fly out of the screen.",
-    "Use the two attached character sheets so both episodes stay consistent."]
+    "Use two character sheets (show the full body without head, back body, and close-up face) to ensure the two clips are consistent."]
 EPISODE_TEMPLATE = [
     "Create [3-5] short video episodes, 9:16, about 10 seconds each, in a Singapore office.",
     "Use the attached character sheets for [name] and [their manager] in every episode: same faces, hair and clothes.",
