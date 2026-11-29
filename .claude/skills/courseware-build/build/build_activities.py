@@ -56,7 +56,7 @@ def lab_html(L):
         h.append('<h2>At the end of Topic 1: Activity 1 — Your Company BMC (80 min)</h2>')
     lead = "Start here, after the Meridian demo, the Activity 1 overview and the BMC board" if L["n"] == 1 else "Start here, after the Meridian demo and the Activity 2 introduction" if L["n"] == 2 else "Start here, after the Meridian demo and the Activity 3 introduction"
     if L["n"] == 3:   # v66 (owner): the micro-drama screenings open Activity 3's padlet slot
-        h.append('<div class="note"><b>First: micro-drama screenings (5 min).</b> Upload by the 15:05 tea break and post the YouTube URL on your padlet; the screenings open Activity 3 Part B at 15:20. Each team opens its URL, plays one episode (about a minute) and says which decision the person now owns. The discussion below then runs 10 minutes.</div>')
+        h.append('<div class="note"><b>First: micro-drama screenings (5 min).</b> Upload by the 15:05 tea break and post the YouTube URL on your padlet; the screenings open Activity 3 Part B at 15:25. Each team opens its URL, plays one episode (about a minute) and says which decision the person now owns. The discussion below then runs 10 minutes.</div>')
     h.append(f'<div class="note"><b>{lead}: team padlet discussion ({"10" if L["n"] == 3 else "15"} min, as a group).</b> {e(q)} Join your team padlet at '
              '<b>alfredang.github.io/padlet</b> with your team code and your name, post one idea per card in this topic\'s column, then build the activity board together.<ol>'
              + ''.join(f'<li>{e(x)}</li>' for x in pts) + '</ol>'

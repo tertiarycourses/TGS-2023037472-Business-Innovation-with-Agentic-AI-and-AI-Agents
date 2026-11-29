@@ -35,12 +35,13 @@
  "t3loop": 196,
  "t3gov": 204,
  "t3cost": 206,
- "t3review": 226,
- "act3": 232,
- "lab13": 239,
- "t3end": 240,
- "bonus": 240,
- "wrap": 250,
- "assess": 252,
- "end": 256
+ "secmini": 214,
+ "t3review": 216,
+ "act3": 222,
+ "lab13": 229,
+ "t3end": 230,
+ "bonus": 230,
+ "wrap": 240,
+ "assess": 242,
+ "end": 246
 }

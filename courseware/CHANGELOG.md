@@ -1,3 +1,10 @@
+## v69 · 30 November 2026
+
+- AI security streamlined (owner request): Topic 3 E Evaluate taught it on 14 slides (five risks overview, a lab page, five risk pages, six principles and one page each). Now two pages: five agent risks with what each looks like at Meridian and the fix that holds, and six controls with one real lesson each.
+- New AI Security Mini Activity (10 min, Day 2 14:55-15:05) on the AI Agent Security Lab, https://alfredang.github.io/AISecurity/ (source alfredang/AISecurity): teams run Lab 1 (prompt injection) and Lab 2 (jailbreak), switch on one defence at a time, post the defence that held on their padlet; a debrief slide follows (a rule in the prompt is a request, a check in code is a rule).
+- Timetable: Topic 3 Part D 14:40-14:55; the day-90 numbers, recap poll and Meridian demo move after tea as Part E (15:20-15:25); Activity 3 Part B 15:25-16:20 (55 min, unchanged); course recap and assessment briefing 16:20-16:30 (10 min).
+- README links the new lab. LP, LG, FG v31 and AP v33 aligned. Assessment papers v44 unchanged.
+
 ## v68 · 29 November 2026
 
 - HackerTube removed from the bonus (owner request): the four slides (Karpathy's HackerTube with its video, his one-sentence prompt, our HackerTube build, the Muse rebuild prompt) are gone, and so are the matching LG section, LP and FG notes, README and activities README lines. The bonus now opens with tuning Muse (SOUL.md and MEMORY.md); the dashboard Space and the two connector errands are unchanged.

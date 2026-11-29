@@ -104,4 +104,7 @@ V67 = ("67", "29 November 2026",
 V68 = ("68", "29 November 2026",
        "HackerTube slides removed from the bonus; the bonus now opens with tuning Muse (SOUL.md and MEMORY.md).",
        "Dr. Alfred Ang")
-ALL = PRIOR + [V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68]
+V69 = ("69", "30 November 2026",
+       "AI security in Topic 3 cut to two pages; new AI Security Mini Activity on the AI Agent Security Lab (alfredang.github.io/AISecurity).",
+       "Dr. Alfred Ang")
+ALL = PRIOR + [V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69]
