@@ -1,3 +1,9 @@
+## v67 · 29 November 2026
+
+- AI Agent Security Lab (owner request): a browser simulator at https://alfredang.github.io/AICoaching/security/ with five labs (prompt injection, jailbreak, data leakage, shadow AI, bias and blame). Live mode runs Anthropic Claude Haiku 5.5 with the learner's own key (kept in the browser tab); demo mode runs without a key. Each defence is tagged in the prompt (a request) or in code (a rule).
+- The five agent-risk slides now teach each attack in three steps, one key idea and defences tagged by where they live, with a link to its lab; a new slide introduces the lab with a QR code. LG risk bullets and the FG Part D row match.
+- 259 slides. LP, LG, FG v29 and AP v31 aligned. Assessment papers v44 unchanged.
+
 ## v66 · 29 November 2026
 
 - Topic 3 reordered so the picture of AI transformation comes first (owner request): what it is (outputs to outcomes, value in redesigned work, who owns AI), the five components as SCALE in plain words (clickable), the pitfalls (six reasons, worries, the job-loss fear) and a new success-factors-and-pitfalls table; then the readiness diagnostic; then SCALE in letter order: S buy-in, C sponsor/CEO/future organisation/DRIs/staged rollout, A jobs/coaching/training, L process and feedback, E governance, security, cost and the day-90 numbers. Every Topic 3 kicker names the letter and its word.

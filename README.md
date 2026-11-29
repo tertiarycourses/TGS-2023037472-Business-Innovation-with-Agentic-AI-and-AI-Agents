@@ -27,7 +27,7 @@ A hands-on WSQ course built on the Business Model Canvas, a five-step 90-day act
 | Current Meta Muse prompt templates | Download [activities/prompts.html](activities/prompts.html) from the course materials and open it in a browser |
 | Meridian demo boards (read-only) | [Activity 1](https://alfredang.github.io/bcm/?join=meridian-activity-1) · [Activity 2](https://alfredang.github.io/bcm/?join=meridian-activity-2) · [Activity 3](https://alfredang.github.io/bcm/?join=meridian-activity-3): a finished board for the fictitious Meridian Services |
 | AI Coaching simulator (Topic 3 demo) | [alfredang.github.io/AICoaching](https://alfredang.github.io/AICoaching/): practise coaching a worried employee; demo mode or your own OpenAI / MiniMax / Anthropic (Claude Haiku 5.5) key |
-| Courseware version | v66 · 29 November 2026 · 258 slides |
+| Courseware version | v67 · 29 November 2026 · 259 slides |
 
 ## About the course
 
@@ -66,6 +66,7 @@ The 20-minute Meta Muse mini activity follows the six always-on agents (connect 
 - **Activity Studio** (live boards, no login: create a board, everyone joins by QR code or Board ID): https://alfredang.github.io/bcm/
 - **Team padlets** (a 15-minute slot in each activity, after the activity and its board are introduced; in Activity 3 it opens with 5 minutes of micro-drama screenings from the YouTube links the teams posted; join with your team code and your name): [Catalyst W2GQC7](https://alfredang.github.io/padlet/?room=W2GQC7) · [Horizon XBMF8X](https://alfredang.github.io/padlet/?room=XBMF8X) · [Momentum 5APT8X](https://alfredang.github.io/padlet/?room=5APT8X) · [Pioneer JRSUDS](https://alfredang.github.io/padlet/?room=JRSUDS) · [Quantum B39XG6](https://alfredang.github.io/padlet/?room=B39XG6)
 - **Current Meta Muse prompt templates**: download [activities/prompts.html](activities/prompts.html), open it in a browser, fill the blanks and copy into Muse. The public website may contain an earlier revision.
+- **AI Agent Security Lab** (Topic 3, E Evaluate): [alfredang.github.io/AICoaching/security](https://alfredang.github.io/AICoaching/security/): attack Meridian's agents (prompt injection, jailbreak, data leakage, shadow AI, bias and blame), then switch on the defences; demo mode without a key, or Claude Haiku 5.5 with your own Anthropic key.
 - **Topic 3 interactive tools** (download and open in a browser, nothing is sent): [AI readiness scorecard](<activities/activity-03-sustain-and-operate-with-ai-agents-scale/ai-readiness-scorecard.html>) (Activity 3 Part A) · [token cost calculator](<activities/activity-03-sustain-and-operate-with-ai-agents-scale/token-cost-calculator.html>) (token budget drill).
 - **Meta Muse**: phone app (App Store / Google Play, "Muse from Meta") or the website [muse.ai](https://muse.ai/)
 
@@ -73,7 +74,7 @@ The 20-minute Meta Muse mini activity follows the six always-on agents (connect 
 
 | File | What it is |
 |---|---|
-| [Slide deck (.pptx)](<courseware/Business Innovation with Agentic AI and AI Agents-v66.pptx>) · [PDF](<courseware/Business Innovation with Agentic AI and AI Agents-v66.pdf>) | Trainer slides |
+| [Slide deck (.pptx)](<courseware/Business Innovation with Agentic AI and AI Agents-v67.pptx>) · [PDF](<courseware/Business Innovation with Agentic AI and AI Agents-v67.pdf>) | Trainer slides |
 | [Lesson Plan (.docx)](<courseware/LP-Business Innovation with Agentic AI and AI Agents.docx>) · [PDF](<courseware/LP-Business Innovation with Agentic AI and AI Agents.pdf>) | Day-by-day schedule mapped to the learning units |
 | [Learner Guide (.docx)](<courseware/LG-Business Innovation with Agentic AI and AI Agents.docx>) · [PDF](<courseware/LG-Business Innovation with Agentic AI and AI Agents.pdf>) · [Markdown](<LG-Business Innovation with Agentic AI and AI Agents.md>) | Concepts, frameworks, step-by-step activities |
 | [activities/](activities/) | One folder per activity with its Instructions PDF |

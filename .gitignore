@@ -72,3 +72,6 @@ courseware/qa/
 **/reference/
 # Drive push record: holds trainer-only FG/AP links
 **/pushed_links.json
+
+# root archive of old releases (holds FG/AP copies): never published (v67 QA)
+/archive/

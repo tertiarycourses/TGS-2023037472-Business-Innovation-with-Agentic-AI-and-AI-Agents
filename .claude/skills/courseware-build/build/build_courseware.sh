@@ -18,4 +18,8 @@ for f in "$LP" "$LG"; do soffice --headless --convert-to pdf --outdir "$CW" "$f"
 # inject_toc estimates multi-page TOC offsets; correct every typed TOC entry from the real render until stable (QA v45: LG TOC 1 page off)
 FIXTOC="$HOME/.claude/skills/wsq-courseware/scripts/fix_typed_toc.py"
 [ -f "$FIXTOC" ] && for f in "$LP" "$LG"; do python3 "$FIXTOC" "$f"; done
+# v66 (learner could not open the PDF): learner PDFs are PDF 1.5, 150-dpi images, linearised; the script checks each one
+PDFC="$HOME/.claude/skills/wsq-courseware/scripts/pdf_compat.py"
+[ -f "$PDFC" ] && python3 "$PDFC" "$PPT" "$LP" "$LG"
+[ -f "$PDFC" ] && python3 "$PDFC" --fix "$REPO"/activities/*/ACTIVITY-*-Instructions.pdf
 echo "==> Done"; ls -1 "$CW"/*.pptx "$CW"/*.pdf "$CW"/*.docx
