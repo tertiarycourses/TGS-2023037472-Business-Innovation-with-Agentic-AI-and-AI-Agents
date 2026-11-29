@@ -95,4 +95,7 @@ V64 = ("64", "29 November 2026",
 V65 = ("65", "29 November 2026",
        "Bonus rebuilt in Muse: SOUL.md and MEMORY.md, a Space with KPI cards and a project tracker, shared on WhatsApp.",
        "Dr. Alfred Ang")
-ALL = PRIOR + [V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65]
+V66 = ("66", "29 November 2026",
+       "Topic 3 picture first, then SCALE in S-C-A-L-E order; roadblocks poll; micro-drama on YouTube; HackerTube and connectors in the bonus.",
+       "Dr. Alfred Ang")
+ALL = PRIOR + [V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66]

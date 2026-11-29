@@ -13,7 +13,7 @@ from ccdeck import (header, card, text, rich, icon, line, circle, box, footer, t
 AMBER = "D9A13B"
 RED = "C2603F"
 CREAM = "F3EEE6"
-K_ = "Topic 3 · E · AI security"
+K_ = "Topic 3 · E Evaluate · AI security"
 
 SEC6 = [("Data Control", "WHAT AI CAN SEE", "Label your data public, internal, confidential, restricted; decide which labels the AI may read."),
         ("Permission Control", "WHAT AI CAN DO", "Grant only the verbs the job needs: read, write, send, pay, delete."),
@@ -253,7 +253,7 @@ def security6(D, kicker=None):
 # "the role of the DRI", so v55 teaches it in three designed pages right after the outcome org chart.
 # Sources: Fortune, "How Apple works: inside the world's biggest startup" (May 2011: DRIs at Apple; QA v55: supports use, not coinage);
 # GitLab Handbook, "Directly Responsible Individuals (DRI)" (handbook.gitlab.com, checked 23 Nov 2026).
-KD = "Topic 3 · C · The future organisation · DRI"
+KD = "Topic 3 · C Commanders · The future organisation · DRI"
 
 
 def _person(s, x, y, d, fill):
@@ -373,7 +373,7 @@ def dri(D):
 
 def future_org(D):
     """v55 (owner): open Topic 3 with the future organisation: flatter, people + agents, projects driven by DRIs."""
-    s = D.new(); header(D, s, "Topic 3 · C · The future organisation", "Fewer Layers, Mixed Teams, Projects Driven by DRIs",
+    s = D.new(); header(D, s, "Topic 3 · C Commanders · The future organisation", "Fewer Layers, Mixed Teams, Projects Driven by DRIs",
                         "When agents take the relaying, reporting and first drafts, the layers that only pass work along thin out.")
     # TODAY: a tall pyramid of relay layers
     card(s, 0.6, 2.3, 4.6, 2.75)
@@ -416,7 +416,7 @@ def future_org(D):
 
 
 # --- v56 (owner, 23 Nov 2026): ontology-driven agents, Topic 3 Part D (L: build AI into the workflow) ---
-KO = "Topic 3 · L · Ontology-driven agents"
+KO = "Topic 3 · L Loop information · Ontology-driven agents"
 
 
 def _node(s, x, y, w, h, ic, title, sub, fill, col):
@@ -525,9 +525,13 @@ def padlet_teams(D, topic):
     import data_bi as B
     from slides_bi import qr
     q, pts = B.PADLET_TALK[topic]
-    s = D.new(); header(D, s, f"Topic {topic} · Activity {topic} · Team padlet · 15 min", "Join Your Team Padlet: Talk First, Then Build",
+    if topic == 3:   # v66 (owner): Activity 3 opens with the micro-drama screenings (5 min), then a 10-min discussion
+        s = D.new(); header(D, s, "Topic 3 · Activity 3 · Team padlet · 15 min", "Screen Your Micro-Drama, Then Talk as a Team",
+                            "Each team plays one episode from its padlet's YouTube link, about a minute. Then talk for 10 minutes as a team.")
+    else:
+     s = D.new(); header(D, s, f"Topic {topic} · Activity {topic} · Team padlet · 15 min", "Join Your Team Padlet: Talk First, Then Build",
                         ("You have seen Activity 1 and its BMC board. Talk for 15 minutes as a team of 3-5, then fill your own board." if topic == 1 else
-                         "You have seen Activity 2 and its plan board. Talk for 15 minutes as a team of 3-5, then fill your own board." if topic == 2 else "You have seen Activity 3 and its SCALE board. Talk for 15 minutes as a team of 3-5, then fill your own board."))   # v60: T3 too   # v59 (owner): T1 padlet follows the board intro   # v57: demo -> padlet -> activity
+                         "You have seen Activity 2 and its plan board. Talk for 15 minutes as a team of 3-5, then fill your own board."))   # v60: T3 too   # v59 (owner): T1 padlet follows the board intro   # v57: demo -> padlet -> activity
     g = 0.18; w = (12.1 - 4 * g) / 5; top = 2.3
     for i, (team, code) in enumerate(B.PADLET_TEAMS):
         x = 0.6 + i * (w + g); dk = i % 2 == 0
@@ -536,7 +540,7 @@ def padlet_teams(D, topic):
         qr(s, B.PADLET_URL + code, x + (w - 1.55) / 2, top + 0.62, 1.55, dark=dk)
         text(s, x + 0.1, top + 2.3, w - 0.2, 0.5, code, 22, ACC, bold=True, font=MONO, align="c", anchor="m", autofit=False)
     card(s, 0.6, 5.42, 12.1, 0.95, shadow=False)
-    text(s, 0.82, 5.5, 11.6, 0.3, "DISCUSS · 15 MIN · " + q.upper(), 9.5, ACC, bold=True, autofit=False)
+    text(s, 0.82, 5.5, 11.6, 0.3, ("SCREEN 5 MIN, THEN DISCUSS 10 MIN · " if topic == 3 else "DISCUSS · 15 MIN · ") + q.upper(), 9.5, ACC, bold=True, autofit=False)
     for k, ptxt in enumerate(pts):
         text(s, 0.82 + k * 3.95, 5.8, 3.75, 0.55, f"{k + 1}. {ptxt}", 11, INK, minpt=8.5, lh=1.02)
     tip(D, s, "Scan the QR or key in your team code at alfredang.github.io/padlet. One idea per card; board screenshots go in the last column.", y=6.5)
@@ -546,7 +550,7 @@ def padlet_teams(D, topic):
 # ------------------------------------------------------------------ v57 (owner, 23 Nov 2026): the six AI Coaching profiles
 # One overview and one page per worried employee of the AI Coaching simulator (data_bi.COACH_PROFILES). Sarah's page keeps the
 # v54 worked-example title "From Campaign Producer to Marketing Owner".
-KC = "Topic 3 · A · Job redesign · AI coaching"
+KC = "Topic 3 · A Augment people · Job redesign · AI coaching"
 
 
 def coach_overview(D):

@@ -1,6 +1,6 @@
 # Learner Guide — Business Innovation with Agentic AI and AI Agents
 
-**TGS-2023037472 · Version 65 · 29 November 2026 · Tertiary Infotech Academy Pte Ltd**
+**TGS-2023037472 · Version 66 · 29 November 2026 · Tertiary Infotech Academy Pte Ltd**
 
 # About This Course
 
@@ -400,7 +400,7 @@ Board: https://alfredang.github.io/bcm/?activity=opportunity · 80 min · PP Tas
 
 Every topic runs in the same order: the trainer shows how Meridian fills each box of the board and introduces the activity and its board; your team then talks for 15 minutes on its padlet, and only then do you fill your own board.
 
-Each activity follows its introduction with a 15-minute group discussion on your team padlet (alfredang.github.io/padlet). Join with your team code and your name. Each padlet has one column per topic with the questions pinned: post one idea per card and like the ones you agree with, then build the activity board together. Post a screenshot of each finished board in the last column.
+Each activity follows its introduction with a 15-minute slot on your team padlet (alfredang.github.io/padlet): a group discussion in Activities 1 and 2; in Activity 3, 5 minutes of micro-drama screenings, then 10 minutes of discussion. Join with your team code and your name. Each padlet has one column per topic with the questions pinned: post one idea per card and like the ones you agree with, then build the activity board together. Post a screenshot of each finished board in the last column.
 
 | Team | Padlet code | Link |
 |---|---|---|
@@ -823,9 +823,140 @@ Reply ONLY in this format, so I can paste it into our board:
 
 LO3: Manage business innovation and facilitate information flow among stakeholders to review success and develop innovative ideas. (K5, K6, A5, A6)
 
-## The Future Organisation: Fewer Layers, Mixed Teams, DRI-Led Projects
+## The Picture of AI Transformation
 
-Start with where the company is heading. When agents take the relaying, reporting and first drafts, the layers that only pass work along thin out. Three shifts follow: fewer layers between the CEO and the work; teams that mix people and agents, where people set goals, judge exceptions and own the client relationship while agents do the volume; and projects driven by DRIs, each with one named owner who holds the rights, budget and stop button to deliver it.
+Topic 3 starts with the whole picture: what AI transformation is, its five components, the pitfalls that stall it and what successful firms do instead. Then you score your company's readiness, and the rest of the topic takes the five components one by one, in the order S, C, A, L, E.
+
+### From Outputs to Outcomes
+
+Adoption treats AI as a project; transformation changes how the business runs.
+
+|  | Adoption operating model | Transformation operating model |
+|---|---|---|
+| Funding | Fixed budget tied to a scope | Steady funding for a value stream, adjusted to outcomes |
+| Time | Start and end date; success declared at go-live | Continuous ownership; success measured over the life cycle |
+| Success | On time, on budget, scope delivered | Customer, employee and business outcomes delivered |
+| Risk | Reduced up front with heavy planning | Reduced by fast iteration, learning and options |
+| Teams | People lent to a project, then moved on | Stable teams that own an outcome, with their agents |
+| AI | Speeds up output; magnifies alignment gaps | Scales iteration, learning and outcome delivery |
+
+Usage is nearly universal; profit is not. In McKinsey's March 2025 report, of 25 attributes tested, the redesign of workflows had the biggest effect on EBIT impact; CEO oversight of AI governance was one element most correlated with bottom-line impact (strongest at larger companies), yet only 28% said their CEO oversees AI governance. Put ownership where decisions are made: the CEO sponsors, and the people who run each process own its results.
+
+*Source: McKinsey, The state of AI: How organizations are rewiring to capture value (12 Mar 2025): https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-how-organizations-are-rewiring-to-capture-value*
+
+### Five Components of AI Transformation: SCALE
+
+SCALE is the course's name for the five components. Each one removes a roadblock your people will raise; miss one and the change stalls. Each is also a block on your Activity 3 SCALE board.
+
+|  | Component | In plain words | What you do |
+|---|---|---|---|
+| S | Story | Buy-in: the CEO says why, what changes and what does not | Tell every stakeholder what changes and what does not |
+| C | Commanders | Leaders: a visible sponsor, one DRI per outcome, a staged rollout | DRIs lead agent teams; relay layers fade out gradually |
+| A | Augment people | People: redesign the jobs, coach, train | Reskill, train for adoption, keep people judging |
+| L | Loop information | Process: AI built into the work; feedback acted on | Daily brief, weekly review, monthly dashboard, idea pipeline |
+| E | Evaluate | Control: govern, secure, cost it, measure it | KPIs vs baseline, ROI, governance: scale, redesign, hold or stop |
+
+### Pitfalls: Why AI Transformations Stall
+
+AI has made producing work almost free; owning the work (checking, approving and following up hundreds of outputs a day) is still expensive. McKinsey's State of Organizations 2026 (n = 10,018 leaders) found 72% say their organisation is not fully ready for the changes ahead. The usual reasons the change does not stick:
+
+| Pain point | What it looks like |
+|---|---|
+| Aimed at the wrong target | Awareness campaigns and prompt classes, when the real gaps are judgement and incentives. |
+| Skills that walk out the door | The know-how lives in a few enthusiasts' chats. When they leave, it leaves. |
+| Managers without time | Asked to coach AI use on top of a full day, with no change to their targets. |
+| Token bills nobody owns | Usage grows faster than anyone can prove value; then a blanket ban arrives. |
+| Shadow AI and policy lag | Staff use tools nobody approved; the policy arrives after the incident. |
+| Leaders over-rate themselves | Prosci: on one-to-one AI conversations, leaders rate themselves 3.55 of 5; employees see 2.38. |
+
+*Source: McKinsey, The State of Organizations 2026; Prosci, Leading AI integration (Sep 2026): https://www.prosci.com/blog/leading-ai-integration-what-separates-results-from-stalled-ai-investment*
+
+### Pitfalls: What Your People Feel
+
+| Challenge | What Meridian hears or sees |
+|---|---|
+| Resistance to change | Coordinators trust the current workflow and want a say in how it changes. |
+| Worry about job loss | Staff ask whether drafting tickets is the first step in replacing their roles. |
+| Steep learning curve | Teams need time to practise using the agent and checking its drafts. |
+| Trust and accountability | Coordinators want clear approval rules and an escalation contact for mistakes. |
+| Pressure on managers | Managers need protected time and resources to coach while running the service. |
+| Data and reliability | Missing request details or poor tickets can make staff revert to manual work. |
+
+### The Job-Loss Fear: Job-Market Outlook and AI Skills
+
+The World Economic Forum projects 170 million jobs created and 92 million displaced globally by 2030, yielding 78 million net jobs across technology, demographic, economic and environmental trends. AI and data roles are among the fastest-growing by percentage. Care, education and other occupations also contribute to job growth.
+
+*Source: World Economic Forum, Future of Jobs Report 2025, Jobs Outlook: https://www.weforum.org/publications/the-future-of-jobs-report-2025/2-jobs-outlook*
+
+Singapore’s total employment increased by 27,700 in Q3 2026 in MOM’s advance release. Resident growth was supported by essential and public services. Construction and manufacturing contributed to non-resident growth. IMDA separately reports tech workforce growth of 2.7% to 214,000 in 2024, with AI and data and cybersecurity among the fastest-growing tech roles. The share of tech postings requiring AI skills rose from 11% in 2019 to 14% in 2024.
+
+*Source: MOM, Labour Market Advance Release Q3 2026: https://www.mom.gov.sg/newsroom/press-releases/2026/1030-labour-market-advance-release-3q-2026 · IMDA, Singapore Digital Economy Report 2025: https://www.imda.gov.sg/-/media/imda/files/about/resources/corporate-publications/annual-report/imda-sgde-report-fy2024-2025.pdf*
+
+### Success Factors and Pitfalls, Component by Component
+
+| Component | What successful firms do | The pitfall that stalls it |
+|---|---|---|
+| S Story · buy-in | The CEO says why, what changes and what does not; staff are asked what the plan misses | Awareness campaigns and slogans while staff fear for their jobs |
+| C Commanders · leaders | A visible sponsor; one DRI per outcome; autonomy earned stage by stage | The sponsor launches and disappears; nobody owns the result; big-bang rollout |
+| A Augment people · jobs | Jobs redesigned around decisions; coaching; training on real work | Tools handed out, jobs unchanged; prompt classes instead of judgement |
+| L Loop information · process | AI written into the procedure; a register of agents; feedback acted on | Know-how lives in one enthusiast's chats and leaves with them |
+| E Evaluate · control | Guardrails, access rules and a token budget; a day-90 decision on the numbers | Shadow AI, a token bill nobody owns, no stop rule |
+
+Find your company's weakest row. The readiness diagnostic below puts a number on it.
+
+### Activity 3 Part A: AI Readiness Diagnostic (15 minutes)
+
+Open ai-readiness-scorecard.html from the Activity 3 folder (LMS download) in any browser. Alone, score your company on 24 statements (1-5, how things are today). The scorecard draws your readiness shape and names your lowest dimension; nothing leaves your browser.
+
+| Dimension (/20) | What a high score looks like |
+|---|---|
+| Leadership and AI vision | Leaders explain AI's value, back a roadmap of quick wins and long-term goals, and use it themselves |
+| Change management | A formal approach, adjusted from feedback; experiments encouraged; training and coaching on time |
+| Transparency and trust | AI decisions are explained; ethics, privacy and data policies understood; concerns acted on |
+| Organisational capability | Training is open to all, expertise is on hand, AI outcomes sit in KPIs, good practice is shared |
+| People and roles | AI is seen as an opportunity, resistance is low and each role's needs are met |
+| Data and infrastructure | Data is good enough and reachable, tools support AI, technical barriers rarely block experiments |
+
+Then, in your group, share the shape, not the score: which dimension came out lowest and does it surprise you; what it looks like day to day; who would have to act differently for it to move; and one change you could make in the next 30 days without new budget.
+
+```text
+Here are my company's AI readiness scores out of 20 [paste the six scores from the scorecard]. Our company: [two sentences]. Name our lowest dimension, what it looks like day to day, who would have to act differently for it to move, and one change we can make in the next 30 days without new budget. 120 words at most.
+```
+
+## S Story · Buy-In: Communicate the Change
+
+Explain why Meridian is piloting triage, what the agent will draft, what staff still decide and when the plan will be reviewed. Explain the no-job-loss commitment for the pilot. Use a team huddle for coordinators, a service update for customers and a short review for leaders. Give each group a named contact for questions.
+
+### Map the Stakeholders
+
+| Group | Power / interest | What to do |
+|---|---|---|
+| Board, finance, legal, data protection officer | High power, lower interest | Keep satisfied: brief early; show the controls and the numbers. |
+| CEO sponsor, heads of department, IT and security | High power, high interest | Manage closely: co-own the plan; decide together; meet weekly. |
+| Frontline staff, clients, staff representatives | Lower power, high interest | Involve and inform: ask what the plan misses; tell them first. |
+| Vendors, teams outside the pilot | Lower power, lower interest | Monitor: share updates; watch for knock-on effects. |
+
+### Three Standard Moves Aimed at the Wrong Target
+
+- Awareness campaigns assume people do not know why AI matters; most already use it (KPMG and University of Melbourne, 2025: 66% use AI regularly). Explain why it matters to this company and this role.
+- More town halls assume resistance is a communication problem; it is usually an incentive problem. Change time, targets and recognition.
+- Tool and prompt training assumes prompting is the gap; the gap is judgement: knowing whether the output is good enough to send.
+
+Treat ADKAR (Awareness, Desire, Knowledge, Ability, Reinforcement) as a loop, not a line: each new model or tool restarts it, and successful AI integration happens one person at a time.
+
+## C Commanders · Lead by Example: The C-Suite and Managers
+
+Prosci's benchmarking has found active and visible sponsorship to be the top contributor to change success in every report since 1998. Effective AI sponsors stay active and visible through the whole life cycle, build a coalition of peers and people managers, communicate the business reason directly, and use the tools themselves and say so.
+
+Staff watch two signals: does my manager have time for this, and does the boss actually use it? Back the managers: protect time to learn and redesign work, give each DRI a budget and a stop button, and treat early mistakes as data, not blame. The CEO goes first: Shopify's CEO wrote in April 2025 that reflexive AI usage is now a baseline expectation. Staff copy what leaders do.
+
+*Source: Prosci, The primary sponsor's role: https://www.prosci.com/resources/articles/primary-sponsors-role-and-importance ; KPMG, Trust in AI 2025: https://kpmg.com/au/en/insights/artificial-intelligence-ai/trust-in-ai-global-insights-2025.html*
+
+*Source: Tobi Lütke, internal memo shared publicly on X, 7 Apr 2025.*
+
+## C Commanders · The Future Organisation: Fewer Layers, DRI-Led Projects
+
+Picture where the company is heading. When agents take the relaying, reporting and first drafts, the layers that only pass work along thin out. Three shifts follow: fewer layers between the CEO and the work; teams that mix people and agents, where people set goals, judge exceptions and own the client relationship while agents do the volume; and projects driven by DRIs, each with one named owner who holds the rights, budget and stop button to deliver it.
 
 ### Meridian's Outcome Org Chart
 
@@ -867,91 +998,30 @@ Write the DRI's rights down. If the DRI owns the outcome, the DRI must also be a
 
 Test your board: write one person's name next to every outcome. A team, a committee or 'the AI' means you have no DRI yet.
 
-## The Challenges: Why AI Transformations Stall
+## C Commanders · Progressive Change: Earn Each Step of Autonomy
 
-AI has made producing work almost free; owning the work (checking, approving and following up hundreds of outputs a day) is still expensive. McKinsey's State of Organizations 2026 (n = 10,018 leaders) found 72% say their organisation is not fully ready for the changes ahead. The usual reasons the change does not stick:
+Start with shadow mode, where the agent drafts alongside normal work. Move to assist mode with a person approving each action. Test supervised autonomy only for low-risk tasks that pass the agreed checks. Meridian starts with two sites, expands to ten after review and keeps human approval for dispatch. The DRI pauses the rollout when quality or safety falls outside limits.
 
-| Pain point | What it looks like |
+### Flatten smart, not by decree
+
+Flattening by decree wipes institutional memory. The right order: preserve and codify the knowledge in the decision layer first, then simplify the hierarchy. Bayer halved its management layers, from as many as 12 to five or six in some units, over a planned multi-year journey, running old and new side by side.
+
+*Source: Bayer, Dynamic Shared Ownership: https://www.bayer.com/en/strategy/dynamic-shared-ownership*
+
+1. Codify tacit know-how into playbooks, the company map and skills.
+2. Run a business scenario test: real access to agents, a small valuable task, four boundaries (goal, time, data, token spend).
+3. Spot the builders; they are your first DRIs.
+4. Give each DRI matching decision rights and resource rights.
+5. Let relay layers fade as more DRIs emerge.
+
+| Type seen in the test | What to do |
 |---|---|
-| Aimed at the wrong target | Awareness campaigns and prompt classes, when the real gaps are judgement and incentives. |
-| Skills that walk out the door | The know-how lives in a few enthusiasts' chats. When they leave, it leaves. |
-| Managers without time | Asked to coach AI use on top of a full day, with no change to their targets. |
-| Token bills nobody owns | Usage grows faster than anyone can prove value; then a blanket ban arrives. |
-| Shadow AI and policy lag | Staff use tools nobody approved; the policy arrives after the incident. |
-| Leaders over-rate themselves | Prosci: on one-to-one AI conversations, leaders rate themselves 3.55 of 5; employees see 2.38. |
+| Learners: use AI as a better search | Give time and coaching |
+| Followers: forward unchecked 'workslop' | Do not mistake it for productivity |
+| Irreplaceable experts | Pair with tool users; extract their knowledge |
+| Builders: become a small team at once | Your first DRIs; give them authority to match |
 
-*Source: McKinsey, The State of Organizations 2026; Prosci, Leading AI integration (Sep 2026): https://www.prosci.com/blog/leading-ai-integration-what-separates-results-from-stalled-ai-investment*
-
-### What Your People Feel: Challenges of AI Transformation
-
-| Challenge | What Meridian hears or sees |
-|---|---|
-| Resistance to change | Coordinators trust the current workflow and want a say in how it changes. |
-| Worry about job loss | Staff ask whether drafting tickets is the first step in replacing their roles. |
-| Steep learning curve | Teams need time to practise using the agent and checking its drafts. |
-| Trust and accountability | Coordinators want clear approval rules and an escalation contact for mistakes. |
-| Pressure on managers | Managers need protected time and resources to coach while running the service. |
-| Data and reliability | Missing request details or poor tickets can make staff revert to manual work. |
-
-### Job-Market Outlook and Demand for AI Skills
-
-The World Economic Forum projects 170 million jobs created and 92 million displaced globally by 2030, yielding 78 million net jobs across technology, demographic, economic and environmental trends. AI and data roles are among the fastest-growing by percentage. Care, education and other occupations also contribute to job growth.
-
-*Source: World Economic Forum, Future of Jobs Report 2025, Jobs Outlook: https://www.weforum.org/publications/the-future-of-jobs-report-2025/2-jobs-outlook*
-
-Singapore’s total employment increased by 27,700 in Q3 2026 in MOM’s advance release. Resident growth was supported by essential and public services. Construction and manufacturing contributed to non-resident growth. IMDA separately reports tech workforce growth of 2.7% to 214,000 in 2024, with AI and data and cybersecurity among the fastest-growing tech roles. The share of tech postings requiring AI skills rose from 11% in 2019 to 14% in 2024.
-
-*Source: MOM, Labour Market Advance Release Q3 2026: https://www.mom.gov.sg/newsroom/press-releases/2026/1030-labour-market-advance-release-3q-2026 · IMDA, Singapore Digital Economy Report 2025: https://www.imda.gov.sg/-/media/imda/files/about/resources/corporate-publications/annual-report/imda-sgde-report-fy2024-2025.pdf*
-
-### From Outputs to Outcomes
-
-Adoption treats AI as a project; transformation changes how the business runs.
-
-|  | Adoption operating model | Transformation operating model |
-|---|---|---|
-| Funding | Fixed budget tied to a scope | Steady funding for a value stream, adjusted to outcomes |
-| Time | Start and end date; success declared at go-live | Continuous ownership; success measured over the life cycle |
-| Success | On time, on budget, scope delivered | Customer, employee and business outcomes delivered |
-| Risk | Reduced up front with heavy planning | Reduced by fast iteration, learning and options |
-| Teams | People lent to a project, then moved on | Stable teams that own an outcome, with their agents |
-| AI | Speeds up output; magnifies alignment gaps | Scales iteration, learning and outcome delivery |
-
-Usage is nearly universal; profit is not. In McKinsey's March 2025 report, of 25 attributes tested, the redesign of workflows had the biggest effect on EBIT impact; CEO oversight of AI governance was one element most correlated with bottom-line impact (strongest at larger companies), yet only 28% said their CEO oversees AI governance. Put ownership where decisions are made: the CEO sponsors, and the people who run each process own its results.
-
-*Source: McKinsey, The state of AI: How organizations are rewiring to capture value (12 Mar 2025): https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-how-organizations-are-rewiring-to-capture-value*
-
-### Activity 3 Part A: AI Readiness Diagnostic (15 minutes)
-
-Open ai-readiness-scorecard.html from the Activity 3 folder (LMS download) in any browser. Alone, score your company on 24 statements (1-5, how things are today). The scorecard draws your readiness shape and names your lowest dimension; nothing leaves your browser.
-
-| Dimension (/20) | What a high score looks like |
-|---|---|
-| Leadership and AI vision | Leaders explain AI's value, back a roadmap of quick wins and long-term goals, and use it themselves |
-| Change management | A formal approach, adjusted from feedback; experiments encouraged; training and coaching on time |
-| Transparency and trust | AI decisions are explained; ethics, privacy and data policies understood; concerns acted on |
-| Organisational capability | Training is open to all, expertise is on hand, AI outcomes sit in KPIs, good practice is shared |
-| People and roles | AI is seen as an opportunity, resistance is low and each role's needs are met |
-| Data and infrastructure | Data is good enough and reachable, tools support AI, technical barriers rarely block experiments |
-
-Then, in your group, share the shape, not the score: which dimension came out lowest and does it surprise you; what it looks like day to day; who would have to act differently for it to move; and one change you could make in the next 30 days without new budget.
-
-```text
-Here are my company's AI readiness scores out of 20 [paste the six scores from the scorecard]. Our company: [two sentences]. Name our lowest dimension, what it looks like day to day, who would have to act differently for it to move, and one change we can make in the next 30 days without new budget. 120 words at most.
-```
-
-## The SCALE Framework: Five Moves That Make the Change Stick
-
-Topic 3 and Activity 3 follow one framework. Each move is a block on your SCALE board. The rest of Topic 3 takes the moves in the order a company lives them, so that the change lasts: redesign jobs, coach, train, roll out in stages, win buy-in, lead from the top, then build AI into the process and govern it.
-
-|  | Move | What you do |
-|---|---|---|
-| S | Story | Tell every stakeholder what changes and what does not |
-| C | Commanders | DRIs lead agent teams; relay layers fade out gradually |
-| A | Augment people | Reskill, train for adoption, keep people judging |
-| L | Loop information | Daily brief, weekly review, monthly dashboard, idea pipeline |
-| E | Evaluate | KPIs vs baseline, ROI, governance: scale, redesign, hold or stop |
-
-## A · Job Redesign: Move Your People Up
+## A Augment People · Job Redesign: Move Your People Up
 
 | Role | Outlook |
 |---|---|
@@ -980,7 +1050,7 @@ A second example is Sarah, a marketing lead. The agent drafts campaign copy and 
 
 *Source: Dr Alfred Ang, Work Redesign for Managing AI Agents, 27 August 2026, pp. 3, 4, 6 and 9.*
 
-## A · AI Coaching: Help Each Person Through the Change
+## A Augment People · AI Coaching: Help Each Person Through the Change
 
 ### AI Coaching Mini Activity (10 Minutes, in Pairs)
 
@@ -1025,14 +1095,17 @@ A Work Owner is the DRI of their own work: one named person per outcome, however
 
 *Source: Marc Benioff: https://www.crn.com/news/ai/2025/salesforce-q4-2025-earnings-ceo-benioff-dismisses-saas-danger-from-agentic-ai; Jensen Huang: https://finance.yahoo.com/news/nvidia-jensen-huang-says-over-133641233.html; Microsoft: https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born*
 
-### Storyboard Mini Activity: The Move to Work Owner (10 Minutes, Teams)
+### Micro-Drama Mini Activity: Film One Job Redesign (10 Minutes + Tea Break, Teams)
 
-Right after the playlist, each team (the same teams as the padlets) tells the change story of the person it coached, for the staff who will live the change. Pick one AI Coaching profile (Sarah, David, Mei Ling, Arjun, Aisha or Farah), then:
+Right after the playlist, each team (the same teams as the padlets) films a micro-drama of one job redesign for the staff who will live the change. Pick one of the six AI Coaching profiles (Sarah, David, Mei Ling, Arjun, Aisha or Farah); teams pick different people. Then:
 
 - Create two character sheets with the sheet prompt below, in Meta Muse or your AI image tool: your person and their manager. Three panels each on a plain background: full body without the head, the back, a close-up of the face.
-- Storyboard 3 to 5 episodes, one line each: today's routine job, the agent arrives and the worry, then the person sets the goal, checks the agents' work and signs off.
-- Name what changes: the work the agents take, the decisions the person keeps, and who sees the results.
-- Post both sheets and the storyboard to your team padlet with the person's name and one line on the work they own now. Filming the episodes with the episode prompt is optional, after class.
+- Film 3 to 5 episodes of about 10 seconds each with the episode prompt, both sheets attached: today's routine job, the agent arrives and the worry, then the person sets the goal, checks the agents' work and signs off.
+- Upload the episodes to YouTube, as one video or a playlist, set to Unlisted, by the 15:05 tea break.
+- Post the YouTube URL on your team padlet with the person's name and one line on the work they own now.
+- Present: Activity 3 opens with the screenings. Each team plays one episode (about a minute) and says which decision the person now owns.
+
+Fictional people only: no real colleagues' faces, names or company data. Unlisted means only people with the link can watch. If your tool cannot render video in time, post the sheets and a one-line-per-episode script instead.
 
 *[Figure: Character sheet, The programmer: An early-30s Singaporean Chinese man, short black hair, black rectangular glasses, navy polo and jeans.]*
 
@@ -1042,9 +1115,9 @@ Character sheet prompt: Create a character sheet of [name, role]: [age, look, ha
 
 The prompt behind the programmer series: Create two video episodes. Ep 1: A Singaporean Chinese programmer codes hard in his cubicle. The HR manager walks in and tells him he no longer needs to write code. He looks shocked. Ep 2: The HR manager brings him to a bright new office and says he will now manage 10 staff. He asks who they are. She opens his computer and 10 AI agents fly out of the screen. Use two character sheets (show the full body without head, back body, and close-up face) to ensure the two clips are consistent.
 
-Episode prompt (optional, after class): Create [3-5] short video episodes, 9:16, about 10 seconds each, in a Singapore office. Use the attached character sheets for [name] and [their manager] in every episode: same faces, hair and clothes. Ep 1: [name] at work today, doing [the routine task the agent will take]. Ep 2: the manager says an AI agent will now do [task]; [name] looks worried. Ep 3: [name] sets the goal and checks the agents' work: [the decision they now own]. Ep 4-5 (optional): the first win; [name] shows the result to the team. Use fictional people only.
+Episode prompt: Create [3-5] short video episodes, 9:16, about 10 seconds each, in a Singapore office. Use the attached character sheets for [name] and [their manager] in every episode: same faces, hair and clothes. Ep 1: [name] at work today, doing [the routine task the agent will take]. Ep 2: the manager says an AI agent will now do [task]; [name] looks worried. Ep 3: [name] sets the goal and checks the agents' work: [the decision they now own]. Ep 4-5 (optional): the first win; [name] shows the result to the team. Use fictional people only.
 
-## A · AI Training That Builds Ability
+## A Augment People · AI Training That Builds Ability
 
 Prosci reports that user proficiency is the largest AI adoption challenge (38% of those reported). One-off tool classes, e-learning completion targets, static policy decks and confidence surveys transfer knowledge only. Ability comes from practice on the person's own work, day-to-day coaching from their manager, teams judging real AI output together against named standards, and feedback on the output rather than self-rating. Make coaching visible: on one-to-one AI conversations, leaders rate themselves 3.55 of 5, while employees see 2.38.
 
@@ -1054,61 +1127,7 @@ Prosci reports that user proficiency is the largest AI adoption challenge (38% o
 
 Stanford and MIT researchers tracking more than 5,000 customer-service agents found AI help raised issues resolved per hour by 14%, and by 34% for novice and low-skilled staff; agents with two months' tenure using AI performed like staff with more than six months without it (Quarterly Journal of Economics, 2025). The difference that matters now is appetite for mental effort. But judgement decays with disuse: doctors' detection of precancerous lesions fell from 28.4% to 22.4% after the AI tool was removed, and people accepted planted wrong AI answers 80% of the time (Wharton). Ask for hints before answers, write your position first, and keep some work unassisted.
 
-## C · Progressive Change: Earn Each Step of Autonomy
-
-Start with shadow mode, where the agent drafts alongside normal work. Move to assist mode with a person approving each action. Test supervised autonomy only for low-risk tasks that pass the agreed checks. Meridian starts with two sites, expands to ten after review and keeps human approval for dispatch. The DRI pauses the rollout when quality or safety falls outside limits.
-
-### Flatten smart, not by decree
-
-Flattening by decree wipes institutional memory. The right order: preserve and codify the knowledge in the decision layer first, then simplify the hierarchy. Bayer halved its management layers, from as many as 12 to five or six in some units, over a planned multi-year journey, running old and new side by side.
-
-*Source: Bayer, Dynamic Shared Ownership: https://www.bayer.com/en/strategy/dynamic-shared-ownership*
-
-1. Codify tacit know-how into playbooks, the company map and skills.
-2. Run a business scenario test: real access to agents, a small valuable task, four boundaries (goal, time, data, token spend).
-3. Spot the builders; they are your first DRIs.
-4. Give each DRI matching decision rights and resource rights.
-5. Let relay layers fade as more DRIs emerge.
-
-| Type seen in the test | What to do |
-|---|---|
-| Learners: use AI as a better search | Give time and coaching |
-| Followers: forward unchecked 'workslop' | Do not mistake it for productivity |
-| Irreplaceable experts | Pair with tool users; extract their knowledge |
-| Builders: become a small team at once | Your first DRIs; give them authority to match |
-
-## S · Buy-In: Communicate the Change
-
-Explain why Meridian is piloting triage, what the agent will draft, what staff still decide and when the plan will be reviewed. Explain the no-job-loss commitment for the pilot. Use a team huddle for coordinators, a service update for customers and a short review for leaders. Give each group a named contact for questions.
-
-### Map the Stakeholders
-
-| Group | Power / interest | What to do |
-|---|---|---|
-| Board, finance, legal, data protection officer | High power, lower interest | Keep satisfied: brief early; show the controls and the numbers. |
-| CEO sponsor, heads of department, IT and security | High power, high interest | Manage closely: co-own the plan; decide together; meet weekly. |
-| Frontline staff, clients, staff representatives | Lower power, high interest | Involve and inform: ask what the plan misses; tell them first. |
-| Vendors, teams outside the pilot | Lower power, lower interest | Monitor: share updates; watch for knock-on effects. |
-
-### Three Standard Moves Aimed at the Wrong Target
-
-- Awareness campaigns assume people do not know why AI matters; most already use it (KPMG and University of Melbourne, 2025: 66% use AI regularly). Explain why it matters to this company and this role.
-- More town halls assume resistance is a communication problem; it is usually an incentive problem. Change time, targets and recognition.
-- Tool and prompt training assumes prompting is the gap; the gap is judgement: knowing whether the output is good enough to send.
-
-Treat ADKAR (Awareness, Desire, Knowledge, Ability, Reinforcement) as a loop, not a line: each new model or tool restarts it, and successful AI integration happens one person at a time.
-
-## C · Lead by Example: The C-Suite and Managers
-
-Prosci's benchmarking has found active and visible sponsorship to be the top contributor to change success in every report since 1998. Effective AI sponsors stay active and visible through the whole life cycle, build a coalition of peers and people managers, communicate the business reason directly, and use the tools themselves and say so.
-
-Staff watch two signals: does my manager have time for this, and does the boss actually use it? Back the managers: protect time to learn and redesign work, give each DRI a budget and a stop button, and treat early mistakes as data, not blame. The CEO goes first: Shopify's CEO wrote in April 2025 that reflexive AI usage is now a baseline expectation. Staff copy what leaders do.
-
-*Source: Prosci, The primary sponsor's role: https://www.prosci.com/resources/articles/primary-sponsors-role-and-importance ; KPMG, Trust in AI 2025: https://kpmg.com/au/en/insights/artificial-intelligence-ai/trust-in-ai-global-insights-2025.html*
-
-*Source: Tobi Lütke, internal memo shared publicly on X, 7 Apr 2025.*
-
-## L · Loop Information: Build AI Into the Process (A6)
+## L Loop Information · Build AI Into the Process (A6)
 
 If the AI skill lives in one person, it leaves with them. Personal skill (prompts in one person's chat history, know-how in one enthusiast's head) does not add up to company capability. Build AI into the process so it survives turnover: new staff inherit it on day one.
 
@@ -1147,7 +1166,7 @@ In an AI-native firm, information flows through the DRI and the decision layer i
 
 Close the loop with staff. Collect concerns and client feedback, review them weekly, name an owner for each change and tell people what was done. For example, Meridian could revise its intake form after coordinators repeatedly flag missing building details.
 
-## E · Evaluate and Govern: Decide Whether to Continue or Scale
+## E Evaluate · Govern and Decide Whether to Continue or Scale
 
 Check service outcomes, adoption, safety and staff or customer feedback against the agreed targets. Review costs and the stop rule with the DRI. Scale in stages when the evidence supports it, redesign and retest weak parts, or pause the pilot and return to the human workflow.
 
@@ -1269,7 +1288,7 @@ Board: https://alfredang.github.io/bcm/?activity=change · 70 min · PP Task 3 �
 | L · Idea Pipeline | How do staff share and develop the next innovation? | Idea board: Any staff posts an idea; the agent clusters them weekly; Monthly pitch: Top 3 ideas pitched to leadership; winner gets a DRI and 30 days. |
 | E · Evaluate: Review Success | How will you judge whether the innovation worked? | Day-90 review: Handling time 10.7 min, quality 95.1%, complaints 1.7%, adoption 77.5%; Decision: Scale to all 30 sites with the same approval rules. |
 
-Team padlet (15 minutes, after this introduction): Org change, DRI and ontology: how do we drive AI transformation? What does your organisation look like with fewer layers and mixed teams of people and agents? Which outcome needs a DRI first, and which business rules must agents never get wrong (your ontology)? What will stall the change, and who must lead by example? Carry the answers into your SCALE board. Then work through the steps.
+Team padlet (15 minutes, after this introduction): first the micro-drama screenings (5 minutes, one episode per team from the YouTube link on its padlet), then 10 minutes on: Org change, DRI and ontology: how do we drive AI transformation? What does your organisation look like with fewer layers and mixed teams of people and agents? Which outcome needs a DRI first, and which business rules must agents never get wrong (your ontology)? What will stall the change, and who must lead by example? Carry the answers into your SCALE board. Then work through the steps.
 
 **Step 1 — Score your AI readiness: six dimensions**
 
@@ -1344,11 +1363,38 @@ Check: Your final decision is in your own words; you can name what changed it.
 
 - Screenshot view, then Download PNG or PDF. Keep it for PP Task 3.
 
-# Bonus Topic — Build Your AI Transformation Dashboard in Muse
+# Bonus Topic — Put Muse to Work: Your Dashboard, Your Deals, Your Ride Plan
 
-Continue from Topic 3. Turn the numbers in your Activity 2 plan and the projects on your Activity 3 board into one interactive dashboard: four KPI cards and a project tracker, built by Meta Muse as a Space and shared with your team on WhatsApp. No coding: you describe it and Muse builds it. Checking every number is still your job. This project is self-paced, outside the contact hours and not assessed.
+Continue from Topic 3. Turn the numbers in your Activity 2 plan and the projects on your Activity 3 board into one interactive dashboard: four KPI cards and a project tracker, built by Meta Muse as a Space and shared with your team on WhatsApp. Then let Muse find a deal and plan a ride. No coding: you describe it and Muse builds it. Checking every number is still your job. This project is self-paced, outside the contact hours and not assessed.
 
 Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe coding”, wrote that he was fed up with YouTube’s recommendations and asked Claude Code (Opus 5.5 on medium effort) for his own. In about two hours Claude went through the Hacker News comments from 2007 to 2026 (43 million, per his X post), kept the 40,000 that recommend a YouTube video, and built and deployed HackerTube (hackertube.org): 6,454 videos across 150 topics. His prompt, word for word: “Let’s write our own YouTube clone based on whatever videos have been recommended on Hacker News.” Once the server was up, he gave Claude its IP address and told it to update, deploy, secure, harden and optimize the code. His only manual work was a Google Cloud API key, a server and a domain name. Source: his blog post, karpathy.bearblog.dev/hacker-tube (31 Oct 2026). Watch the 6:46 explainer: https://www.youtube.com/watch?v=TL0V9b2r2Q8 (Taelo Kim, 7 Nov 2026).
+
+### Our HackerTube: Rebuild It With One Prompt
+
+We built our own HackerTube with Claude: https://alfredang.github.io/hackertube/ (code and README: https://github.com/alfredang/hackertube). It shows 10,894 videos recommended by at least two different Hacker News users, from 38,780 HN comments (2007-2026), across 112 topics in 15 areas. It is a static site with no accounts: the For You feed runs in your browser. The repository already holds the built data, so an agent only has to copy, run and publish it.
+
+*[Figure: HackerTube home screen (alfredang.github.io/hackertube); uploader names blurred]*
+
+To rebuild it with Meta Muse, first add GitHub as a custom connector in Muse so it can create a repository and commit files. Then paste this prompt. Step 2 (localhost) needs an agent that runs on your own computer, such as Claude Code; in Muse alone, skip it. The repository README holds the full from-scratch prompt that rebuilds the data too (about 1-2 hours).
+
+| Prompt to paste into Muse |
+|---|
+| Rebuild HackerTube, a YouTube-style site of videos
+recommended in Hacker News comments, for me.
+Start from github.com/alfredang/hackertube:
+site/ is ready (static HTML, JS, CSS and JSON).
+1. Copy it into a new GitHub repo of mine
+   called [my-hackertube].
+2. Run site/ on http://localhost:8811
+   (python3 -m http.server 8811). Check the home
+   page, a watch page and the ? shortcuts.
+3. Publish site/ on GitHub Pages with the repo's
+   Actions workflow. If I must switch Pages on,
+   tell me the clicks. Send me the live link.
+4. Make it mine: [name, colours, one topic].
+Ask me before anything goes public. |
+
+*Source: HackerTube README: https://github.com/alfredang/hackertube ; Composio, How to connect GitHub to Muse: https://composio.dev/toolkits/github/framework/muse (checked 29 November 2026).*
 
 ### Step 1: Tune Muse With SOUL.md and MEMORY.md
 
@@ -1411,6 +1457,27 @@ mark estimates. No personal data. Easy to read on a phone. |
 Meridian’s Space, built in Muse and shared as a link: https://muse.ai/s/meridian-ai-transformation-dashboard-kxl6excsxhcxbma/y7S3e_mQfde8vs5GQAR4Z2mbQbSSdOljvgFAyFKfAIQ . Meridian is fictitious and every figure is synthetic.
 
 *[Figure: Meridian AI transformation dashboard as a Muse Space (fictitious example)]*
+
+### Step 4: Connect Shopee, ShopBack and Grab, Then Run Two Errands
+
+Muse connects to apps through connectors. In Singapore the early partners (Meta, 27 Oct 2026) include Shopee, Grab, Singapore Airlines, Agoda, ShopBack, Klook, Trip.com and Lazada. To connect one, ask Muse (“Connect my Grab”) or tap Settings, then Connectors, tap Connect next to the app, read what it can do, tap Continue and log in. Disconnect any time in Settings, Connectors. Muse checks with you before sensitive actions such as a purchase: keep that approval on for anything that spends money.
+
+| Shopee or Lazada + ShopBack: the best deal under S$100 | Grab: plan your ride |
+|---|---|
+| Compare [wireless earbuds] under S$100
+on Shopee and Lazada: three options.
+Then check ShopBack for cashback.
+Table: store, price, cashback, price
+after cashback. Recommend one, say why.
+Do not buy anything. | Plan my ride with Grab from [pickup]
+to [drop-off] at [time]: car options,
+fare estimate and the pickup point.
+Do not book. I will book it in the
+Grab app after I check the fare. |
+
+Meta says Muse can research products and compare prices before buying on Shopee or Lazada; ShopBack adds cashback on travel and shopping and in-store dining deals; the Grab connector covers GrabMart and GrabDineOut. Ride booking is not on Meta's list, so Muse plans the ride and you book it in the Grab app after checking the fare and the pickup point.
+
+*Source: Meta Newsroom, Muse Is Now Available in Singapore (27 Oct 2026): https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/ ; Meta Help Center, How Muse works with Connectors: https://www.meta.com/help/superintelligence/1687253048996149/ (checked 29 November 2026).*
 
 # Assessment Preparation
 

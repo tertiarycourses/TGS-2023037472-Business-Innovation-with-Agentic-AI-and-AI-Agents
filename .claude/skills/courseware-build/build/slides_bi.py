@@ -1361,7 +1361,7 @@ RISKS = [
 ]
 
 def risk_page(D, i, r):
-    s = D.new(); header(D, s, f"Topic 3 · E · Risk {i + 1} of {len(RISKS)} · {r['name']}", r["title"], r["what"])
+    s = D.new(); header(D, s, f"Topic 3 · E Evaluate · Risk {i + 1} of {len(RISKS)} · {r['name']}", r["title"], r["what"])
     top, bot = 2.55, 6.6
     card(s, 0.6, top, 7.3, bot - top, fill=CHAR)
     text(s, 0.9, top + 0.2, 6.8, 0.35, "AT MERIDIAN (FICTITIOUS)", 12, ACC, bold=True, autofit=False)
@@ -1429,10 +1429,7 @@ def topic3(D, C, mark):
     import slides_v53 as N
     tp = C.TOPICS[2]; K3 = "Topic 3 · Transform"
     mark("t3"); topic_open(D, C, tp)
-    # v55 (owner, 23 Nov 2026): the future organisation first, then the challenges, then the moves that make the
-    # change sustainable: job redesign, AI coaching, AI training, progressive change, buy-in, leaders by example,
-    # AI built into the workflow and processes. Governance and security follow (Evaluate).
-    # --- Part A (1): the future organisation: flatter, people + agents, projects driven by DRIs
+    # --- Part A: the picture of AI transformation
     mark("t3chal")
     N.t3_quote(D)
     # v54 (owner): the Meridian scenario opens the topic's Meridian thread
@@ -1443,15 +1440,15 @@ def topic3(D, C, mark):
         ("org", "The next step", "Scale from 10 sites to all 30 with the same approval rules."),
         ("lightbulb", "The opening", "Meridian Assist could become a product for other building managers.")],
         "How do we make this how Meridian works, without losing our people, our judgement or our clients' trust?", "Meridian's Topic 3 question")
-    import slides_v54 as S6
-    S6.future_org(D)
-    N.t3_commanders(D)          # Meridian's outcome org chart (anchor for SCALE · C)
-    N.t3_cartoon(D)             # making work is cheap; owning it is not
-    S6.dri(D)                   # the DRI: one name per outcome (three pages)
-    N.t3_managers(D)            # middle managers become outcome managers
-    # --- Part A (2): the challenges of driving AI transformation
-    N.t3_challenges(D)
-    icons(D, "Topic 3 · The challenges · what your people feel", "Six Worries to Answer Before Any Role Changes", [
+    # v66 (owner, 29 Nov 2026): the picture first, so AI transformation is clear before the detail. Part A = what AI transformation
+    # is, its five components (SCALE, in plain words), the pitfalls that stall it and the success factors; then the readiness
+    # diagnostic; then SCALE in letter order S, C, A (Part B), A and L (Part C), E (Part D). Kickers name the letter and its word.
+    import slides_v66 as V6
+    N.t3_room_poll(D)           # is your organisation built to benefit from AI?
+    N.t3_outcomes(D)            # what it is: outputs to outcomes, value in redesigned work, who owns AI
+    N.scale_nav(D, B.SCALE)     # the five components (SCALE), clickable
+    N.t3_stall(D)               # pitfalls: six reasons the change does not stick
+    icons(D, "Topic 3 · Pitfalls · what your people feel", "Six Worries to Answer Before Any Role Changes", [
         ("users", "Resistance to change", "People trust their current workflow and may have had little say in the redesign."),
         ("user", "Worry about job loss", "Staff ask which tasks will change and what happens to their roles."),
         ("grad", "Steep learning curve", "Learning the tool and checking its work takes time and practice."),
@@ -1459,7 +1456,7 @@ def topic3(D, C, mark):
         ("clock", "Pressure on managers", "Managers need time and resources to coach while keeping the service running."),
         ("shield", "Data and reliability", "Incomplete records and unreliable outputs make it harder for people to trust the change.")], cols=3,
         sub="At Meridian, coordinators worry about replacement and still carry responsibility for urgent jobs.")
-    s = bignums(D, "Topic 3 · The challenges · workforce outlook", "The Global Job Market Is Projected to Grow and Change", [
+    s = bignums(D, "Topic 3 · Pitfalls · the job-loss fear", "The Global Job Market Is Projected to Grow and Change", [
         ("170M", "jobs created", "Projected worldwide by 2030"),
         ("92M", "jobs displaced", "Projected worldwide by 2030"),
         ("+78M", "net jobs", "Projected net increase across economic trends")],
@@ -1469,31 +1466,62 @@ def topic3(D, C, mark):
     s.notes_slide.notes_text_frame.text = (
         "Adapted from Dr Alfred Ang, Work Redesign for Managing AI Agents, 27 August 2026, page 3. "
         "Use it in the change story: jobs change more than they disappear, and the company's plan says where each role goes.")
-    N.t3_outcomes(D)
+    V6.success_pitfalls(D)      # success factors and pitfalls, component by component
     # --- Activity 3 Part A: readiness diagnostic
     N.t3_diagnostic(D, mark)
-    # --- Part B: SCALE, then job redesign and AI coaching
+    # --- Part B: S Story (buy-in), C Commanders (sponsor, managers and CEO, the future organisation, DRIs, staged rollout), A Augment people
     mark("t3scale")
-    N.scale_nav(D, B.SCALE)
-    s = vs(D, "Topic 3 · A · Job redesign", "Agents Take the Routine. Move Your People Up.",
+    s = icons(D, "Topic 3 · S Story · Buy-in · the message", "Tell People What Changes and Invite Their Input", [
+        ("megaphone", "Explain the purpose", "Meridian aims to shorten queues and give coordinators more time for clients."),
+        ("users", "Say what changes", "Agents draft tickets. Coordinators retain approval and urgent decisions."),
+        ("handshake", "State the commitment", "Meridian commits to no job losses during the pilot and sets a review date."),
+        ("chat", "Invite questions", "Use team huddles, client updates and a named contact for concerns.")], cols=4,
+        sub="Tailor the message to staff, customers and executives. Ask employees what the plan misses.")
+    N.back_scale(D, s, "S")
+    N.t3_story(D)               # buy-in: stakeholders, three standard moves, ADKAR
+    N.t3_sponsor(D)             # lead by example: the C-suite sponsor
+    vs(D, "Topic 3 · C Commanders · Lead by example · managers and the CEO", "Your Managers Carry the Change. Your CEO Sets Its Pace.",
+       ("Back the managers", "handshake", ["Protect time to learn and redesign work.", "Give each DRI a budget and a stop button.", "Treat early mistakes as data, not blame."]),
+       ("The CEO goes first", "star", ["The C-suite uses agents for its own work, in public.", "Shopify's CEO, Apr 2025: \u201cReflexive AI usage is now a baseline expectation.\u201d", "Staff copy what leaders do."]),
+       sub="Staff watch two signals: does my manager have time for this, and does the boss actually use it?",
+       source="Tobi Lütke, internal memo shared publicly on X, 7 Apr 2025")
+    import slides_v54 as S6
+    S6.future_org(D)
+    N.t3_commanders(D)          # Meridian's outcome org chart
+    N.t3_cartoon(D)             # making work is cheap; owning it is not
+    S6.dri(D)                   # the DRI: one name per outcome (three pages)
+    N.t3_managers(D)            # middle managers become outcome managers
+    ladder(D, "Topic 3 · C Commanders · Progressive change · rollout", "Roll Out in Stages: Earn Each Step of Autonomy", [
+        ("Shadow", "Agent drafts in the background; people still do the work"), ("Assist", "Agent drafts; a person approves every action"),
+        ("Supervise", "Agent acts on low-risk work; people audit samples"), ("Scale", "More sites and processes, same rules and DRI")],
+        sub="Meridian: shadow on 2 sites, assist on 10 by day 60, scale to all 30 only after the day-90 review.",
+        foot="Move up a step only when the numbers say so. Move down at once if they do not.")
+    icons(D, "Topic 3 · C Commanders · Progressive change", "Flatten Smart: Five Moves, No Shock", arrows=True, items=[
+        ("memory", "Codify", "Tacit know-how into playbooks"), ("flask", "Test", "Real task, real agents"),
+        ("search", "Spot builders", "Who turns into a team?"), ("medal", "Give rights", "Goal, decision and resource rights"),
+        ("layers", "Flatten slowly", "Relay layers fade out")],
+        sub="Bayer halved its management layers, from as many as 12 to five or six in some units, over a planned multi-year journey.",
+        tipt="Run old and new side by side (Kotter's dual operating system).",
+        source="Bayer, Dynamic Shared Ownership (bayer.com) · PMI, Building Bayer for the future (Oct 2026)", url="https://www.bayer.com/en/strategy/dynamic-shared-ownership")
+    s = vs(D, "Topic 3 · A Augment people · Job redesign", "Agents Take the Routine. Move Your People Up.",
        ("Work that shrinks", "stop", ["Rule-bound tasks agents do cheaper", "Relaying messages up and down layers", "Signing off without really checking"]),
        ("Work that grows", "trend", ["Directing a team of agents as the DRI", "Judging the exceptions agents flag", "Human work: trust, negotiation, care"]),
        sub="Plan where each role goes before the agents arrive.")
     N.back_scale(D, s, "A")
-    icons(D, "Topic 3 · A · Job redesign · managers", "Managers Move from Relay to Judgement", [
+    icons(D, "Topic 3 · A Augment people · Job redesign · managers", "Managers Move from Relay to Judgement", [
         ("gavel", "Judge at scale", "Owns outcomes for agents + people"), ("users", "Coach", "Teaches teams to work with agents"),
         ("network", "Translate", "Moves tacit know-how into the system"), ("stop", "Relay", "Only passes messages: most exposed")], cols=4)
-    image(D, "Topic 3 · A · Job redesign · human ownership",   # v54 (owner): restored from v52
+    image(D, "Topic 3 · A Augment people · Job redesign · human ownership",   # v54 (owner): restored from v52
           "Redesign the Coordinator’s Role Around Decisions", asset("generated", "meridian-human-owner.jpg"),
           caption="Illustrative Meridian coaching scene · OpenAI ImageGen",
           side=[("robot", "Agent drafts", "Extract location, fault, contact and urgency."),
                 ("check", "Coordinator decides", "Review context and approve or return the draft."),
                 ("user", "Owner is accountable", "The Head of Service Desk sets rules, reviews results and can pause the agent.")])
-    s = icons(D, "Topic 3 · A · Redesign the job", "The Human Owns the Outcome. The Agent Does the Delegated Work.", B.HUMAN_OWNER_RIGHTS, cols=5,
+    s = icons(D, "Topic 3 · A Augment people · Redesign the job", "The Human Owns the Outcome. The Agent Does the Delegated Work.", B.HUMAN_OWNER_RIGHTS, cols=5,
         sub="The owner’s job shifts from producing every output to directing work, checking results and making decisions.",
         tipt="At Meridian, the Head of Service Desk owns the service outcome. The agent extracts details, drafts tickets and monitors deadlines.")
     s.notes_slide.notes_text_frame.text = "Adapted from Dr Alfred Ang, Work Redesign for Managing AI Agents, 27 August 2026, page 6."
-    s = flow(D, "Topic 3 · A · Meridian job redesign", "Give Agents the Work and Keep Human Decision Gates", [
+    s = flow(D, "Topic 3 · A Augment people · Meridian job redesign", "Give Agents the Work and Keep Human Decision Gates", [
         ("target", "Human frames", "Set service targets, approved data and dispatch rules."),
         ("robot", "Agent produces", "Read requests, check details, draft a ticket and flag urgency."),
         ("search", "Human challenges", "Confirm the site, evidence and exceptions with the coordinator."),
@@ -1501,7 +1529,7 @@ def topic3(D, C, mark):
         sub="Give the service desk owner authority to change rules and stop the workflow. An agent can assist with checks at every gate.")
     s.notes_slide.notes_text_frame.text = "Adapted from Dr Alfred Ang, Work Redesign for Managing AI Agents, 27 August 2026, page 4."
     N.t3_coaching_gap(D)
-    flow(D, "Topic 3 · A · AI coaching · four moves", "Coach the Person Through Four Moves", [
+    flow(D, "Topic 3 · A Augment people · AI coaching · four moves", "Coach the Person Through Four Moves", [
         ("hand", "Hear the fear", "Name it and validate it before solving anything."),
         ("search", "Explore their reality", "What do they do best? What do they enjoy? What do they worry about?"),
         ("puzzle", "Co-create the role", "Design the human part around the agent, together."),
@@ -1511,21 +1539,21 @@ def topic3(D, C, mark):
     import slides_v54 as S6
     S6.coach_profiles(D)   # v57 (owner): all six AI Coaching profiles, one page each; Sarah's page keeps the v54 worked example
     mark("coachmini")
-    coach_demo(D, "Topic 3 · A · AI Coaching Mini Activity · 10 min · pairs")
+    coach_demo(D, "Topic 3 · A Augment people · AI Coaching Mini Activity · 10 min · pairs")
     N.coach_poll(D)   # v60 (owner): live poll of the coaching scores right after the mini activity
-    # --- Part C: AI training, progressive change, buy-in, leaders by example
+    # --- Micro-drama mini activity, then Part C: A (Work Owner, AI training), then L (Loop information)
     import slides_v62 as W   # v62 (owner): job-redesign video series, doer -> Work Owner, three dated quotes
-    mark("videomini")   # v63 (owner): the playlist, then a 10-min storyboard mini activity (sheets + storyboard; video optional)
+    mark("videomini")   # v66 (owner): the playlist, then the micro-drama (one of six profiles; YouTube URL on the padlet)
     W.video_series(D); W.video_mini(D); W.character_sheets(D); W.episode_prompt(D)
     mark("t3work")
     W.work_owner(D); W.work_owner_quotes(D)
     N.t3_training_ability(D)
-    cards(D, "Topic 3 · A · AI training · three groups", "Train Three Groups, Three Different Ways", [
+    cards(D, "Topic 3 · A Augment people · AI training · three groups", "Train Three Groups, Three Different Ways", [
         ("Everyone", "Safe everyday use: what data goes in, how to check an answer, when to ask a person. Two hours, on their own work.", "users"),
         ("Builders", "The few who write prompts, skills and agent workflows for their team, and keep them current.", "tool"),
         ("Managers", "Coaching, job redesign and reading the agent's numbers: the skills of this course.", "org")], cols=3,
         tipt="Train on the employee's real tasks, not demos. Keep people doing some work unassisted so judgement does not atrophy.")
-    bignums(D, "Topic 3 · A · AI training", "Train Everyone: AI Lifts Beginners Most", [
+    bignums(D, "Topic 3 · A Augment people · AI training", "Train Everyone: AI Lifts Beginners Most", [
         ("+14%", "more issues solved per hour", "5,000+ support agents (Stanford & MIT)"),
         ("+34%", "for novice and low-skilled staff", "The gains went mostly to novices"),
         ("2 = 6+", "months of experience", "A 2-month hire with AI matched staff with over 6 months without")],
@@ -1535,9 +1563,9 @@ def topic3(D, C, mark):
     # v56 (owner): every quote is about AI agents / AI transformation and at most 3 years old (Mollick 2024 general-AI line replaced)
     N.quote(D, "Those who embrace this change, become conversant in AI, help us build and improve our AI capabilities internally and deliver for customers, will be well-positioned to have high impact and help us reinvent the company.",
             "Andy Jassy, Amazon CEO, message to employees on generative AI and agents, June 2025",
-            kicker="Topic 3 · A · AI training",
+            kicker="Topic 3 · A Augment people · AI training",
             note="Source: https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-on-generative-ai (17 Jun 2025; the same message says agents will change how work is done; checked 23 Nov 2026). Point: training is how staff move from doing the work to directing and checking agents; the next slide shows what happens to judgement if they stop checking.")
-    s = bignums(D, "Topic 3 · A · AI training", "Judgement Is a Muscle. Use It or Lose It.", [
+    s = bignums(D, "Topic 3 · A Augment people · AI training", "Judgement Is a Muscle. Use It or Lose It.", [
         ("−6 pts", "adenoma detection", "28.4% → 22.4% in colonoscopies without AI, after routine AI use"),
         ("~80%", "followed the wrong AI", "When people asked the AI and it was planted wrong (Wharton, Study 1)"),
         ("10 min", "of AI help", "Then worse and quicker to give up without it (Liu et al., 2026 preprint)")],
@@ -1545,42 +1573,16 @@ def topic3(D, C, mark):
     links_row(s, [("Lancet Gastro Hep 2025 (Budzyń et al.)", "https://pubmed.ncbi.nlm.nih.gov/40816301/"),
                   ("Shaw & Nave, SSRN 2026", "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646"),
                   ("Liu et al., arXiv 2604.04721 (preprint)", "https://arxiv.org/abs/2604.04721")])
-    ladder(D, "Topic 3 · C · Progressive change · rollout", "Roll Out in Stages: Earn Each Step of Autonomy", [
-        ("Shadow", "Agent drafts in the background; people still do the work"), ("Assist", "Agent drafts; a person approves every action"),
-        ("Supervise", "Agent acts on low-risk work; people audit samples"), ("Scale", "More sites and processes, same rules and DRI")],
-        sub="Meridian: shadow on 2 sites, assist on 10 by day 60, scale to all 30 only after the day-90 review.",
-        foot="Move up a step only when the numbers say so. Move down at once if they do not.")
-    icons(D, "Topic 3 · C · Progressive change", "Flatten Smart: Five Moves, No Shock", arrows=True, items=[
-        ("memory", "Codify", "Tacit know-how into playbooks"), ("flask", "Test", "Real task, real agents"),
-        ("search", "Spot builders", "Who turns into a team?"), ("medal", "Give rights", "Goal, decision and resource rights"),
-        ("layers", "Flatten slowly", "Relay layers fade out")],
-        sub="Bayer halved its management layers, from as many as 12 to five or six in some units, over a planned multi-year journey.",
-        tipt="Run old and new side by side (Kotter's dual operating system).",
-        source="Bayer, Dynamic Shared Ownership (bayer.com) · PMI, Building Bayer for the future (Oct 2026)", url="https://www.bayer.com/en/strategy/dynamic-shared-ownership")
-    s = icons(D, "Topic 3 · S · Buy-in · story", "Tell People What Changes and Invite Their Input", [
-        ("megaphone", "Explain the purpose", "Meridian aims to shorten queues and give coordinators more time for clients."),
-        ("users", "Say what changes", "Agents draft tickets. Coordinators retain approval and urgent decisions."),
-        ("handshake", "State the commitment", "Meridian commits to no job losses during the pilot and sets a review date."),
-        ("chat", "Invite questions", "Use team huddles, client updates and a named contact for concerns.")], cols=4,
-        sub="Tailor the message to staff, customers and executives. Ask employees what the plan misses.")
-    N.back_scale(D, s, "S")
-    N.t3_story(D)               # buy-in: stakeholders, three standard moves, ADKAR
-    N.t3_sponsor(D)             # lead by example: the C-suite sponsor
-    vs(D, "Topic 3 · C · Lead by example · managers and the CEO", "Your Managers Carry the Change. Your CEO Sets Its Pace.",
-       ("Back the managers", "handshake", ["Protect time to learn and redesign work.", "Give each DRI a budget and a stop button.", "Treat early mistakes as data, not blame."]),
-       ("The CEO goes first", "star", ["The C-suite uses agents for its own work, in public.", "Shopify's CEO, Apr 2025: \u201cReflexive AI usage is now a baseline expectation.\u201d", "Staff copy what leaders do."]),
-       sub="Staff watch two signals: does my manager have time for this, and does the boss actually use it?",
-       source="Tobi Lütke, internal memo shared publicly on X, 7 Apr 2025")
-    # --- Part D: build AI into the workflow and processes (L), then Evaluate and govern (E)
+    # L · Loop information: AI built into the process, the feedback loop (Part C)
     mark("t3loop")
     N.t3_loop(D)
     import slides_v54 as S6
     S6.ontology(D)   # v56 (owner): ontology-driven agents: the company map checks every agent query and action
-    hubbig(D, "Topic 3 · L · Loop information", "Information Flows Through the DRI, Not Up Ten Layers", "DRI + agents", [
+    hubbig(D, "Topic 3 · L Loop information · The DRI rhythm", "Information Flows Through the DRI, Not Up Ten Layers", "DRI + agents", [
         ("star", "Sponsor", "Monthly one-page dashboard"), ("users", "Staff", "Weekly review and Q&A"), ("smile", "Clients", "Faster updates, same people"),
         ("robot", "Agents", "Daily 8:00 exceptions brief"), ("lightbulb", "Idea pipeline", "Anyone posts; best get a DRI"), ("shield", "Risk & DPO", "Audit trail on demand")],
         foot="Daily brief · weekly review · monthly board: the operating rhythm of an AI-native firm.")
-    flow(D, "Topic 3 · L · Close the feedback loop", "Act on Feedback and Report Back", [
+    flow(D, "Topic 3 · L Loop information · Close the feedback loop", "Act on Feedback and Report Back", [
         ("chat", "Collect", "Huddles, client feedback and a simple way to report issues"),
         ("search", "Review", "The DRI reviews themes and risks each week"),
         ("tool", "Change", "Assign an owner and test a change to training, rules or tools"),
@@ -1589,19 +1591,19 @@ def topic3(D, C, mark):
     # --- Part D: Evaluate and govern
     mark("t3gov")
     N.t3_govern(D, mark)
-    icons(D, "Topic 3 · E · Govern", "Singapore's Rulebook for Agents", [
+    icons(D, "Topic 3 · E Evaluate · Govern", "Singapore's Rulebook for Agents", [
         ("alert", "Bound the risk", "Assess and limit upfront"), ("user", "Humans accountable", "Meaningful oversight"),
         ("tool", "Technical controls", "Test, monitor, change-manage"), ("users", "Users responsible", "Train the people using agents")], cols=4,
         sub="IMDA Model AI Governance Framework for Agentic AI (launched 22 Jan 2026) · four dimensions · plus the PDPA for personal data",
         source="IMDA MGF for Agentic AI v1.5 (20 May 2026) · CSA Securing Agentic AI addendum (Jun 2026) · PDPA",
         url="https://www.imda.gov.sg/about-imda/emerging-technologies-and-research/artificial-intelligence")
-    icons(D, "Topic 3 · E · AI security", "Five Ways an Agent Can Hurt You", [(r["ic"], r["name"], r["short"]) for r in RISKS], cols=5,
+    icons(D, "Topic 3 · E Evaluate · AI security", "Five Ways an Agent Can Hurt You", [(r["ic"], r["name"], r["short"]) for r in RISKS], cols=5,
           tipt="Jailbreak is not shadow AI: a jailbreak attacks the agent's rules; shadow AI is staff using tools nobody approved.")
     for i_, r_ in enumerate(RISKS): risk_page(D, i_, r_)
     import slides_v54 as S6
     S6.security6(D)   # v54 (owner): six principles (Guardrails added), one page each, from the Claude Code course
     mark("t3review")
-    bignums(D, "Topic 3 · E · Evaluate", "Day 90: The Numbers Decide", [
+    bignums(D, "Topic 3 · E Evaluate · Day 90", "Day 90: The Numbers Decide", [
         ("10.7", "minutes per request", "from 18 · target ≤ 11"), ("95.1%", "quality", "target ≥ 94%"),
         ("1.7%", "complaints", "limit 2%"), ("77.5%", "staff adoption", "target ≥ 70%")],
         tipt="Example pilot: modelled benefit SGD 39,200 (at 60% realisation) vs year-1 cost SGD 39,000. Scale, redesign, hold or stop?")

@@ -13,7 +13,7 @@ from ccdeck import (header, card, text, icon, circle, box, footer, tip, picture,
 import ccdeck as K
 from slides_bi import asset, qr, src, icons
 
-KB = "Bonus · Build the dashboard in Muse"
+KB = "Bonus · Muse at work"   # v66: dashboard + connectors
 MERIDIAN_SPACE = "https://muse.ai/s/meridian-ai-transformation-dashboard-kxl6excsxhcxbma/y7S3e_mQfde8vs5GQAR4Z2mbQbSSdOljvgFAyFKfAIQ"
 HELP_DATA = "https://www.meta.com/help/superintelligence/2225571704857152/"
 HELP_PERSONALITY = "https://www.meta.com/help/superintelligence/995796179982326/"
@@ -51,13 +51,13 @@ def bonus_open(D):
     s = D.new(dark=True)
     circle(s, -2.2, 4.3, 3.0, ACC)
     text(s, 0.9, 0.9, 7.6, 0.45, "BONUS TOPIC  ·  SELF-PACED  ·  OPTIONAL", 12.5, ACC, bold=True, autofit=False)
-    text(s, 0.85, 1.45, 7.9, 2.0, "Build Your AI Transformation Dashboard in Muse", 34, WHITE, bold=True, font=SERIF, cw=0.52, lh=1.04)
-    text(s, 0.9, 3.75, 7.7, 0.9, "KPI cards and a project tracker in one Muse Space, shared with your team on WhatsApp.", 19, SOFT, font=SERIF, lh=1.1)
+    text(s, 0.85, 1.45, 7.9, 2.0, "Put Muse to Work: Your Dashboard, Your Deals, Your Ride Plan", 34, WHITE, bold=True, font=SERIF, cw=0.52, lh=1.04)
+    text(s, 0.9, 3.75, 7.7, 0.9, "A KPI dashboard in a Muse Space, shared on WhatsApp. Then Muse finds a deal and plans your ride.", 19, SOFT, font=SERIF, lh=1.1)
     card(s, 0.9, 4.95, 7.6, 1.6, fill=PANEL, shadow=False)
     text(s, 1.15, 5.08, 7.1, 0.32, "OUTSIDE THE 16 CONTACT HOURS  ·  NOT ASSESSED", 11.5, ACC, bold=True, autofit=False)
     text(s, 1.15, 5.42, 7.1, 1.05, "No coding: tune Muse, describe the dashboard and Muse builds it as a Space. Use your Activity 2 numbers and Activity 3 projects.", 15, WHITE, minpt=11, lh=1.1)
-    items = ["Tune Muse: SOUL.md and MEMORY.md", "Pick four KPI cards and your projects", "Ask Muse to build the Space",
-             "Check every number, refine", "Share the link on WhatsApp"]
+    items = ["See HackerTube: one prompt, one site", "Tune Muse: SOUL.md and MEMORY.md", "Build the dashboard as a Space",
+             "Share the link on WhatsApp", "Deal under S$100 + ShopBack cashback", "Grab: plan your ride, you book"]
     rowh = 0.62; ph = 0.4 + len(items) * rowh; py = max(0.55, (7.5 - ph) / 2 - 0.1)
     card(s, 8.95, py, 3.85, ph, fill=PANEL, shadow=False)
     for i, it in enumerate(items):
@@ -203,6 +203,8 @@ def bonus(D, C, mark, karpathy, karpathy_prompt):
     bonus_open(D)
     karpathy(D, KB)
     karpathy_prompt(D, KB)
+    import slides_v66   # v66: the trainer's HackerTube + the Muse rebuild prompt
+    slides_v66.add(D, KB)
     soul_memory_where(D)
     soul_memory_what(D)
     kpi_tracker(D)
@@ -210,3 +212,5 @@ def bonus(D, C, mark, karpathy, karpathy_prompt):
     build_share(D)
     meridian_space(D)
     review(D)
+    slides_v66.connectors_setup(D, KB)   # v66 (owner): ShopBack + Grab connectors
+    slides_v66.connectors_try(D, KB)

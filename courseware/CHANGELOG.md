@@ -1,3 +1,12 @@
+## v66 · 29 November 2026
+
+- Topic 3 reordered so the picture of AI transformation comes first (owner request): what it is (outputs to outcomes, value in redesigned work, who owns AI), the five components as SCALE in plain words (clickable), the pitfalls (six reasons, worries, the job-loss fear) and a new success-factors-and-pitfalls table; then the readiness diagnostic; then SCALE in letter order: S buy-in, C sponsor/CEO/future organisation/DRIs/staged rollout, A jobs/coaching/training, L process and feedback, E governance, security, cost and the day-90 numbers. Every Topic 3 kicker names the letter and its word.
+- Topic 3 recap poll (room 859069, same code) now asks for the biggest roadblock to AI transformation, in plain words (CEO buy-in, leaders and owners, job redesign, training, progressive change, feedback loops, AI security).
+- The storyboard mini activity is now a micro-drama: each team picks one of the six AI Coaching profiles, films 3-5 episodes, uploads them to YouTube (Unlisted) by the 15:05 tea break and posts the URL on its padlet; Activity 3 opens with 5 minutes of screenings, then a 10-minute padlet discussion.
+- Day 2 retimed inside Topic 3: Part A 11:30-11:55, Activity 3 Part A 11:55-12:10, Part B 12:10-13:00; afternoon unchanged.
+- Bonus: the trainer's own HackerTube (10,894 videos; live screenshot, link, QR) and a one-prompt rebuild with Meta Muse (localhost and GitHub Pages); two connector errands: the best deal under S$100 (Shopee or Lazada plus ShopBack cashback) and a Grab ride plan the learner books.
+- 258 slides. LP, LG, FG v28 and AP v30 aligned. Assessment papers v44 unchanged.
+
 ## v65 · 29 November 2026
 
 - Bonus topic rebuilt for Meta Muse (owner request): tune Muse by editing SOUL.md (rules) and MEMORY.md (company, pilot, KPIs, projects) at Assistant icon → Identity → Soul / Memory, with copy-ready sections and an undo; plan four KPI cards and a project tracker; brief Muse to build a Space; check, refine and share the Space link in the team's WhatsApp group. Worked example: Meridian's Space (link and QR). Karpathy's HackerTube slides stay as the inspiration. The coding-agent (Codex / Claude Code) and Sites steps are removed from the bonus.

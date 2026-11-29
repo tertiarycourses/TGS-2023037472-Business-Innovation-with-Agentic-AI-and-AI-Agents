@@ -11,7 +11,7 @@ from data_bi import SCHEDULE, CANVASES, LABS, BCM_URL   # noqa: F401  (re-export
 TITLE        = "Business Innovation with Agentic AI and AI Agents"
 SHORT_TITLE  = "Business Innovation with Agentic AI and AI Agents"
 COURSE_CODE  = "TGS-2023037472"
-VERSION      = "v65"
+VERSION      = "v66"
 VERSION_DATE = "29 November 2026"
 ORG          = "Tertiary Infotech Academy Pte Ltd"
 UEN          = "UEN: 201200696W"
@@ -73,10 +73,10 @@ TOPICS = [
       title="Managing AI-Driven Innovation, Governance and Stakeholder Collaboration",
       short="Transform: lead the company's AI transformation",
       pitch="Make AI how the company works, not a tool a few people use. SCALE it across people, structure, process and governance.",
-      items=["The future org: fewer layers, people + agents, DRIs", "The challenges; readiness diagnostic (Activity 3 Part A)",
-             "A · Job redesign, AI coaching, AI training", "C · Progressive change; S · buy-in",
-             "C · The C-suite and managers lead by example", "L · Build AI into the workflow; ontology-driven agents",
-             "E · Policies, access, token cost, security, results"]),
+      items=["The picture: five components, pitfalls, success factors", "Readiness diagnostic (Activity 3 Part A)",
+             "S Story · buy-in and the change story", "C Commanders · sponsor, CEO, DRIs, staged rollout",
+             "A Augment people · job redesign, coaching, training", "L Loop information · AI in the workflow; ontology",
+             "E Evaluate · policies, access, cost, security, results"]),   # v66 (owner): picture first, then S-C-A-L-E
 ]
 DAY_THEMES = {1: "Discover AI agent opportunities (BMC), then prove them: the 90-day plan and its test",
               2: "Finish and test the 90-day plan, then transform the company with SCALE; assessment"}

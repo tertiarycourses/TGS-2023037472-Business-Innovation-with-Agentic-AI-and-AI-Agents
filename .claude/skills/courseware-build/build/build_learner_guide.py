@@ -252,7 +252,7 @@ p("First meet the activity and its board: one shared nine-block Business Model C
 X.append(("canvas", "opportunity", "board"))
 h3("Team Padlets: 15 Minutes of Talk Before Each Activity")
 p("Every topic runs in the same order: the trainer shows how Meridian fills each box of the board and introduces the activity and its board; your team then talks for 15 minutes on its padlet, and only then do you fill your own board.")
-p("Each activity follows its introduction with a 15-minute group discussion on your team padlet (alfredang.github.io/padlet). Join with your team code and your name. "
+p("Each activity follows its introduction with a 15-minute slot on your team padlet (alfredang.github.io/padlet): a group discussion in Activities 1 and 2; in Activity 3, 5 minutes of micro-drama screenings, then 10 minutes of discussion. Join with your team code and your name. "
   "Each padlet has one column per topic with the questions pinned: post one idea per card and like the ones you agree with, then build the activity board together. "
   "Post a screenshot of each finished board in the last column.")
 tbl(["Team", "Padlet code", "Link"], [("Team " + t, c, B.PADLET_URL + c) for t, c in B.PADLET_TEAMS], [1.4, 1.2, 4.0])
@@ -381,8 +381,83 @@ X.append(("canvas", "actionplan", "steps"))
 # ------------------------------------------------------------------ Topic 3
 h1("Topic 3 — " + C.TOPICS[2]["title"])
 p(C.LEARNING_OUTCOMES[2] + " (K5, K6, A5, A6)")
-h2("The Future Organisation: Fewer Layers, Mixed Teams, DRI-Led Projects")
-p("Start with where the company is heading. When agents take the relaying, reporting and first drafts, the layers that only pass "
+h2("The Picture of AI Transformation")
+p("Topic 3 starts with the whole picture: what AI transformation is, its five components, the pitfalls that stall it and what successful firms do instead. "
+  "Then you score your company's readiness, and the rest of the topic takes the five components one by one, in the order S, C, A, L, E.")
+h3("From Outputs to Outcomes")
+p("Adoption treats AI as a project; transformation changes how the business runs.")
+tbl(["", "Adoption operating model", "Transformation operating model"], [
+    ("Funding", "Fixed budget tied to a scope", "Steady funding for a value stream, adjusted to outcomes"),
+    ("Time", "Start and end date; success declared at go-live", "Continuous ownership; success measured over the life cycle"),
+    ("Success", "On time, on budget, scope delivered", "Customer, employee and business outcomes delivered"),
+    ("Risk", "Reduced up front with heavy planning", "Reduced by fast iteration, learning and options"),
+    ("Teams", "People lent to a project, then moved on", "Stable teams that own an outcome, with their agents"),
+    ("AI", "Speeds up output; magnifies alignment gaps", "Scales iteration, learning and outcome delivery")], [1.0, 2.7, 3.0])
+p("Usage is nearly universal; profit is not. In McKinsey's March 2025 report, of 25 attributes tested, the redesign of workflows had the biggest effect on EBIT impact; CEO oversight of AI governance was one element most correlated with bottom-line impact (strongest at larger companies), yet only 28% said their CEO oversees AI governance. Put ownership where decisions are made: the CEO sponsors, and the people who run each process own its results.")
+src("McKinsey, The state of AI: How organizations are rewiring to capture value (12 Mar 2025): https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-how-organizations-are-rewiring-to-capture-value")
+h3("Five Components of AI Transformation: SCALE")
+p("SCALE is the course's name for the five components. Each one removes a roadblock your people will raise; miss one and the change stalls. "
+  "Each is also a block on your Activity 3 SCALE board.")
+tbl(["", "Component", "In plain words", "What you do"], [(l, w, pw, d) for (l, w, d, _), pw in zip(B.SCALE, [
+    "Buy-in: the CEO says why, what changes and what does not", "Leaders: a visible sponsor, one DRI per outcome, a staged rollout",
+    "People: redesign the jobs, coach, train", "Process: AI built into the work; feedback acted on", "Control: govern, secure, cost it, measure it"])],
+    [0.35, 1.3, 2.5, 2.55])
+h3("Pitfalls: Why AI Transformations Stall")
+p("AI has made producing work almost free; owning the work (checking, approving and following up hundreds of outputs a day) is still expensive. McKinsey's State of Organizations 2026 (n = 10,018 leaders) found 72% say their organisation is not fully ready for the changes ahead. The usual reasons the change does not stick:")
+tbl(["Pain point", "What it looks like"], [
+    ("Aimed at the wrong target", "Awareness campaigns and prompt classes, when the real gaps are judgement and incentives."),
+    ("Skills that walk out the door", "The know-how lives in a few enthusiasts' chats. When they leave, it leaves."),
+    ("Managers without time", "Asked to coach AI use on top of a full day, with no change to their targets."),
+    ("Token bills nobody owns", "Usage grows faster than anyone can prove value; then a blanket ban arrives."),
+    ("Shadow AI and policy lag", "Staff use tools nobody approved; the policy arrives after the incident."),
+    ("Leaders over-rate themselves", "Prosci: on one-to-one AI conversations, leaders rate themselves 3.55 of 5; employees see 2.38.")], [2.2, 4.5])
+src("McKinsey, The State of Organizations 2026; Prosci, Leading AI integration (Sep 2026): https://www.prosci.com/blog/leading-ai-integration-what-separates-results-from-stalled-ai-investment")
+h3("Pitfalls: What Your People Feel")
+tbl(["Challenge", "What Meridian hears or sees"], [
+    ("Resistance to change", "Coordinators trust the current workflow and want a say in how it changes."),
+    ("Worry about job loss", "Staff ask whether drafting tickets is the first step in replacing their roles."),
+    ("Steep learning curve", "Teams need time to practise using the agent and checking its drafts."),
+    ("Trust and accountability", "Coordinators want clear approval rules and an escalation contact for mistakes."),
+    ("Pressure on managers", "Managers need protected time and resources to coach while running the service."),
+    ("Data and reliability", "Missing request details or poor tickets can make staff revert to manual work.")], [2.0, 4.7])
+h3("The Job-Loss Fear: Job-Market Outlook and AI Skills")
+p("The World Economic Forum projects 170 million jobs created and 92 million displaced globally by 2030, yielding 78 million net jobs across technology, demographic, economic and environmental trends. AI and data roles are among the fastest-growing by percentage. Care, education and other occupations also contribute to job growth.")
+src("World Economic Forum, Future of Jobs Report 2025, Jobs Outlook: " + B.WORKFORCE_SOURCES["wef"])
+p("Singapore’s total employment increased by 27,700 in Q3 2026 in MOM’s advance release. Resident growth was supported by essential and public services. Construction and manufacturing contributed to non-resident growth. IMDA separately reports tech workforce growth of 2.7% to 214,000 in 2024, with AI and data and cybersecurity among the fastest-growing tech roles. The share of tech postings requiring AI skills rose from 11% in 2019 to 14% in 2024.")
+src("MOM, Labour Market Advance Release Q3 2026: " + B.WORKFORCE_SOURCES["mom"] + " · IMDA, Singapore Digital Economy Report 2025: " + B.WORKFORCE_SOURCES["imda"])
+h3("Success Factors and Pitfalls, Component by Component")
+tbl(["Component", "What successful firms do", "The pitfall that stalls it"], [
+    ("S Story · buy-in", "The CEO says why, what changes and what does not; staff are asked what the plan misses", "Awareness campaigns and slogans while staff fear for their jobs"),
+    ("C Commanders · leaders", "A visible sponsor; one DRI per outcome; autonomy earned stage by stage", "The sponsor launches and disappears; nobody owns the result; big-bang rollout"),
+    ("A Augment people · jobs", "Jobs redesigned around decisions; coaching; training on real work", "Tools handed out, jobs unchanged; prompt classes instead of judgement"),
+    ("L Loop information · process", "AI written into the procedure; a register of agents; feedback acted on", "Know-how lives in one enthusiast's chats and leaves with them"),
+    ("E Evaluate · control", "Guardrails, access rules and a token budget; a day-90 decision on the numbers", "Shadow AI, a token bill nobody owns, no stop rule")], [1.6, 2.6, 2.5])
+p("Find your company's weakest row. The readiness diagnostic below puts a number on it.")
+h3("Activity 3 Part A: AI Readiness Diagnostic (15 minutes)")
+p("Open ai-readiness-scorecard.html from the Activity 3 folder (LMS download) in any browser. Alone, score your company on 24 statements (1-5, how things are today). The scorecard draws your readiness shape and names your lowest dimension; nothing leaves your browser.")
+tbl(["Dimension (/20)", "What a high score looks like"], B.READINESS_DIMS, [2.0, 4.7])
+p("Then, in your group, share the shape, not the score: which dimension came out lowest and does it surprise you; what it looks like day to day; who would have to act differently for it to move; and one change you could make in the next 30 days without new budget.")
+prompt(B.LAB[3]["steps"][0]["prompt"])
+h2("S Story · Buy-In: Communicate the Change")
+p("Explain why Meridian is piloting triage, what the agent will draft, what staff still decide and when the plan will be reviewed. Explain the no-job-loss commitment for the pilot. Use a team huddle for coordinators, a service update for customers and a short review for leaders. Give each group a named contact for questions.")
+h3("Map the Stakeholders")
+tbl(["Group", "Power / interest", "What to do"], [
+    ("Board, finance, legal, data protection officer", "High power, lower interest", "Keep satisfied: brief early; show the controls and the numbers."),
+    ("CEO sponsor, heads of department, IT and security", "High power, high interest", "Manage closely: co-own the plan; decide together; meet weekly."),
+    ("Frontline staff, clients, staff representatives", "Lower power, high interest", "Involve and inform: ask what the plan misses; tell them first."),
+    ("Vendors, teams outside the pilot", "Lower power, lower interest", "Monitor: share updates; watch for knock-on effects.")], [2.4, 1.6, 2.7])
+h3("Three Standard Moves Aimed at the Wrong Target")
+bl(["Awareness campaigns assume people do not know why AI matters; most already use it (KPMG and University of Melbourne, 2025: 66% use AI regularly). Explain why it matters to this company and this role.",
+    "More town halls assume resistance is a communication problem; it is usually an incentive problem. Change time, targets and recognition.",
+    "Tool and prompt training assumes prompting is the gap; the gap is judgement: knowing whether the output is good enough to send."])
+p("Treat ADKAR (Awareness, Desire, Knowledge, Ability, Reinforcement) as a loop, not a line: each new model or tool restarts it, and successful AI integration happens one person at a time.")
+h2("C Commanders · Lead by Example: The C-Suite and Managers")
+p("Prosci's benchmarking has found active and visible sponsorship to be the top contributor to change success in every report since 1998. Effective AI sponsors stay active and visible through the whole life cycle, build a coalition of peers and people managers, communicate the business reason directly, and use the tools themselves and say so.")
+p("Staff watch two signals: does my manager have time for this, and does the boss actually use it? Back the managers: protect time to learn and redesign work, give each DRI a budget and a stop button, and treat early mistakes as data, not blame. The CEO goes first: Shopify's CEO wrote in April 2025 that reflexive AI usage is now a baseline expectation. Staff copy what leaders do.")
+src("Prosci, The primary sponsor's role: https://www.prosci.com/resources/articles/primary-sponsors-role-and-importance ; KPMG, Trust in AI 2025: https://kpmg.com/au/en/insights/artificial-intelligence-ai/trust-in-ai-global-insights-2025.html")
+src("Tobi Lütke, internal memo shared publicly on X, 7 Apr 2025.")
+h2("C Commanders · The Future Organisation: Fewer Layers, DRI-Led Projects")
+p("Picture where the company is heading. When agents take the relaying, reporting and first drafts, the layers that only pass "
   "work along thin out. Three shifts follow: fewer layers between the CEO and the work; teams that mix people and agents, where "
   "people set goals, judge exceptions and own the client relationship while agents do the volume; and projects driven by DRIs, "
   "each with one named owner who holds the rights, budget and stop button to deliver it.")
@@ -416,49 +491,20 @@ tbl(["A DRI does", "A DRI does not"], [
     ("Read the exceptions and sample the agents' work every week", "Rubber-stamp whatever the agent drafts"),
     ("Answer for the result, good or bad, and report back", "Say 'the AI did it' when something goes wrong")], [3.35, 3.35])
 p("Test your board: write one person's name next to every outcome. A team, a committee or 'the AI' means you have no DRI yet.")
-h2("The Challenges: Why AI Transformations Stall")
-p("AI has made producing work almost free; owning the work (checking, approving and following up hundreds of outputs a day) is still expensive. McKinsey's State of Organizations 2026 (n = 10,018 leaders) found 72% say their organisation is not fully ready for the changes ahead. The usual reasons the change does not stick:")
-tbl(["Pain point", "What it looks like"], [
-    ("Aimed at the wrong target", "Awareness campaigns and prompt classes, when the real gaps are judgement and incentives."),
-    ("Skills that walk out the door", "The know-how lives in a few enthusiasts' chats. When they leave, it leaves."),
-    ("Managers without time", "Asked to coach AI use on top of a full day, with no change to their targets."),
-    ("Token bills nobody owns", "Usage grows faster than anyone can prove value; then a blanket ban arrives."),
-    ("Shadow AI and policy lag", "Staff use tools nobody approved; the policy arrives after the incident."),
-    ("Leaders over-rate themselves", "Prosci: on one-to-one AI conversations, leaders rate themselves 3.55 of 5; employees see 2.38.")], [2.2, 4.5])
-src("McKinsey, The State of Organizations 2026; Prosci, Leading AI integration (Sep 2026): https://www.prosci.com/blog/leading-ai-integration-what-separates-results-from-stalled-ai-investment")
-h3("What Your People Feel: Challenges of AI Transformation")
-tbl(["Challenge", "What Meridian hears or sees"], [
-    ("Resistance to change", "Coordinators trust the current workflow and want a say in how it changes."),
-    ("Worry about job loss", "Staff ask whether drafting tickets is the first step in replacing their roles."),
-    ("Steep learning curve", "Teams need time to practise using the agent and checking its drafts."),
-    ("Trust and accountability", "Coordinators want clear approval rules and an escalation contact for mistakes."),
-    ("Pressure on managers", "Managers need protected time and resources to coach while running the service."),
-    ("Data and reliability", "Missing request details or poor tickets can make staff revert to manual work.")], [2.0, 4.7])
-h3("Job-Market Outlook and Demand for AI Skills")
-p("The World Economic Forum projects 170 million jobs created and 92 million displaced globally by 2030, yielding 78 million net jobs across technology, demographic, economic and environmental trends. AI and data roles are among the fastest-growing by percentage. Care, education and other occupations also contribute to job growth.")
-src("World Economic Forum, Future of Jobs Report 2025, Jobs Outlook: " + B.WORKFORCE_SOURCES["wef"])
-p("Singapore’s total employment increased by 27,700 in Q3 2026 in MOM’s advance release. Resident growth was supported by essential and public services. Construction and manufacturing contributed to non-resident growth. IMDA separately reports tech workforce growth of 2.7% to 214,000 in 2024, with AI and data and cybersecurity among the fastest-growing tech roles. The share of tech postings requiring AI skills rose from 11% in 2019 to 14% in 2024.")
-src("MOM, Labour Market Advance Release Q3 2026: " + B.WORKFORCE_SOURCES["mom"] + " · IMDA, Singapore Digital Economy Report 2025: " + B.WORKFORCE_SOURCES["imda"])
-h3("From Outputs to Outcomes")
-p("Adoption treats AI as a project; transformation changes how the business runs.")
-tbl(["", "Adoption operating model", "Transformation operating model"], [
-    ("Funding", "Fixed budget tied to a scope", "Steady funding for a value stream, adjusted to outcomes"),
-    ("Time", "Start and end date; success declared at go-live", "Continuous ownership; success measured over the life cycle"),
-    ("Success", "On time, on budget, scope delivered", "Customer, employee and business outcomes delivered"),
-    ("Risk", "Reduced up front with heavy planning", "Reduced by fast iteration, learning and options"),
-    ("Teams", "People lent to a project, then moved on", "Stable teams that own an outcome, with their agents"),
-    ("AI", "Speeds up output; magnifies alignment gaps", "Scales iteration, learning and outcome delivery")], [1.0, 2.7, 3.0])
-p("Usage is nearly universal; profit is not. In McKinsey's March 2025 report, of 25 attributes tested, the redesign of workflows had the biggest effect on EBIT impact; CEO oversight of AI governance was one element most correlated with bottom-line impact (strongest at larger companies), yet only 28% said their CEO oversees AI governance. Put ownership where decisions are made: the CEO sponsors, and the people who run each process own its results.")
-src("McKinsey, The state of AI: How organizations are rewiring to capture value (12 Mar 2025): https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-how-organizations-are-rewiring-to-capture-value")
-h3("Activity 3 Part A: AI Readiness Diagnostic (15 minutes)")
-p("Open ai-readiness-scorecard.html from the Activity 3 folder (LMS download) in any browser. Alone, score your company on 24 statements (1-5, how things are today). The scorecard draws your readiness shape and names your lowest dimension; nothing leaves your browser.")
-tbl(["Dimension (/20)", "What a high score looks like"], B.READINESS_DIMS, [2.0, 4.7])
-p("Then, in your group, share the shape, not the score: which dimension came out lowest and does it surprise you; what it looks like day to day; who would have to act differently for it to move; and one change you could make in the next 30 days without new budget.")
-prompt(B.LAB[3]["steps"][0]["prompt"])
-h2("The SCALE Framework: Five Moves That Make the Change Stick")
-p("Topic 3 and Activity 3 follow one framework. Each move is a block on your SCALE board. The rest of Topic 3 takes the moves in the order a company lives them, so that the change lasts: redesign jobs, coach, train, roll out in stages, win buy-in, lead from the top, then build AI into the process and govern it.")
-tbl(["", "Move", "What you do"], [(l, w, d) for l, w, d, _ in B.SCALE], [0.4, 1.5, 4.8])
-h2("A · Job Redesign: Move Your People Up")
+h2("C Commanders · Progressive Change: Earn Each Step of Autonomy")
+p("Start with shadow mode, where the agent drafts alongside normal work. Move to assist mode with a person approving each action. Test supervised autonomy only for low-risk tasks that pass the agreed checks. Meridian starts with two sites, expands to ten after review and keeps human approval for dispatch. The DRI pauses the rollout when quality or safety falls outside limits.")
+h3("Flatten smart, not by decree")
+p("Flattening by decree wipes institutional memory. The right order: preserve and codify the knowledge in the decision layer first, "
+  "then simplify the hierarchy. Bayer halved its management layers, from as many as 12 to five or six in some units, over a planned "
+  "multi-year journey, running old and new side by side.")
+src("Bayer, Dynamic Shared Ownership: https://www.bayer.com/en/strategy/dynamic-shared-ownership")
+ol(["Codify tacit know-how into playbooks, the company map and skills.", "Run a business scenario test: real access to agents, a small valuable task, four "
+    "boundaries (goal, time, data, token spend).", "Spot the builders; they are your first DRIs.",
+    "Give each DRI matching decision rights and resource rights.", "Let relay layers fade as more DRIs emerge."])
+tbl(["Type seen in the test", "What to do"], [("Learners: use AI as a better search", "Give time and coaching"),
+     ("Followers: forward unchecked 'workslop'", "Do not mistake it for productivity"), ("Irreplaceable experts", "Pair with tool users; extract their knowledge"),
+     ("Builders: become a small team at once", "Your first DRIs; give them authority to match")], [3.2, 3.5])
+h2("A Augment People · Job Redesign: Move Your People Up")
 tbl(["Role", "Outlook"], [("Amplified commander (DRI)", "Directs a team of agents and people; owns the outcome; most valuable"),
      ("Human-to-human work", "Trust, warmth, negotiation, calming a customer; endures"), ("Rubber-stamp manager", "Signs off AI output without judging; hollowed out"),
      ("Rule-bound, predictable work", "AI already does it better, faster, cheaper; reskill")], [2.4, 4.3])
@@ -471,7 +517,7 @@ tbl(["Human responsibility", "What the owner does"], [(name, action) for _, name
 p("Meridian’s Head of Service Desk sets service targets and authorises the workflows. The agent extracts request details, drafts tickets and flags urgency. Coordinators check the evidence and approve dispatch. The Head of Service Desk reviews exceptions and can pause the workflow or change the rules.")
 p("A second example is Sarah, a marketing lead. The agent drafts campaign copy and decks. Sarah owns campaign outcomes, sets the creative direction, checks factual claims and approves release. She and her manager agree a two-week trial and review draft time, corrections and whether she had enough control.")
 src("Dr Alfred Ang, Work Redesign for Managing AI Agents, 27 August 2026, pp. 3, 4, 6 and 9.")
-h2("A · AI Coaching: Help Each Person Through the Change")
+h2("A Augment People · AI Coaching: Help Each Person Through the Change")
 h3("AI Coaching Mini Activity (10 Minutes, in Pairs)")
 p("Ask the employee what concerns them, explore their strengths and workload, co-create a role that uses their judgment, and agree one small trial and a review date. At Meridian, the coordinator keeps urgent dispatch decisions and spends more time on customer follow-up. Give employees practice on their own work, builders training on testing and controls, and managers time for coaching.")
 p("Worked example: Sarah produced campaign copy and decks most of the day and worried about her role. Her redesigned role sets the campaign goal and brand voice; the agent drafts copy and decks; Sarah checks facts, approves release and improves the workflow, on a two-week trial reviewed on draft time, corrections and whether she had enough control.")
@@ -493,19 +539,21 @@ tbl(["", "The doer (before)", "The Work Owner (after)"], [
 p("A Work Owner is the DRI of their own work: one named person per outcome, however many agents do the tasks. Write your own line: I own ___. Agents do ___. I check ___ before it ships.")
 tbl(["Who", "What they said"], [(f"{w} ({r}, {when})", f"“{q}”") for w, r, q, when, _ in _W.WORK_OWNER_QUOTES], [2.0, 4.7])
 src("; ".join(f"{w}: {u}" for w, _, _, _, u in _W.WORK_OWNER_QUOTES))
-h3("Storyboard Mini Activity: The Move to Work Owner (10 Minutes, Teams)")
-p("Right after the playlist, each team (the same teams as the padlets) tells the change story of the person it coached, for the staff who will live the change. "
-  "Pick one AI Coaching profile (" + ", ".join(x["name"] for x in B.COACH_PROFILES[:-1]) + " or " + B.COACH_PROFILES[-1]["name"] + "), then:")
+h3("Micro-Drama Mini Activity: Film One Job Redesign (10 Minutes + Tea Break, Teams)")
+p("Right after the playlist, each team (the same teams as the padlets) films a micro-drama of one job redesign for the staff who will live the change. "
+  "Pick one of the six AI Coaching profiles (" + ", ".join(x["name"] for x in B.COACH_PROFILES[:-1]) + " or " + B.COACH_PROFILES[-1]["name"] + "); teams pick different people. Then:")
 bl(["Create two character sheets with the sheet prompt below, in Meta Muse or your AI image tool: your person and their manager. Three panels each on a plain background: full body without the head, the back, a close-up of the face.",
-    "Storyboard 3 to 5 episodes, one line each: today's routine job, the agent arrives and the worry, then the person sets the goal, checks the agents' work and signs off.",
-    "Name what changes: the work the agents take, the decisions the person keeps, and who sees the results.",
-    "Post both sheets and the storyboard to your team padlet with the person's name and one line on the work they own now. Filming the episodes with the episode prompt is optional, after class."])
+    "Film 3 to 5 episodes of about 10 seconds each with the episode prompt, both sheets attached: today's routine job, the agent arrives and the worry, then the person sets the goal, checks the agents' work and signs off.",
+    "Upload the episodes to YouTube, as one video or a playlist, set to Unlisted, by the 15:05 tea break.",
+    "Post the YouTube URL on your team padlet with the person's name and one line on the work they own now.",
+    "Present: Activity 3 opens with the screenings. Each team plays one episode (about a minute) and says which decision the person now owns."])
+p("Fictional people only: no real colleagues' faces, names or company data. Unlisted means only people with the link can watch. If your tool cannot render video in time, post the sheets and a one-line-per-episode script instead.")
 for _f, _lab, _name, _d in _W.SHEETS:
     img(os.path.join(IMG, "characters", _f), f"Character sheet, {_name}: {_d}", 6.3)
 p("Character sheet prompt: " + _W.SHEET_PROMPT)
 p("The prompt behind the programmer series: " + " ".join(_W.EXAMPLE_PROMPT))
-p("Episode prompt (optional, after class): " + " ".join(_W.EPISODE_TEMPLATE) + " Use fictional people only.")
-h2("A · AI Training That Builds Ability")
+p("Episode prompt: " + " ".join(_W.EPISODE_TEMPLATE) + " Use fictional people only.")
+h2("A Augment People · AI Training That Builds Ability")
 p("Prosci reports that user proficiency is the largest AI adoption challenge (38% of those reported). One-off tool classes, e-learning completion targets, static policy decks and confidence surveys transfer knowledge only. Ability comes from practice on the person's own work, day-to-day coaching from their manager, teams judging real AI output together against named standards, and feedback on the output rather than self-rating. Make coaching visible: on one-to-one AI conversations, leaders rate themselves 3.55 of 5, while employees see 2.38.")
 src("Prosci, AI adoption challenges (Sep 2026): https://www.prosci.com/blog/ai-adoption-challenges-how-to-turn-adoption-into-business-value")
 h3("The Learner's Advantage and the Atrophy Trap")
@@ -514,39 +562,8 @@ p("Stanford and MIT researchers tracking more than 5,000 customer-service agents
   "appetite for mental effort. But judgement decays with disuse: doctors' detection of precancerous lesions fell from 28.4% to 22.4% after "
   "the AI tool was removed, and people accepted planted wrong AI answers 80% of the time (Wharton). Ask for hints before answers, write "
   "your position first, and keep some work unassisted.")
-h2("C · Progressive Change: Earn Each Step of Autonomy")
-p("Start with shadow mode, where the agent drafts alongside normal work. Move to assist mode with a person approving each action. Test supervised autonomy only for low-risk tasks that pass the agreed checks. Meridian starts with two sites, expands to ten after review and keeps human approval for dispatch. The DRI pauses the rollout when quality or safety falls outside limits.")
-h3("Flatten smart, not by decree")
-p("Flattening by decree wipes institutional memory. The right order: preserve and codify the knowledge in the decision layer first, "
-  "then simplify the hierarchy. Bayer halved its management layers, from as many as 12 to five or six in some units, over a planned "
-  "multi-year journey, running old and new side by side.")
-src("Bayer, Dynamic Shared Ownership: https://www.bayer.com/en/strategy/dynamic-shared-ownership")
-ol(["Codify tacit know-how into playbooks, the company map and skills.", "Run a business scenario test: real access to agents, a small valuable task, four "
-    "boundaries (goal, time, data, token spend).", "Spot the builders; they are your first DRIs.",
-    "Give each DRI matching decision rights and resource rights.", "Let relay layers fade as more DRIs emerge."])
-tbl(["Type seen in the test", "What to do"], [("Learners: use AI as a better search", "Give time and coaching"),
-     ("Followers: forward unchecked 'workslop'", "Do not mistake it for productivity"), ("Irreplaceable experts", "Pair with tool users; extract their knowledge"),
-     ("Builders: become a small team at once", "Your first DRIs; give them authority to match")], [3.2, 3.5])
-h2("S · Buy-In: Communicate the Change")
-p("Explain why Meridian is piloting triage, what the agent will draft, what staff still decide and when the plan will be reviewed. Explain the no-job-loss commitment for the pilot. Use a team huddle for coordinators, a service update for customers and a short review for leaders. Give each group a named contact for questions.")
-h3("Map the Stakeholders")
-tbl(["Group", "Power / interest", "What to do"], [
-    ("Board, finance, legal, data protection officer", "High power, lower interest", "Keep satisfied: brief early; show the controls and the numbers."),
-    ("CEO sponsor, heads of department, IT and security", "High power, high interest", "Manage closely: co-own the plan; decide together; meet weekly."),
-    ("Frontline staff, clients, staff representatives", "Lower power, high interest", "Involve and inform: ask what the plan misses; tell them first."),
-    ("Vendors, teams outside the pilot", "Lower power, lower interest", "Monitor: share updates; watch for knock-on effects.")], [2.4, 1.6, 2.7])
-h3("Three Standard Moves Aimed at the Wrong Target")
-bl(["Awareness campaigns assume people do not know why AI matters; most already use it (KPMG and University of Melbourne, 2025: 66% use AI regularly). Explain why it matters to this company and this role.",
-    "More town halls assume resistance is a communication problem; it is usually an incentive problem. Change time, targets and recognition.",
-    "Tool and prompt training assumes prompting is the gap; the gap is judgement: knowing whether the output is good enough to send."])
-p("Treat ADKAR (Awareness, Desire, Knowledge, Ability, Reinforcement) as a loop, not a line: each new model or tool restarts it, and successful AI integration happens one person at a time.")
-h2("C · Lead by Example: The C-Suite and Managers")
-p("Prosci's benchmarking has found active and visible sponsorship to be the top contributor to change success in every report since 1998. Effective AI sponsors stay active and visible through the whole life cycle, build a coalition of peers and people managers, communicate the business reason directly, and use the tools themselves and say so.")
-p("Staff watch two signals: does my manager have time for this, and does the boss actually use it? Back the managers: protect time to learn and redesign work, give each DRI a budget and a stop button, and treat early mistakes as data, not blame. The CEO goes first: Shopify's CEO wrote in April 2025 that reflexive AI usage is now a baseline expectation. Staff copy what leaders do.")
-src("Prosci, The primary sponsor's role: https://www.prosci.com/resources/articles/primary-sponsors-role-and-importance ; KPMG, Trust in AI 2025: https://kpmg.com/au/en/insights/artificial-intelligence-ai/trust-in-ai-global-insights-2025.html")
-src("Tobi Lütke, internal memo shared publicly on X, 7 Apr 2025.")
 
-h2("L · Loop Information: Build AI Into the Process (A6)")
+h2("L Loop Information · Build AI Into the Process (A6)")
 p("If the AI skill lives in one person, it leaves with them. Personal skill (prompts in one person's chat history, know-how in one enthusiast's head) does not add up to company capability. Build AI into the process so it survives turnover: new staff inherit it on day one.")
 ol(["Map the process (Step 2 of your plan).", "Write the playbook (instructions, examples and checks) into the SOP, not a personal chat.",
     "Put the agent inside the system staff already use: ticketing, CRM or ERP.", "Write the human checkpoints into the SOP.",
@@ -581,7 +598,7 @@ p("In an AI-native firm, information flows through the DRI and the decision laye
   "Communicate the change per stakeholder (what changes, what does not, who to ask), and run an idea pipeline where anyone can post an "
   "idea, the agent clusters them, and the best get a DRI and 30 days.")
 p("Close the loop with staff. Collect concerns and client feedback, review them weekly, name an owner for each change and tell people what was done. For example, Meridian could revise its intake form after coordinators repeatedly flag missing building details.")
-h2("E · Evaluate and Govern: Decide Whether to Continue or Scale")
+h2("E Evaluate · Govern and Decide Whether to Continue or Scale")
 p("Check service outcomes, adoption, safety and staff or customer feedback against the agreed targets. Review costs and the stop rule with the DRI. Scale in stages when the evidence supports it, redesign and retest weak parts, or pause the pilot and return to the human workflow.")
 h3("Govern With a Light Policy Stack")
 tbl(["Layer", "Who", "What"], [
@@ -643,14 +660,15 @@ img(os.path.join(IMG, "screenshots", "meridian-scale.png"), "Meridian Services (
 h2("Activity 3 — Sustain and Operate with AI Agents (SCALE) with Meta Muse (PP Task 3)")
 p("Part A is the readiness diagnostic above. In Part B (55 minutes) form groups of 3–5 and continue with the same company and pilot. Join one shared board and fill every SCALE box with your own actions, owners and review measures. Add one AI-policy rule and a monthly token budget to Guardrails & Judgement, and name where each agent's playbook lives and its backup owner.")
 X.append(("canvas", "change", "board"))
-p("Team padlet (15 minutes, after this introduction): " + B.PADLET_TALK[3][0] + " " + " ".join(B.PADLET_TALK[3][1]) + " Then work through the steps.")
+p("Team padlet (15 minutes, after this introduction): first the micro-drama screenings (5 minutes, one episode per team from the YouTube link on its padlet), then 10 minutes on: " + B.PADLET_TALK[3][0] + " " + " ".join(B.PADLET_TALK[3][1]) + " Then work through the steps.")
 X.append(("canvas", "change", "steps"))   # v60 (owner): Activity 3 also introduces the board before the padlet
 
 # ------------------------------------------------------------------ v54 bonus topic (owner): vibe code an AI transformation dashboard
-h1("Bonus Topic — Build Your AI Transformation Dashboard in Muse")
+h1("Bonus Topic — Put Muse to Work: Your Dashboard, Your Deals, Your Ride Plan")
 import slides_v65 as _M
+import slides_v66 as _H
 p("Continue from Topic 3. Turn the numbers in your Activity 2 plan and the projects on your Activity 3 board into one interactive dashboard: "
-  "four KPI cards and a project tracker, built by Meta Muse as a Space and shared with your team on WhatsApp. No coding: you describe it and Muse builds it. "
+  "four KPI cards and a project tracker, built by Meta Muse as a Space and shared with your team on WhatsApp. Then let Muse find a deal and plan a ride. No coding: you describe it and Muse builds it. "
   "Checking every number is still your job. This project is self-paced, outside the contact hours and not assessed.")
 p("Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe coding”, wrote that he was fed up with YouTube’s recommendations and asked Claude Code (Opus 5.5 on medium effort) for his own. "
   "In about two hours Claude went through the Hacker News comments from 2007 to 2026 (43 million, per his X post), kept the 40,000 that recommend a YouTube video, "
@@ -659,6 +677,16 @@ p("Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe codin
   "Once the server was up, he gave Claude its IP address and told it to update, deploy, secure, harden and optimize the code. "
   "His only manual work was a Google Cloud API key, a server and a domain name. Source: his blog post, karpathy.bearblog.dev/hacker-tube (31 Oct 2026). "
   "Watch the 6:46 explainer: https://www.youtube.com/watch?v=TL0V9b2r2Q8 (Taelo Kim, 7 Nov 2026).")
+h3("Our HackerTube: Rebuild It With One Prompt")
+p("We built our own HackerTube with Claude: " + _H.HT_LIVE + " (code and README: " + _H.HT_REPO + "). It shows 10,894 videos recommended by at least "
+  "two different Hacker News users, from 38,780 HN comments (2007-2026), across 112 topics in 15 areas. It is a static site with no accounts: "
+  "the For You feed runs in your browser. The repository already holds the built data, so an agent only has to copy, run and publish it.")
+img(os.path.join(IMG, "bonus", "hackertube-alfredang.png"), "HackerTube home screen (alfredang.github.io/hackertube); uploader names blurred", 6.0)
+p("To rebuild it with Meta Muse, first add GitHub as a custom connector in Muse so it can create a repository and commit files. Then paste this prompt. "
+  "Step 2 (localhost) needs an agent that runs on your own computer, such as Claude Code; in Muse alone, skip it. "
+  "The repository README holds the full from-scratch prompt that rebuilds the data too (about 1-2 hours).")
+tbl(["Prompt to paste into Muse"], [(_H.REBUILD_PROMPT,)], [6.7])
+src("HackerTube README: " + _H.HT_REPO + " ; Composio, How to connect GitHub to Muse: " + _H.MUSE_GITHUB + " (checked 29 November 2026).")
 h3("Step 1: Tune Muse With SOUL.md and MEMORY.md")
 p("Two plain-text files shape every answer Muse gives you. SOUL.md is who your Muse is: its core truths, boundaries and personality. "
   "MEMORY.md holds the facts about you that Muse has saved; Muse adds to it as you chat. Open either in the Muse app: "
@@ -683,6 +711,14 @@ bl(["Check every number against its source and refine by chatting (“sort proje
 h3("Worked Example: Meridian’s Space")
 p("Meridian’s Space, built in Muse and shared as a link: " + _M.MERIDIAN_SPACE + " . Meridian is fictitious and every figure is synthetic.")
 img(os.path.join(IMG, "screenshots", "meridian-muse-space.png"), "Meridian AI transformation dashboard as a Muse Space (fictitious example)", 6.0)
+h3("Step 4: Connect Shopee, ShopBack and Grab, Then Run Two Errands")
+p("Muse connects to apps through connectors. In Singapore the early partners (Meta, 27 Oct 2026) include Shopee, Grab, Singapore Airlines, Agoda, ShopBack, Klook, Trip.com and Lazada. "
+  "To connect one, ask Muse (“Connect my Grab”) or tap Settings, then Connectors, tap Connect next to the app, read what it can do, tap Continue and log in. "
+  "Disconnect any time in Settings, Connectors. Muse checks with you before sensitive actions such as a purchase: keep that approval on for anything that spends money.")
+tbl(["Shopee or Lazada + ShopBack: the best deal under S$100", "Grab: plan your ride"], [(_H.SHOPBACK_PROMPT, _H.GRAB_PROMPT)], [3.35, 3.35])
+p("Meta says Muse can research products and compare prices before buying on Shopee or Lazada; ShopBack adds cashback on travel and shopping and in-store dining deals; "
+  "the Grab connector covers GrabMart and GrabDineOut. Ride booking is not on Meta's list, so Muse plans the ride and you book it in the Grab app after checking the fare and the pickup point.")
+src("Meta Newsroom, Muse Is Now Available in Singapore (27 Oct 2026): " + _H.SG_NEWS + " ; Meta Help Center, How Muse works with Connectors: " + _H.HELP_CONNECT + " (checked 29 November 2026).")
 
 # ------------------------------------------------------------------ labs
 h1("Assessment Preparation")

@@ -117,9 +117,11 @@ RECAP = {
         "Options: 1 Set the goal, 2 Mine the process, 3 Plug in the agents, 4 Name the owner, 5 Run a 90-day pilot. "
         "Show the tally, then ask the biggest group why. Link each answer back to its step: goal and baseline first (Step 1), "
         "mine the real process (Step 2), test before you trust (Step 3), one DRI (Step 4), stop rule and day-90 review (Step 5)."),
-    3: ("Which SCALE Move Does Your Organisation Need Most?",
-        "Options: S Story, C Commanders, A Augment people, L Loop information, E Evaluate. "
-        "Show the tally, then ask two learners from different companies why. Recap each letter in one line, with Meridian's example."),
+    3: ("What Is the Biggest Roadblock to AI Transformation in Your Organisation?",
+        "v66 (owner): options in plain words: CEO buy-in; Leaders and owners (sponsors, DRIs); Job redesign and augmenting people; "
+        "AI training and skills; Progressive change (a staged rollout); Feedback loops; AI security and governance. "
+        "Show the tally, then ask two learners from different companies why. Map the top answer to its SCALE letter: buy-in = S, "
+        "leaders and progressive change = C, jobs and training = A, feedback = L, security = E. That is where their SCALE board starts."),
 }
 
 COACH_POLL_NOTES = (" Options: below 30% (0-8 of 30), 30-50% (9-15), 50-75% (16-22), above 75% (23-30). Each learner votes the OVERALL score "
@@ -515,17 +517,22 @@ def t3_quote(D):
 
 def t3_cartoon(D):
     from slides_bi import full_image
-    full_image(D, "Topic 3 · C · The future organisation", "AI Made Work Generation Almost Free. Owning the Work Is Still Expensive.",
+    full_image(D, "Topic 3 · C Commanders · The future organisation", "AI Made Work Generation Almost Free. Owning the Work Is Still Expensive.",
                asset("v53", "office-baby-generator.png"),
                "Making the output is easy. Checking, approving and owning 500 of them a day is the real job.")
 
 def t3_challenges(D):
-    poll(D, "Topic 3 · The challenges", "Is Your Organisation Built to Benefit from AI?",
+    t3_room_poll(D); t3_stall(D)
+
+def t3_room_poll(D):
+    poll(D, "Topic 3 · The picture", "Is Your Organisation Built to Benefit from AI?",
          ["Yes: roles and workflows were redesigned", "Partly: some teams have changed how they work",
           "Not yet: AI is a personal tool people use alone", "We have not started"],
          how=LIVE_HOW, note="Most rooms answer C. That is the point of Topic 3: personal AI skill does not add up to company capability, and it leaves when the person leaves.")
-    live_poll(D, 3, "Topic 3 · The challenges", "Is Your Organisation Built to Benefit from AI?")
-    pains(D, "Topic 3 · The challenges · why transformations stall", "Six Reasons the Change Does Not Stick",
+    live_poll(D, 3, "Topic 3 · The picture", "Is Your Organisation Built to Benefit from AI?")
+
+def t3_stall(D):
+    pains(D, "Topic 3 · Pitfalls · why transformations stall", "Six Reasons the Change Does Not Stick",
           "72%", "of 10,018 leaders say their organisation is not fully ready for the changes ahead",
           [("Aimed at the wrong target", "Awareness campaigns and prompt classes, when the gaps are judgement and incentives."),
            ("Skills that walk out the door", "The know-how lives in a few enthusiasts' chats. When they leave, it leaves."),
@@ -538,7 +545,7 @@ def t3_challenges(D):
 
 def t3_outcomes(D):
     from slides_bi import bignums
-    table(D, "Topic 3 · The challenges · outputs to outcomes", "Adoption Runs Projects. Transformation Runs the Business.",
+    table(D, "Topic 3 · The picture · outputs to outcomes", "Adoption Runs Projects. Transformation Runs the Business.",
           ["", "Adoption operating model", "Transformation operating model"], [
               ["Conditions", "Known rules and known unknowns; plan it once", "Unknown unknowns: markets, customers and the technology keep moving"],
               ["Funding", "Fixed budget tied to a scope; new work needs new approval", "Steady funding for a value stream, adjusted to outcomes"],
@@ -549,13 +556,13 @@ def t3_outcomes(D):
               ["AI", "Speeds up output; magnifies planning and alignment gaps", "Scales iteration, learning and outcome delivery"]],
           colw=[1.6, 5.0, 5.5], size=12.5, hi_col=2,
           sub="You cannot build a one-off project team around a technology that changes every quarter.")
-    bignums(D, "Topic 3 · The challenges · outputs to outcomes", "The Value Sits in Redesigned Work, Not in More Usage", [
+    bignums(D, "Topic 3 · The picture · outputs to outcomes", "The Value Sits in Redesigned Work, Not in More Usage", [
         ("88%", "use AI", "in at least one business function"),
         ("39%", "see EBIT impact", "any level, at enterprise level"),
         ("~3×", "high performers", "more likely to have redesigned workflows")],
         sub="Usage is nearly universal; profit is not. The firms that win redesign whole workflows and measure them.",
         source="McKinsey, The state of AI in 2025 (5 Nov 2025)", url=MCK_2025)
-    bignums(D, "Topic 3 · The challenges · who owns AI", "Put Ownership Where the Decisions Are Made", [
+    bignums(D, "Topic 3 · The picture · who owns AI", "Put Ownership Where the Decisions Are Made", [
         ("#1", "workflow redesign", "Of 25 attributes tested, the biggest effect on EBIT impact"),
         ("CEO", "owns governance", "One element most correlated with bottom-line impact; strongest at large firms"),
         ("28%", "actually do it", "say their CEO oversees AI governance")],
@@ -583,18 +590,27 @@ def t3_diagnostic(D, mark):
         dark=True, tipt="Introduce yourself first in 60 seconds: name, organisation, role, and what you are curious about in AI adoption.")
 
 def scale_nav(D, rows_):
-    """SCALE framework slide whose five columns jump to their sections (clickable navigator)."""
+    """v66 (owner, 29 Nov 2026): SCALE shown as the five components of an AI transformation, each in plain words, in Part A (the
+    picture). Still the clickable navigator: each column jumps to its section; each section has a ◀ SCALE button back here."""
     from slides_bi import framework
-    rows_ = [(l, w_, d, ic) for (l, w_, _x, ic), d in zip(rows_, ["Stakeholders, sponsors and an honest story",
-             "Outcome org chart; DRIs lead people + agents", "Redesign jobs, train for ability, coach",
-             "Build AI into the process, not the person", "Govern, cost, secure; judge vs baseline"])]
-    s = framework(D, "Topic 3 · The SCALE framework · click a letter", "SCALE", "SCALE: Five Moves That Make the Change Stick", rows_,
-                  "You have seen the future org and why change stalls. These five moves make the change last.",
-                  tipt="Click a column to jump to it. Each section ends with a ◀ SCALE button back here.")
+    rows_ = [(l, w_, d, ic) for (l, w_, _x, ic), d in zip(rows_, [
+             "Buy-in: the CEO says why, what changes and what does not.",
+             "Leaders: a visible sponsor, one DRI per outcome, a staged rollout.",
+             "People: redesign the jobs, coach, train.",
+             "Process: AI built into the work; feedback acted on.",
+             "Control: govern, secure, cost it, measure it."])]
+    s = framework(D, "Topic 3 · The picture · five components · click a letter", "SCALE", "Five Components of AI Transformation: SCALE", rows_,
+                  "Miss one and the change stalls. Each component removes one roadblock your people will raise.",
+                  tipt="Click a letter to jump to it. Each section has a ◀ SCALE button back here.")
     anchor("scale", s)
     w = 12.1 / 5
     for i, (letter, *_rest) in enumerate(rows_):
         button(s, 0.6 + i * w + 0.25, 5.8, w - 0.5, 0.42, f"Go to {letter}  ▶", f"s{letter}", size=12)
+    s.notes_slide.notes_text_frame.text = (
+        "The whole picture in one slide. SCALE is the course's name for the five components; say the plain word with every letter: "
+        "S Story = buy-in (the CEO and the change story); C Commanders = leaders (sponsor, DRIs, staged rollout); A Augment people = "
+        "jobs, coaching, training; L Loop information = AI built into the process plus the feedback loop; E Evaluate = governance, "
+        "security, token cost and the day-90 numbers. Next: the pitfalls that stall each one, then the success factors.")
     return s
 
 def back_scale(D, s, letter):
@@ -605,20 +621,20 @@ def back_scale(D, s, letter):
 def t3_story(D):
     from slides_bi import quadrant
     from ccdeck import rows, loop
-    quadrant(D, "Topic 3 · S · Buy-in · stakeholders", "Map Who Can Stop It and Who Has to Live With It", [
+    quadrant(D, "Topic 3 · S Story · Buy-in · stakeholders", "Map Who Can Stop It and Who Has to Live With It", [
         ("Keep satisfied", "Board, finance, legal and the data protection officer: brief them early, show the controls and the numbers."),
         ("Manage closely", "CEO sponsor, heads of department, IT and security: co-own the plan, decide together, meet weekly."),
         ("Monitor", "Vendors and teams outside the pilot: share updates; watch for knock-on effects."),
         ("Involve and inform", "Frontline staff, clients and staff representatives: ask what the plan misses; tell them what changes first.")],
         "Interest in the change  →", "Power  ↑",
         sub="Meridian: coordinators had the least power and the most to lose. They heard the story first.")
-    table(D, "Topic 3 · S · Buy-in", "Three Standard Moves, Aimed at the Wrong Target", ["The usual move", "The hidden assumption", "What works instead"], [
+    table(D, "Topic 3 · S Story · Buy-in", "Three Standard Moves, Aimed at the Wrong Target", ["The usual move", "The hidden assumption", "What works instead"], [
         ["Awareness campaigns", "People don't know why AI matters", "Most already use AI (66% regularly, KPMG 2025). Explain why it matters to this company and this role."],
         ["More town halls and leadership videos", "Resistance is a communication problem", "It is usually an incentive problem: change time, targets and recognition. No video fixes an incentive."],
         ["Tool and prompt training", "Prompting is the gap", "The gap is judgement: knowing whether the output is good enough to send. People who lack it cannot see that they do."]],
         colw=[2.8, 3.3, 6.0], size=12.5, sub="Right intentions, wrong assumptions: three activities most AI programmes run first.",
         tipt="Source: KPMG & University of Melbourne, Trust, attitudes and use of AI: a global study 2025 (48,000+ people, 47 countries).")
-    loop(D, "Topic 3 · S · Buy-in · one person at a time", "ADKAR Is a Loop, Not a Line", [
+    loop(D, "Topic 3 · S Story · Buy-in · one person at a time", "ADKAR Is a Loop, Not a Line", [
         ("lightbulb", "Awareness", "Why this change, here, now"), ("heart", "Desire", "What is in it for me and my team"),
         ("book", "Knowledge", "How to work with the agent"), ("tool", "Ability", "Doing it on real work, with coaching"),
         ("medal", "Reinforcement", "Recognition, targets and habits that hold")],
@@ -627,7 +643,7 @@ def t3_story(D):
 
 def t3_sponsor(D):
     from ccdeck import rows
-    s = rows(D, "Topic 3 · C · Lead by example · the C-suite", "What an Effective AI Sponsor Does Differently", [
+    s = rows(D, "Topic 3 · C Commanders · Lead by example · the C-suite", "What an Effective AI Sponsor Does Differently", [
         ("eye", "Active and visible, all the way through", "Present across the whole life cycle, not just the launch. The common failure: the sponsor who delegates and disappears."),
         ("users", "Builds a coalition", "Sponsorship cascades through peers and people managers. One keen executive with unaligned heads reads, from below, as no sponsor at all."),
         ("megaphone", "Communicates directly", "Staff want the business reason from the most senior person, not routed through IT or the project team."),
@@ -636,17 +652,17 @@ def t3_sponsor(D):
         dark=False)
     from slides_bi import src
     src(D, s, "Prosci, The primary sponsor's role and importance (Prosci benchmarking since 1998)", PROSCI_SPONSOR)
+    back_scale(D, s, "C")   # v66: C (Commanders) opens with the sponsor
 
 def t3_commanders(D):
     from slides_bi import vs
-    s = orgtree(D, "Topic 3 · C · The future organisation · Meridian", "Draw the Org Chart Around Outcomes, Not Functions",
+    s = orgtree(D, "Topic 3 · C Commanders · The future organisation · Meridian", "Draw the Org Chart Around Outcomes, Not Functions",
                 "Each leader owns one outcome and a team of people and agents. Some value streams run on agents, audited by a person.")
-    back_scale(D, s, "C")
     return s
 
 def t3_managers(D):
     from slides_bi import vs
-    vs(D, "Topic 3 · C · The future organisation · managers", "Middle Managers Become Outcome Managers",
+    vs(D, "Topic 3 · C Commanders · The future organisation · managers", "Middle Managers Become Outcome Managers",
        ("Observed: managers are the lever", "check", ["Gallup, Feb 2026, 23,717 US staff:", "78% with strongly supportive managers use AI often; 44% of the rest do."]),
        ("Forecast: 'AI will gut middle management'", "alert", ["Gartner, Oct 2024: by 2026, 20% of firms flatten with AI, cutting over half of middle managers.", "A forecast, not an observation."]),
        sub="Plan for the evidence, not the headline: give managers time, targets and authority to run human + agent teams.",
@@ -657,7 +673,7 @@ def t3_augment(D):
 
 def t3_training_ability(D):
     from slides_bi import vs
-    vs(D, "Topic 3 · A · AI training", "Training That Transfers Knowledge vs Training That Builds Ability",
+    vs(D, "Topic 3 · A Augment people · AI training", "Training That Transfers Knowledge vs Training That Builds Ability",
        ("Knowledge only", "book", ["One-off tool and prompt classes", "E-learning completion targets", "Static policy decks", "Confidence surveys"]),
        ("Builds ability", "tool", ["Practice on their own work", "Daily coaching from the manager", "Teams judge real output together", "Feedback on output, not self-rating"]),
        sub="Prosci: user proficiency is the largest AI adoption challenge, 38% of those reported.",
@@ -665,7 +681,7 @@ def t3_training_ability(D):
 
 def t3_coaching_gap(D):
     from slides_bi import bignums
-    bignums(D, "Topic 3 · A · AI coaching", "Leaders Think They Coach. Staff Don't See It.", [
+    bignums(D, "Topic 3 · A Augment people · AI coaching", "Leaders Think They Coach. Staff Don't See It.", [
         ("3.55", "leaders' self-rating", "How often they hold 1:1 AI conversations (of 5)"),
         ("2.38", "employees' view", "How often employees see it happen (of 5)"),
         ("1.17", "the gap", "Widest on private, hard-to-verify behaviours")],
@@ -675,20 +691,20 @@ def t3_coaching_gap(D):
 def t3_loop(D):
     from slides_bi import vs
     from ccdeck import flow
-    s = quote(D, "If the AI skill lives in one person, it leaves with them.", kicker="Topic 3 · L · Loop AI into the process")
+    s = quote(D, "If the AI skill lives in one person, it leaves with them.", kicker="Topic 3 · L Loop information · Build AI into the process")
     back_scale(D, s, "L")
-    vs(D, "Topic 3 · L · Process, not person", "Personal AI Skill Is Not Company Capability",
+    vs(D, "Topic 3 · L Loop information · Process, not person", "Personal AI Skill Is Not Company Capability",
        ("Lives in a person", "user", ["Prompts in one person's chat history", "Know-how in one enthusiast's head", "Gone when they resign or transfer", "Nobody else can check or improve it"]),
        ("Lives in the process", "org", ["Playbook in the SOP and the system", "Shared, versioned prompts and skills", "An owner and a backup owner", "New staff inherit it on day one"]),
        sub="The test: if your best AI user left on Friday, would Monday's work still run the same way?")
-    flow(D, "Topic 3 · L · Build it into the process", "Five Moves to Make AI Part of How the Work Runs", [
+    flow(D, "Topic 3 · L Loop information · Build it into the process", "Five Moves to Make AI Part of How the Work Runs", [
         ("route", "Map the process", "Use the mined process from Step 2 of your plan."),
         ("file", "Write the playbook", "Instructions, examples, checks: inside the SOP, not a personal chat."),
         ("plug", "Work inside the system", "Agent sits in the ticketing, CRM or ERP staff already use."),
         ("check", "Write in the checkpoints", "Which steps a person approves, named in the SOP."),
         ("history", "Version and own it", "Owner, backup owner, change log, review date.")],
         sub="Agents join the operation the way a new procedure does: documented, owned, trained and audited.")
-    table(D, "Topic 3 · L · AI capability register", "Keep a Register of Every Agent and Who Owns It",
+    table(D, "Topic 3 · L Loop information · AI capability register", "Keep a Register of Every Agent and Who Owns It",
           ["Process", "Agent", "Owner (DRI)", "Backup owner", "Playbook lives in", "Controls", "Measure"],
           [list(r) for r in B.CAPABILITY_REGISTER], colw=[1.45, 1.6, 1.6, 1.45, 2.0, 2.3, 1.7], size=11,
           sub="Meridian (fictitious). One row per agent. When someone leaves, the row tells the next person exactly what to pick up.",
@@ -696,7 +712,7 @@ def t3_loop(D):
 
 def t3_govern(D, mark):
     from slides_bi import icons, bignums
-    s = stack(D, "Topic 3 · E · Govern", "Six Layers of AI Governance, From Boardroom to Desk", [
+    s = stack(D, "Topic 3 · E Evaluate · Govern", "Six Layers of AI Governance, From Boardroom to Desk", [
         ("Accountable owner", "CEO-level sponsor", "An AI steering group chaired by a senior executive; it approves the register and the budget."),
         ("Acceptable-use policy", "Everyone signs", "One page: what AI may be used for, what never, and who to ask."),
         ("Data classes", "Data protection officer", "Public, internal, confidential, personal: which class may go into which tool (PDPA)."),
@@ -706,7 +722,7 @@ def t3_govern(D, mark):
         sub="Light enough to read, strong enough to stop a bad day. Meridian's policy fits on two pages.",
         tipt="Shadow AI is a signal, not a crime: if staff use unapproved tools, the approved path is too slow.")
     back_scale(D, s, "E")
-    table(D, "Topic 3 · E · Govern access", "Three Ways Organisations Now Govern AI Access",
+    table(D, "Topic 3 · E Evaluate · Govern access", "Three Ways Organisations Now Govern AI Access",
           ["Model", "What changes", "Reported examples", "Leadership question"], [
               ["Restricted use", "Some tools blocked for certain work, data or locations", "Nvidia keeps Claude Fable to lower-stakes work (Sep 2026). Booz Allen bars it from the cyber software it sells. Goldman Sachs and JPMorgan removed Claude for Hong Kong staff (Apr-Jun 2026).", "Are our limits based on real risk, or on caution?"],
               ["Earned access", "The tool comes after training or reading the AI policy", "Telstra: Copilot training before a licence, 18,000+ completions. Softcat: an 11-minute video and the AI policy first.", "What is the minimum proof of readiness before access?"],
@@ -715,26 +731,26 @@ def t3_govern(D, mark):
           sub="Most firms will use all three: restrict the risky, earn the powerful, ration the expensive.",
           tipt="Sources (news reports, some on anonymous sources): The Information/PYMNTS, Bloomberg, FT via Reuters, UTS HTI case study, Microsoft, 404 Media.")
     mark("t3cost")
-    quote(D, "Every token is a purchase order. Someone should approve the budget.", kicker="Topic 3 · E · Token cost")
-    bignums(D, "Topic 3 · E · Token cost", "Agents Multiply Tokens: Chat Is One Call, an Agent Is Many", [
+    quote(D, "Every token is a purchase order. Someone should approve the budget.", kicker="Topic 3 · E Evaluate · Token cost")
+    bignums(D, "Topic 3 · E Evaluate · Token cost", "Agents Multiply Tokens: Chat Is One Call, an Agent Is Many", [
         ("1×", "a chat", "One question in, one answer out"),
         ("4-10×", "an agent task", "Plans, calls tools, checks; re-reads its context every step"),
         ("80×", "price spread", "US$0.50 vs US$40 per million output tokens, smallest to largest model")],
         sub="You pay for every token in and out, on every step. Cost is set by the model, the context size and the number of steps.",
         source="Anthropic API list prices, checked 22 Nov 2026", url=B.TOKEN_PRICE_SOURCE)
-    table(D, "Topic 3 · E · Token cost", "Price the Model to the Job, Not the Other Way Round",
+    table(D, "Topic 3 · E Evaluate · Token cost", "Price the Model to the Job, Not the Other Way Round",
           ["Model", "Input, US$ per 1M tokens", "Output, US$ per 1M tokens", "Use it for"],
           [[m, f"{i:.2f}", f"{o:.2f}", u] for m, i, o, u in B.TOKEN_PRICES], colw=[3.0, 2.6, 2.6, 3.9], size=14,
           sub="One million tokens is roughly 750,000 words. Batch processing is 50% off; cached input costs 2.5-10% of the input price, by model.",
           tipt="Prices change often: check the vendor's page and date-stamp it in your plan. Anthropic list prices, 22 Nov 2026.")
-    icons(D, "Topic 3 · E · Token cost", "Five Levers to Cut the Bill Without Cutting Quality", [
+    icons(D, "Topic 3 · E Evaluate · Token cost", "Five Levers to Cut the Bill Without Cutting Quality", [
         ("route", "Route", "Smallest model that passes your 30-case test"),
         ("memory", "Cache", "Re-use fixed instructions: 90-97.5% off"),
         ("calendar", "Batch", "Run non-urgent work overnight at half price"),
         ("pen", "Trim", "Shorter context, shorter answers, fewer steps"),
         ("gauge", "Budget", "Per team, alert at 80%, owner reviews monthly")], cols=5,
         tipt="Manage cost per outcome, not cost per token: dollars per ticket triaged against the staff minutes it saved.")
-    shot(D, "Topic 3 · E · Token budget drill · 5 min", "Drill: Price One Agent for One Month", asset("v53", "token-calculator.png"), [
+    shot(D, "Topic 3 · E Evaluate · Token budget drill · 5 min", "Drill: Price One Agent for One Month", asset("v53", "token-calculator.png"), [
         ("Load Meridian", "80 requests a day, 4 steps, Haiku 5.5: about US$3 a month."),
         ("Switch the model", "The same work on Fable 5.2 costs about US$211. Which one passes your test?"),
         ("Pull the levers", "Raise caching, batch the reports, trim the steps."),
