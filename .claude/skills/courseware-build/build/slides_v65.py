@@ -56,8 +56,8 @@ def bonus_open(D):
     card(s, 0.9, 4.95, 7.6, 1.6, fill=PANEL, shadow=False)
     text(s, 1.15, 5.08, 7.1, 0.32, "OUTSIDE THE 16 CONTACT HOURS  ·  NOT ASSESSED", 11.5, ACC, bold=True, autofit=False)
     text(s, 1.15, 5.42, 7.1, 1.05, "No coding: tune Muse, describe the dashboard and Muse builds it as a Space. Use your Activity 2 numbers and Activity 3 projects.", 15, WHITE, minpt=11, lh=1.1)
-    items = ["See HackerTube: one prompt, one site", "Tune Muse: SOUL.md and MEMORY.md", "Build the dashboard as a Space",
-             "Share the link on WhatsApp", "Deal under S$100 + ShopBack cashback", "Grab: plan your ride, you book"]
+    items = ["Tune Muse: SOUL.md and MEMORY.md", "Plan four KPI cards and a tracker",
+             "Build the Space, share it on WhatsApp", "Connectors: a deal under S$100 and a Grab ride plan"]   # v68 QA: the LG's four steps
     rowh = 0.62; ph = 0.4 + len(items) * rowh; py = max(0.55, (7.5 - ph) / 2 - 0.1)
     card(s, 8.95, py, 3.85, ph, fill=PANEL, shadow=False)
     for i, it in enumerate(items):
@@ -198,13 +198,11 @@ def review(D):
         sub="Anyone with the link can open the space. Post it only where the numbers may be seen.")
 
 
-def bonus(D, C, mark, karpathy, karpathy_prompt):
+def bonus(D, C, mark):
     mark("bonus")
     bonus_open(D)
-    karpathy(D, KB)
-    karpathy_prompt(D, KB)
-    import slides_v66   # v66: the trainer's HackerTube + the Muse rebuild prompt
-    slides_v66.add(D, KB)
+    # v68 (owner, 29 Nov 2026): the HackerTube slides (Karpathy's story + video, his prompt, our build, the rebuild prompt) removed
+    import slides_v66
     soul_memory_where(D)
     soul_memory_what(D)
     kpi_tracker(D)

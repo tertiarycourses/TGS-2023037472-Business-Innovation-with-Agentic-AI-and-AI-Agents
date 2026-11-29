@@ -1080,86 +1080,11 @@ DASH_PROMPT = (
     "Then list every number you used and where it came from, so I can check it."
 )
 
-KARPATHY_BLOG = "https://karpathy.bearblog.dev/hacker-tube/"
-KARPATHY_VIDEO = "https://www.youtube.com/watch?v=TL0V9b2r2Q8"   # Taelo Kim, "Andrej Karpathy Rebuilt YouTube in 2 Hours (Here's How)", 7 Nov 2026, 6:46
-
-def bonus_karpathy(D, KB):
-    """v59 (owner, 28 Nov 2026): Karpathy's HackerTube as the bonus's proof that vibe coding works. Facts from his
-    blog post 'HackerTube' (31 Oct 2026) and his X post: 43M HN comments, 40K that recommend a video, 6,454 videos,
-    150 topics, ~2 hours, Claude Code desktop app, Opus 5.5 on medium effort; his only manual work was an API key,
-    a server and a domain name."""
-    from pptx_online_video import add_online_video
-    s = D.new()
-    header(D, s, KB + " · Inspiration", "Karpathy Built His Own YouTube in Two Hours",
-           "Fed up with YouTube's feed, Andrej Karpathy, who coined “vibe coding”, asked Claude Code for a better one. It built HackerTube.")
-    card(s, 0.6, 2.3, 5.9, 3.85)
-    for i, (big, lab) in enumerate([("43M", "Hacker News comments, 2007-2026"), ("40K", "comments that recommend a video"),
-                                    ("6,454", "videos across 150 topics")]):
-        y = 2.48 + i * 0.78
-        text(s, 0.85, y, 1.85, 0.66, big, 30, ACC, bold=True, font=SERIF, autofit=False)
-        text(s, 2.75, y + 0.14, 3.6, 0.45, lab, 14, INK, minpt=11)
-    line(s, 0.85, 4.86, 6.25, 4.86, color=LIGHT)
-    rich(s, 0.85, 4.98, 5.45, 1.1, [[("About 2 hours.  ", dict(color=INK, bold=True, size=14, font=SERIF)),
-                                     ("Claude Code, Opus 5.5 on medium effort. His only manual work: an API key, a server and a domain name. "
-                                      "“I only talk to Claude and have it do everything.”", dict(color=MUTED, size=12.5))]])
-    add_online_video(s, KARPATHY_VIDEO, 6.8, 2.3, 5.9, 3.32, poster=asset("bonus", "hackertube-poster-play.jpg"),
-                     name="Andrej Karpathy Rebuilt YouTube in 2 Hours (Taelo Kim, YouTube)")
-    tip(D, s, "Your dashboard is the same pattern, smaller: you decide what it shows and approve it; the agent reads, builds and deploys.",
-        y=6.3, label="YOUR TURN")
-    links_row(s, [("Karpathy's post, 31 Oct 2026 (43M: his X post)", KARPATHY_BLOG), ("hackertube.org", "https://hackertube.org/"),
-                  ("Video: Taelo Kim, 7 Nov 2026", KARPATHY_VIDEO)])
-    s.notes_slide.notes_text_frame.text = (
-        "Play the 6:46 video (needs internet; click the frame, or the Open in YouTube link). "
-        "Source of the numbers: Karpathy's blog post 'HackerTube', 31 Oct 2026 (karpathy.bearblog.dev/hacker-tube), and his X post. "
-        "Claude ran Sonnet over the comments in a Claude Code Workflow, removed spam, then built, deployed and hardened the site. "
-        "Ask: what is the YouTube in your job, the feed or report you put up with every week? That is your first dashboard.")
-    return s
-
-KARPATHY_PROMPT = "Let's write our own YouTube clone based on whatever videos have been recommended on Hacker News."
-
-def bonus_karpathy_prompt(D, KB):
-    """v64 (owner, 29 Nov 2026): Karpathy's HackerTube prompt, quoted word for word from his post 'HackerTube' (31 Oct 2026),
-    with what Claude did and the three things he did himself. The follow-up is his description, not a quote."""
-    s = D.new()
-    header(D, s, KB + " · The prompt", "Karpathy's Prompt: One Sentence, Then Delegate",
-           "He described the result he wanted, not the code. Claude planned the work and did it.")
-    card(s, 0.6, 2.3, 5.75, 3.95, fill=CHAR)
-    text(s, 0.85, 2.45, 5.2, 0.32, "THE PROMPT", 12, ACC, bold=True, autofit=False)
-    text(s, 0.85, 2.8, 5.25, 1.75, "\u201c" + KARPATHY_PROMPT + "\u201d", 21, WHITE, bold=True, font=SERIF, minpt=14, lh=1.05)
-    line(s, 0.85, 4.62, 6.1, 4.62, color=SOFT)
-    text(s, 0.85, 4.72, 5.2, 0.32, "THE FOLLOW-UP, ONCE THE SERVER WAS UP", 11, "F2B49B", bold=True, autofit=False)
-    text(s, 0.85, 5.05, 5.25, 1.1, "He gave Claude the server's IP address and told it to update, deploy, secure, harden and optimize the code.", 14, SOFT, minpt=11)
-    text(s, 6.65, 2.3, 6.0, 0.32, "WHAT CLAUDE DID", 12, ACC, bold=True, autofit=False)
-    for i, d in enumerate(["Downloaded every Hacker News comment and filtered them",
-                           "Ran Sonnet over them in a Workflow; removed the spam",
-                           "40K comments recommend a video: 6,454 videos, 150 topics",
-                           "Built a YouTube-style site with For You picks",
-                           "Deployed, secured, hardened and optimized it"]):
-        y = 2.7 + i * 0.5
-        circle(s, 6.65, y + 0.04, 0.36, ACC)
-        text(s, 6.65, y + 0.04, 0.36, 0.36, str(i + 1), 12, WHITE, bold=True, align="c", anchor="m", autofit=False)
-        text(s, 7.15, y, 5.5, 0.44, d, 14, INK, anchor="m", autofit=False)
-    text(s, 6.65, 5.3, 6.0, 0.32, "WHAT KARPATHY DID HIMSELF", 12, ACC, bold=True, autofit=False)
-    for i, d in enumerate(["Google Cloud API key", "Booted the server", "Bought the domain"]):
-        x = 6.65 + i * 2.02
-        card(s, x, 5.65, 1.9, 0.55, shadow=False)
-        text(s, x + 0.05, 5.65, 1.8, 0.55, d, 12.5, INK, bold=True, align="c", anchor="m", minpt=10)
-    tip(D, s, "Write the outcome in one sentence and name the data. Let the agent plan; you keep the keys, the server and the sign-off.", y=6.4, label="YOUR TURN")
-    links_row(s, [("Karpathy, HackerTube, 31 Oct 2026 (the prompt is quoted from this post)", KARPATHY_BLOG)])
-    s.notes_slide.notes_text_frame.text = (
-        "Prompt quoted word for word from Karpathy's post (karpathy.bearblog.dev/hacker-tube, 31 Oct 2026): 'Let's write our own YouTube clone based on whatever "
-        "videos have been recommended on Hacker News.' Steps from the same post: Opus downloaded all Hacker News comments, filtered them, ran Sonnet over them in a "
-        "Workflow (Claude Code feature), removed spam, narrowed to 40K comments recommending a YouTube video (6,454 videos, 2007-2026, 150 topics), wrapped it in a "
-        "YouTube UI, pushed to a VPS, secured, hardened and optimized it. His manual work: a Google Cloud API key for YouTube metadata, booting a VPS, buying the domain. "
-        "Once the box was up he gave Claude the IP and told it to update, deploy, secure, harden and optimize the code (his description). About 2 hours, Claude Code "
-        "desktop app, Opus 5.5 on medium effort. Ask: what is your one-sentence prompt for the dashboard?")
-    return s
-
 def bonus(D, C, mark):
     """v65 (owner, 29 Nov 2026): build the AI transformation dashboard in Muse (SOUL.md / MEMORY.md, a Space with KPI cards and a
-    project tracker, shared by link on WhatsApp). Karpathy's HackerTube slides stay as the inspiration."""
+    project tracker, shared by link on WhatsApp). v68 (owner): the HackerTube slides are removed from the bonus."""
     import slides_v65 as M
-    M.bonus(D, C, mark, bonus_karpathy, bonus_karpathy_prompt)
+    M.bonus(D, C, mark)
 
 # ================================================================== TOPIC 2
 def topic2(D, C, mark):

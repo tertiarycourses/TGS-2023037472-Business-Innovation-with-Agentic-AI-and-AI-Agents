@@ -1,95 +1,9 @@
-"""v66 (owner, 29 Nov 2026): the trainer's own HackerTube after Karpathy's, with the README screenshot, the live link and a
-prompt that rebuilds it with Meta Muse (owner: "the prompt can be use meta muse to create").
-Facts checked 29 Nov 2026:
-- github.com/alfredang/hackertube README (29 Nov 2026, after the YouTube Data API update): 10,894 videos recommended by at least two different HN users, 38,780 HN comments,
-  2007-2026, 112 topics in 15 areas; Claude Sonnet read 15,590 candidate videos; static site (vanilla JS/CSS/JSON, hash
-  routing); site/data/ is committed; run with `cd hackertube/site && python3 -m http.server 8811`; GitHub Actions workflow
-  .github/workflows/deploy-pages.yml publishes site/ to GitHub Pages; the full from-scratch prompt is in the README.
-- https://alfredang.github.io/hackertube/ returns 200.
-- Composio, "How to connect GitHub to Muse": Muse adds GitHub as a custom connector (MCP) and can then create repositories
-  and commit files. Turning Pages on may need the repo owner's click, so the prompt asks Muse to say so.
-- Screenshot: the live site, 29 Nov 2026 (footer: 10,894 videos), uploader names blurred (third-party names rule).
-"""
+"""v66 (owner, 29 Nov 2026): Muse connector errands in the bonus and the Topic 3 success-factors table.
+v68 (owner): the HackerTube slides (and their code) were removed from the bonus."""
 from ccdeck import (header, card, text, circle, picture, prompt,
                     ACC, CHAR, WHITE, INK, MUTED, SOFT, LIGHT, SERIF)
 import ccdeck as K
 from slides_bi import asset, qr, links_row
-
-HT_LIVE = "https://alfredang.github.io/hackertube/"
-HT_REPO = "https://github.com/alfredang/hackertube"
-HT_README_PROMPT = HT_REPO + "#build-your-own-with-claude"
-MUSE_GITHUB = "https://composio.dev/toolkits/github/framework/muse"
-
-REBUILD_PROMPT = "\n".join([
-    "Rebuild HackerTube, a YouTube-style site of videos",
-    "recommended in Hacker News comments, for me.",
-    "Start from github.com/alfredang/hackertube:",
-    "site/ is ready (static HTML, JS, CSS and JSON).",
-    "1. Copy it into a new GitHub repo of mine",
-    "   called [my-hackertube].",
-    "2. Run site/ on http://localhost:8811",
-    "   (python3 -m http.server 8811). Check the home",
-    "   page, a watch page and the ? shortcuts.",
-    "3. Publish site/ on GitHub Pages with the repo's",
-    "   Actions workflow. If I must switch Pages on,",
-    "   tell me the clicks. Send me the live link.",
-    "4. Make it mine: [name, colours, one topic].",
-    "Ask me before anything goes public."])
-
-
-def hackertube_ours(D, KB):
-    s = D.new()
-    header(D, s, KB + " · Our build", "We Rebuilt HackerTube: 10,894 Videos, Live",
-           "Same idea as Karpathy's, built with Claude and published on GitHub Pages. Open it on your phone now.")
-    picture(s, asset("bonus", "hackertube-alfredang.png"), 0.6, 2.3, maxw=8.5, maxh=4.3)
-    s.shapes[-1].click_action.hyperlink.address = HT_LIVE
-    card(s, 9.45, 2.3, 3.25, 4.3, fill=CHAR)
-    qr(s, HT_LIVE, 10.33, 2.5, 1.5, dark=True)
-    t = text(s, 9.55, 4.12, 3.05, 0.4, "Open HackerTube", 14, "7FB8B6", bold=True, align="c", autofit=False)
-    t.click_action.hyperlink.address = HT_LIVE
-    for i, (big, lab) in enumerate([("38,780", "HN comments recommend them"), ("112", "topics in 15 areas, 2007-2026"),
-                                    ("0", "accounts: For You runs in your browser")]):
-        y = 4.6 + i * 0.64
-        text(s, 9.65, y, 1.25, 0.5, big, 19, ACC, bold=True, font=SERIF, autofit=False)
-        text(s, 10.85, y + 0.04, 1.8, 0.56, lab, 10.5, SOFT, minpt=8.5, lh=1.0)
-    links_row(s, [("Live: alfredang.github.io/hackertube", HT_LIVE), ("Code + README: github.com/alfredang/hackertube", HT_REPO),
-                  ("Idea: Karpathy, 31 Oct 2026", "https://karpathy.bearblog.dev/hacker-tube/")])
-    s.notes_slide.notes_text_frame.text = (
-        "The trainer's own HackerTube: " + HT_LIVE + " (code and README: " + HT_REPO + "). Facts from the README (29 Nov 2026): 10,894 videos "
-        "recommended by at least two different HN users, 38,780 HN comments, 2007-2026, 112 topics in 15 areas. Claude Sonnet read "
-        "15,590 candidate videos with their HN comments and kept only genuine recommendations. Static site, no server, no accounts: "
-        "For You is computed in the browser from what you watch, like and hide. Cards use the mid-video frame, not the clickbait "
-        "thumbnail. Press ? on the site for the keyboard shortcuts. Uploader names in the screenshot are blurred. "
-        "Ask: what would your team's version show, and whose recommendations would it trust?")
-    return s
-
-
-def hackertube_prompt(D, KB):
-    s = prompt(D, KB + " · Rebuild it", "Rebuild HackerTube with One Prompt to Muse", REBUILD_PROMPT,
-                  sub="Connect GitHub to Muse, paste the prompt and Muse copies, checks and publishes the site. You sign off.",
-                  side=[("plug", "Connect GitHub first", "Add GitHub as a Muse custom connector; Muse can then create repos and commit."),
-                        ("terminal", "Localhost = your laptop", "Step 2 needs an agent on your machine, e.g. Claude Code. Muse alone: skip it."),
-                        ("file", "From scratch?", "The README prompt rebuilds the data too: 1-2 hours.")],
-                  label="PROMPT · the from-scratch version is in the repo README · click", url=HT_README_PROMPT)
-    from slides_bi import src
-    src(D, s, "Composio, How to connect GitHub to Muse (custom connector: create repositories, commit files) · HackerTube README", MUSE_GITHUB)
-    return s
-
-
-def notes_prompt(s):
-    s.notes_slide.notes_text_frame.text = (
-        "Quick route: the repo already holds the built data (site/data/), so the agent only copies, runs and publishes. "
-        "Muse: add GitHub as a custom connector first (Composio guide: " + MUSE_GITHUB + "); Muse can then create a repo and "
-        "commit files. The repo's GitHub Actions workflow (deploy-pages.yml) publishes site/ to Pages on every push; the "
-        "repo owner may need to switch Pages to 'GitHub Actions' in Settings > Pages. Localhost (step 2) needs an agent that "
-        "runs on the learner's own computer, such as Claude Code; in Muse alone, skip step 2. The README's 'Build your own "
-        "with Claude' prompt rebuilds everything from the Hacker News data (about 1-2 hours, mostly data steps).")
-
-
-def add(D, KB):
-    hackertube_ours(D, KB)
-    notes_prompt(hackertube_prompt(D, KB))
-
 
 # ------------------------------------------------------------------ v66 (owner): Muse connectors in the bonus
 # Facts checked 29 Nov 2026:

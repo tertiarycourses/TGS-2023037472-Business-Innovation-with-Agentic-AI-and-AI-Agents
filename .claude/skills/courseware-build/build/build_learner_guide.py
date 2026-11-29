@@ -666,32 +666,18 @@ X.append(("canvas", "change", "steps"))   # v60 (owner): Activity 3 also introdu
 # ------------------------------------------------------------------ v54 bonus topic (owner): vibe code an AI transformation dashboard
 h1("Bonus Topic — Put Muse to Work: Your Dashboard, Your Deals, Your Ride Plan")
 import slides_v65 as _M
-import slides_v66 as _H
+import slides_v66 as _H   # connector prompts (HackerTube removed in v68)
 p("Continue from Topic 3. Turn the numbers in your Activity 2 plan and the projects on your Activity 3 board into one interactive dashboard: "
   "four KPI cards and a project tracker, built by Meta Muse as a Space and shared with your team on WhatsApp. Then let Muse find a deal and plan a ride. No coding: you describe it and Muse builds it. "
   "Checking every number is still your job. This project is self-paced, outside the contact hours and not assessed.")
-p("Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe coding”, wrote that he was fed up with YouTube’s recommendations and asked Claude Code (Opus 5.5 on medium effort) for his own. "
-  "In about two hours Claude went through the Hacker News comments from 2007 to 2026 (43 million, per his X post), kept the 40,000 that recommend a YouTube video, "
-  "and built and deployed HackerTube (hackertube.org): 6,454 videos across 150 topics. "
-  "His prompt, word for word: “Let’s write our own YouTube clone based on whatever videos have been recommended on Hacker News.” "
-  "Once the server was up, he gave Claude its IP address and told it to update, deploy, secure, harden and optimize the code. "
-  "His only manual work was a Google Cloud API key, a server and a domain name. Source: his blog post, karpathy.bearblog.dev/hacker-tube (31 Oct 2026). "
-  "Watch the 6:46 explainer: https://www.youtube.com/watch?v=TL0V9b2r2Q8 (Taelo Kim, 7 Nov 2026).")
-h3("Our HackerTube: Rebuild It With One Prompt")
-p("We built our own HackerTube with Claude: " + _H.HT_LIVE + " (code and README: " + _H.HT_REPO + "). It shows 10,894 videos recommended by at least "
-  "two different Hacker News users, from 38,780 HN comments (2007-2026), across 112 topics in 15 areas. It is a static site with no accounts: "
-  "the For You feed runs in your browser. The repository already holds the built data, so an agent only has to copy, run and publish it.")
-img(os.path.join(IMG, "bonus", "hackertube-alfredang.png"), "HackerTube home screen (alfredang.github.io/hackertube); uploader names blurred", 6.0)
-p("To rebuild it with Meta Muse, first add GitHub as a custom connector in Muse so it can create a repository and commit files. Then paste this prompt. "
-  "Step 2 (localhost) needs an agent that runs on your own computer, such as Claude Code; in Muse alone, skip it. "
-  "The repository README holds the full from-scratch prompt that rebuilds the data too (about 1-2 hours).")
-tbl(["Prompt to paste into Muse"], [(_H.REBUILD_PROMPT,)], [6.7])
-src("HackerTube README: " + _H.HT_REPO + " ; Composio, How to connect GitHub to Muse: " + _H.MUSE_GITHUB + " (checked 29 November 2026).")
 h3("Step 1: Tune Muse With SOUL.md and MEMORY.md")
 p("Two plain-text files shape every answer Muse gives you. SOUL.md is who your Muse is: its core truths, boundaries and personality. "
   "MEMORY.md holds the facts about you that Muse has saved; Muse adds to it as you chat. Open either in the Muse app: "
   "tap the Assistant icon, then Identity, then Soul (SOUL.md) or Memory (MEMORY.md), edit the text and save.")
-tbl(["Add to SOUL.md (rules)", "Add to MEMORY.md (facts)"], [("\n".join(_M.SOUL_ADD), "\n".join(_M.MEMORY_ADD))], [3.35, 3.35])
+p("Add this section at the end of SOUL.md (rules). The line starting with ## is the section heading in the file:")
+prompt("\n".join(_M.SOUL_ADD))
+p("Add this section at the end of MEMORY.md (facts):")
+prompt("\n".join(_M.MEMORY_ADD))
 p("Test it: ask “What do you remember about our AI transformation?” and “How will you report a KPI to me?”. To undo, ask Muse “Go back to your default personality” "
   "or ask it to forget a topic; Settings, Data Controls, Reset wipes everything and cannot be undone. Store business facts only: no NRIC, salaries or customer names.")
 src("Meta Help Center, How to manage your Muse data: " + _M.HELP_DATA + " ; How to customize Muse's personality and memories: " + _M.HELP_PERSONALITY + " (checked 29 November 2026).")

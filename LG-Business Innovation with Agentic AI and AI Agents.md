@@ -1,6 +1,6 @@
 # Learner Guide — Business Innovation with Agentic AI and AI Agents
 
-**TGS-2023037472 · Version 67 · 29 November 2026 · Tertiary Infotech Academy Pte Ltd**
+**TGS-2023037472 · Version 68 · 29 November 2026 · Tertiary Infotech Academy Pte Ltd**
 
 # About This Course
 
@@ -1367,52 +1367,31 @@ Check: Your final decision is in your own words; you can name what changed it.
 
 Continue from Topic 3. Turn the numbers in your Activity 2 plan and the projects on your Activity 3 board into one interactive dashboard: four KPI cards and a project tracker, built by Meta Muse as a Space and shared with your team on WhatsApp. Then let Muse find a deal and plan a ride. No coding: you describe it and Muse builds it. Checking every number is still your job. This project is self-paced, outside the contact hours and not assessed.
 
-Proof that it works: on 31 Oct 2026 Andrej Karpathy, who coined “vibe coding”, wrote that he was fed up with YouTube’s recommendations and asked Claude Code (Opus 5.5 on medium effort) for his own. In about two hours Claude went through the Hacker News comments from 2007 to 2026 (43 million, per his X post), kept the 40,000 that recommend a YouTube video, and built and deployed HackerTube (hackertube.org): 6,454 videos across 150 topics. His prompt, word for word: “Let’s write our own YouTube clone based on whatever videos have been recommended on Hacker News.” Once the server was up, he gave Claude its IP address and told it to update, deploy, secure, harden and optimize the code. His only manual work was a Google Cloud API key, a server and a domain name. Source: his blog post, karpathy.bearblog.dev/hacker-tube (31 Oct 2026). Watch the 6:46 explainer: https://www.youtube.com/watch?v=TL0V9b2r2Q8 (Taelo Kim, 7 Nov 2026).
-
-### Our HackerTube: Rebuild It With One Prompt
-
-We built our own HackerTube with Claude: https://alfredang.github.io/hackertube/ (code and README: https://github.com/alfredang/hackertube). It shows 10,894 videos recommended by at least two different Hacker News users, from 38,780 HN comments (2007-2026), across 112 topics in 15 areas. It is a static site with no accounts: the For You feed runs in your browser. The repository already holds the built data, so an agent only has to copy, run and publish it.
-
-*[Figure: HackerTube home screen (alfredang.github.io/hackertube); uploader names blurred]*
-
-To rebuild it with Meta Muse, first add GitHub as a custom connector in Muse so it can create a repository and commit files. Then paste this prompt. Step 2 (localhost) needs an agent that runs on your own computer, such as Claude Code; in Muse alone, skip it. The repository README holds the full from-scratch prompt that rebuilds the data too (about 1-2 hours).
-
-| Prompt to paste into Muse |
-|---|
-| Rebuild HackerTube, a YouTube-style site of videos
-recommended in Hacker News comments, for me.
-Start from github.com/alfredang/hackertube:
-site/ is ready (static HTML, JS, CSS and JSON).
-1. Copy it into a new GitHub repo of mine
-   called [my-hackertube].
-2. Run site/ on http://localhost:8811
-   (python3 -m http.server 8811). Check the home
-   page, a watch page and the ? shortcuts.
-3. Publish site/ on GitHub Pages with the repo's
-   Actions workflow. If I must switch Pages on,
-   tell me the clicks. Send me the live link.
-4. Make it mine: [name, colours, one topic].
-Ask me before anything goes public. |
-
-*Source: HackerTube README: https://github.com/alfredang/hackertube ; Composio, How to connect GitHub to Muse: https://composio.dev/toolkits/github/framework/muse (checked 29 November 2026).*
-
 ### Step 1: Tune Muse With SOUL.md and MEMORY.md
 
 Two plain-text files shape every answer Muse gives you. SOUL.md is who your Muse is: its core truths, boundaries and personality. MEMORY.md holds the facts about you that Muse has saved; Muse adds to it as you chat. Open either in the Muse app: tap the Assistant icon, then Identity, then Soul (SOUL.md) or Memory (MEMORY.md), edit the text and save.
 
-| Add to SOUL.md (rules) | Add to MEMORY.md (facts) |
-|---|---|
-| ## When I work on our AI transformation
+Add this section at the end of SOUL.md (rules). The line starting with ## is the section heading in the file:
+
+```text
+## When I work on our AI transformation
 - Lead with the number, then one line why.
 - Ask me before you send, post or share.
 - Mark every estimated number.
-- Push back on a KPI with no owner/target. | ## Our AI transformation
+- Push back on a KPI with no owner/target.
+```
+
+Add this section at the end of MEMORY.md (facts):
+
+```text
+## Our AI transformation
 - Company: [name], [industry], [staff].
 - Pilot: [process]; DRI: [role].
 - Target: [metric] [from] → [to] by [date].
 - KPIs every Monday: [four KPIs].
 - Projects: [name, owner, stage, due].
-- Never store NRIC, salaries, client names. |
+- Never store NRIC, salaries, client names.
+```
 
 Test it: ask “What do you remember about our AI transformation?” and “How will you report a KPI to me?”. To undo, ask Muse “Go back to your default personality” or ask it to forget a topic; Settings, Data Controls, Reset wipes everything and cannot be undone. Store business facts only: no NRIC, salaries or customer names.
 

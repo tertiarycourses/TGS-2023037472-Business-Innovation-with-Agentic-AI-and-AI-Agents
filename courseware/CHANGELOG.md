@@ -1,3 +1,8 @@
+## v68 · 29 November 2026
+
+- HackerTube removed from the bonus (owner request): the four slides (Karpathy's HackerTube with its video, his one-sentence prompt, our HackerTube build, the Muse rebuild prompt) are gone, and so are the matching LG section, LP and FG notes, README and activities README lines. The bonus now opens with tuning Muse (SOUL.md and MEMORY.md); the dashboard Space and the two connector errands are unchanged.
+- 255 slides. LP, LG, FG v30 and AP v32 aligned. Assessment papers v44 unchanged.
+
 ## v67 · 29 November 2026
 
 - AI Agent Security Lab (owner request): a browser simulator at https://alfredang.github.io/AICoaching/security/ with five labs (prompt injection, jailbreak, data leakage, shadow AI, bias and blame). Live mode runs Anthropic Claude Haiku 5.5 with the learner's own key (kept in the browser tab); demo mode runs without a key. Each defence is tagged in the prompt (a request) or in code (a rule).
